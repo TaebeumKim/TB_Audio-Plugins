@@ -10,6 +10,8 @@
 
 Added TB Convolusion 1.0.0 to the catalog with its canonical DISPLAY logo, feature mockup, verified Windows VST3 ZIP, and Windows installer.
 
+Replaced the TB Louder Hub and fallback logos with the current canonical logo and refreshed the catalog cache token.
+
 ## 2026-12-01
 
 Windows x64 VST3 updates for 31 catalog plug-ins from SVN r109 are published with matching Hub ZIPs, installers, catalog versions, and internal module versions. Filter Table moves to 3.0.0 for its filter-model and state migration, and TB Loudness is now TB Louder 1.1.0. Manual DAW and listening checks remain recorded in each product's QA notes.
