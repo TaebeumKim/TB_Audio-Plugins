@@ -6,6 +6,10 @@
 
 <!-- Keep only the latest three update dates. Add the newest date at the top whenever this repository is updated. -->
 
+## 2026-12-01
+
+Windows x64 VST3 updates for 31 catalog plug-ins from SVN r109 are published with matching Hub ZIPs, installers, catalog versions, and internal module versions. Filter Table moves to 3.0.0 for its filter-model and state migration, and TB Loudness is now TB Louder 1.1.0. Manual DAW and listening checks remain recorded in each product's QA notes.
+
 ## 2026-11-28
 
 TB Delay 1.2.2 and TB Loudness 1.0.0 for Windows x64 VST3. Delay fixes the high-FEEDBACK last-step hang; Loudness adds CLEAN/POWER/CRASH drive, band focus, LFE Leek and the UI v3 house style. See [the Loudness release notes](reporting/releases/2026-11-28/TB_Loudness.md) and [the Delay release notes](reporting/releases/2026-11-28/TB_Delay.md).
@@ -99,7 +103,7 @@ Professional English scripts and rendered 25–50 second MP3 voiceovers are avai
 
 ## 📦 Included Plug-ins
 
-The catalog currently contains 35 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
+The catalog currently contains 36 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
 
 Detailed manuals for the established catalog set are available in English, Korean, Simplified Chinese, Japanese, Spanish, Russian, German, French, Brazilian Portuguese, Italian, Dutch, Swedish, Polish, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, and Czech. Browse the [multilingual manual index](Documents/README.md) to download PDFs by language.
 
