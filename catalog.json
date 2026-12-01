@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-01T05:16:34+09:00",
+  "updatedAt": "2026-12-02T02:32:20+09:00",
   "hubVersion": "1.3.19",
   "languages": [
     {
@@ -2913,6 +2913,53 @@
           "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Louder-1.1.0-Windows-x64-VST3-Setup.exe",
           "sha256": "33013795f88dbebbff53ea9ebac11d0f7ea7e219ccbc6586f6f9efc2de7fc8db",
           "sizeBytes": 5102962
+        }
+      }
+    },
+    {
+      "id": "tb_convolusion",
+      "updatedAt": "2026-12-02",
+      "latestUpdate": {
+        "version": "1.0.0",
+        "date": "2026-12-02",
+        "notesKo": [
+          "Bed와 최대 8개 Object Aux를 거리별 IR과 Depth 라우팅으로 처리하는 컨벌루션 리버브를 첫 공개 버전으로 등록했습니다.",
+          "Simple/Expert 모드, 4개 IR 슬롯, LFE Bleed, 사용자 프리셋과 리사이즈 가능한 UI를 포함합니다.",
+          "Release VST3 스모크와 가변 창 크기 검사를 통과했으며 실제 DAW·청감 검증은 QA 문서에 보류로 기록했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_convolusion.png",
+        "descriptionKo": "최대 8개 오브젝트를 거리별 IR과 Depth로 배치하는 컨벌루션 리버브입니다.",
+        "tags": [
+          "Convolution",
+          "Reverb",
+          "Surround"
+        ],
+        "order": 37,
+        "visible": true
+      },
+      "name": "TB Convolusion",
+      "version": "1.0.0",
+      "category": "Reverb",
+      "price": 5,
+      "description": "Depth-aware convolution reverb for Bed and Object buses.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_convolusion.png?v=1.0.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Convolusion.zip?v=1.0.0",
+        "sha256": "ba5406294edfef41394312f970bf33967b611ee7b8efa090bce1c1ffb1b9c5fd",
+        "sizeBytes": 3827712
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-02/TB-Convolusion-1.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "17a32561542b26351b3103123409956e17cdce4e129af4ceb808fb554a524fe0",
+          "sizeBytes": 5105523
         }
       }
     }
