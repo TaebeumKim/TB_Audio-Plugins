@@ -4,18 +4,29 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Resources/TB_HOST_PROFILE.json</key>
+		<data>
+		keTDMVw3oN8nn6jVDvQc3bI4jGU=
+		</data>
 		<key>Resources/moduleinfo.json</key>
 		<data>
-		PHnGpLcWnlrEcPnwkYer6VNetq4=
+		qZjsclF+0Z7lfDkzSqwFQ7+b25s=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Resources/TB_HOST_PROFILE.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Qnabk7MiQLyx8xMTYTNXcwMW3+vwvipRTLNgO+r2Xpw=
+			</data>
+		</dict>
 		<key>Resources/moduleinfo.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FC5WZsxCGLrvuqPG5+W1fl6HtqxSnS5pWdqmTQE4Mks=
+			jWmxgc18c7YHjM6S805Wl5RUdZiDleUUjEI6qr1LisA=
 			</data>
 		</dict>
 	</dict>

@@ -1,0 +1,123 @@
+{
+  "contractVersion": 1,
+  "pluginKey": "tb.ring_modulation",
+  "componentClassId": "ABCDEF019182FAEB4D616E75526E676D",
+  "stateSchemaVersion": 1,
+  "presetFormatVersion": 1,
+  "parameters": [
+    {
+      "vst3ParamId": 108124,
+      "sourceParamId": "mix",
+      "semanticRole": "dry_wet_mix",
+      "description": "Balances the dry input and ring-modulated signal.",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 2077459804,
+      "sourceParamId": "frequency",
+      "semanticRole": "carrier_frequency",
+      "description": "Sets the internal carrier oscillator frequency.",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 109399969,
+      "sourceParamId": "shape",
+      "semanticRole": "carrier_wave_shape",
+      "description": "Morphs the carrier from sine through triangle to soft square.",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 3565938,
+      "sourceParamId": "tone",
+      "semanticRole": "wet_tone_cutoff",
+      "description": "Sets the low-pass cutoff applied to the modulated signal.",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 773352680,
+      "sourceParamId": "bypass",
+      "semanticRole": "effect_bypass",
+      "description": "Disables ring modulation while preserving dry audio.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1886548852,
+      "sourceParamId": "program",
+      "semanticRole": "factory_preset_selection",
+      "description": "Selects one of the six read-only Factory presets.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "init"
+        },
+        {
+          "step": 1,
+          "key": "subtle_tremolo"
+        },
+        {
+          "step": 2,
+          "key": "bell_alloy"
+        },
+        {
+          "step": 3,
+          "key": "robot_voice"
+        },
+        {
+          "step": 4,
+          "key": "radio_sidebands"
+        },
+        {
+          "step": 5,
+          "key": "digital_insect"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "presetId": "init",
+      "displayName": "Init",
+      "aiCallable": false
+    },
+    {
+      "presetId": "subtle_tremolo",
+      "displayName": "Subtle Tremolo",
+      "aiCallable": false
+    },
+    {
+      "presetId": "bell_alloy",
+      "displayName": "Bell Alloy",
+      "aiCallable": false
+    },
+    {
+      "presetId": "robot_voice",
+      "displayName": "Robot Voice",
+      "aiCallable": false
+    },
+    {
+      "presetId": "radio_sidebands",
+      "displayName": "Radio Sidebands",
+      "aiCallable": false
+    },
+    {
+      "presetId": "digital_insect",
+      "displayName": "Digital Insect",
+      "aiCallable": false
+    }
+  ]
+}

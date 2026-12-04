@@ -1,0 +1,130 @@
+{
+  "contractVersion": 1,
+  "pluginKey": "tb.center",
+  "componentClassId": "ABCDEF019182FAEB4D616E754B697664",
+  "stateSchemaVersion": 1,
+  "presetFormatVersion": 3,
+  "parameters": [
+    {
+      "vst3ParamId": 499324979,
+      "sourceParamId": "intensity",
+      "semanticRole": "effect_amount",
+      "description": "센터 보정 강도",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.25, 0.75]
+    },
+    {
+      "vst3ParamId": 1807160385,
+      "sourceParamId": "response",
+      "semanticRole": "motion_response",
+      "description": "움직임 추적 반응 속도",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.25, 1.0]
+    },
+    {
+      "vst3ParamId": 1131625090,
+      "sourceParamId": "lookahead",
+      "semanticRole": "analysis_lookahead",
+      "description": "비실시간 룩어헤드 길이",
+      "aiWritable": false,
+      "safeNormalizedRange": [0.0, 0.6]
+    },
+    {
+      "vst3ParamId": 113126854,
+      "sourceParamId": "width",
+      "semanticRole": "stereo_width",
+      "description": "출력 미드·사이드 폭",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.25, 0.75]
+    },
+    {
+      "vst3ParamId": 38272088,
+      "sourceParamId": "timealign",
+      "semanticRole": "time_center_amount",
+      "description": "시간축 중앙 정렬 강도",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 940938990,
+      "sourceParamId": "multiband",
+      "semanticRole": "processing_mode",
+      "description": "전대역 또는 멀티밴드 처리 선택",
+      "aiWritable": true,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1810232575,
+      "sourceParamId": "bandlow",
+      "semanticRole": "multiband_low_amount",
+      "description": "저역 센터링 양",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 1051902593,
+      "sourceParamId": "bandmidlow",
+      "semanticRole": "multiband_mid_low_amount",
+      "description": "중저역 센터링 양",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 396600341,
+      "sourceParamId": "bandmidhigh",
+      "semanticRole": "multiband_mid_high_amount",
+      "description": "중고역 센터링 양",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 282509655,
+      "sourceParamId": "bandhigh",
+      "semanticRole": "multiband_high_amount",
+      "description": "고역 센터링 양",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    }
+  ],
+  "presets": [
+    {
+      "presetId": "init",
+      "displayName": "Init",
+      "aiCallable": false
+    },
+    {
+      "presetId": "locked_dialogue",
+      "displayName": "Locked Dialogue",
+      "aiCallable": false
+    },
+    {
+      "presetId": "natural_center",
+      "displayName": "Natural Center",
+      "aiCallable": false
+    },
+    {
+      "presetId": "fast_motion",
+      "displayName": "Fast Motion",
+      "aiCallable": false
+    },
+    {
+      "presetId": "mix_recenter",
+      "displayName": "Mix Recenter",
+      "aiCallable": false
+    },
+    {
+      "presetId": "wide_keep_air",
+      "displayName": "Wide Keep Air",
+      "aiCallable": false
+    }
+  ]
+}

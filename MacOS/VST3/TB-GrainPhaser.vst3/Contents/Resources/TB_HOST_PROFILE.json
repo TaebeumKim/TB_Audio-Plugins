@@ -1,0 +1,73 @@
+{
+  "contractVersion": 1,
+  "pluginKey": "tb.grain_phaser",
+  "componentClassId": "ABCDEF019182FAEB5462536454624770",
+  "stateSchemaVersion": 4,
+  "presetFormatVersion": 1,
+  "parameters": [
+    {
+      "vst3ParamId": 98615419,
+      "sourceParamId": "grain",
+      "semanticRole": "spectral_density",
+      "description": "Spacing and density of the repeating spectral grains",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.1, 0.9]
+    },
+    {
+      "vst3ParamId": 3357649,
+      "sourceParamId": "move",
+      "semanticRole": "spectral_grain_movement",
+      "description": "Combined grain travel, orbit focus and clarity-safe motion",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 0.85]
+    },
+    {
+      "vst3ParamId": 113126854,
+      "sourceParamId": "width",
+      "semanticRole": "spectral_stereo_width",
+      "description": "Stereo orbit spread and Doppler-like Side-phase reach",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 0.75]
+    },
+    {
+      "vst3ParamId": 733630552,
+      "sourceParamId": "amount",
+      "semanticRole": "effect_amount",
+      "description": "Combined grain depth, edge texture and motion intensity",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 0.8]
+    },
+    {
+      "vst3ParamId": 108124,
+      "sourceParamId": "mix",
+      "semanticRole": "dry_wet_mix",
+      "description": "Latency-aligned dry and wet blend",
+      "aiWritable": true,
+      "safeNormalizedRange": [0.0, 1.0]
+    },
+    {
+      "vst3ParamId": 773352680,
+      "sourceParamId": "bypass",
+      "semanticRole": "effect_bypass",
+      "description": "Latency-aligned effect bypass",
+      "aiWritable": false,
+      "choices": [
+        { "step": 0, "key": "off" },
+        { "step": 1, "key": "on" }
+      ]
+    }
+  ],
+  "presets": [
+    { "presetId": "init", "aiCallable": true },
+    { "presetId": "soft-motion", "aiCallable": true },
+    { "presetId": "guitar-drift", "aiCallable": true },
+    { "presetId": "drum-scatter", "aiCallable": true },
+    { "presetId": "coarse-dust", "aiCallable": true },
+    { "presetId": "fine-grain", "aiCallable": true },
+    { "presetId": "static-etch", "aiCallable": true },
+    { "presetId": "pad-orbit", "aiCallable": true },
+    { "presetId": "focused-travel", "aiCallable": true },
+    { "presetId": "full-travel", "aiCallable": true },
+    { "presetId": "doppler-rift", "aiCallable": false }
+  ]
+}
