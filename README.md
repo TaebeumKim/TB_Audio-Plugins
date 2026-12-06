@@ -6,6 +6,12 @@
 
 <!-- Keep only the latest three update dates. Add the newest date at the top whenever this repository is updated. -->
 
+## 2026-12-06
+
+TB Disperser 0.1.4 and TB Distortion 1.0.6 for macOS (Apple Silicon AU/VST3) from SVN r112: the editor header and logo slot grow to 48 px, with the window and its size limits adjusted to match (Disperser 840 × 448, Distortion 588 × 344). Both builds passed bundle version, arm64, moduleinfo and signature checks plus AU validation; new ZIPs and PKG installers are on the [SVN r112 release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-svn-r112-2026-12-06). Windows versions and prices are unchanged. PKGs are unsigned and not notarized.
+
+Fixed the macOS PKG installers: the SVN r109 PKGs for 31 plug-ins (AU and VST3) contained no plug-in files and installed only empty folders. All 62 PKGs are rebuilt from the verified release ZIPs on the [SVN r112 installers release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-macos-installers-svn-r112-2026-12-06); plug-in versions other than Disperser and Distortion are unchanged.
+
 ## 2026-12-02
 
 Added TB Convolusion 1.0.0 to the catalog with its canonical DISPLAY logo, feature mockup, verified Windows VST3 ZIP, and Windows installer.

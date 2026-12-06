@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-05T04:58:02+09:00",
+  "updatedAt": "2026-12-06T15:53:55+09:00",
   "hubVersion": "1.3.19",
   "languages": [
     {
@@ -189,18 +189,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "0.3.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Center-VST3-macOS-arm64.pkg",
-          "sha256": "fa4e5b0ad76c5feeed76e707bffe71fda0c5d86fe8c743ea38342de8efb7e899",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Center-VST3-macOS-arm64.pkg",
+          "sha256": "494f30b5c7e93b44ccabd5b7c8744791d3f06eccc904fad91bfb33bf0847ce50",
+          "sizeBytes": 4073566
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "0.3.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Center-AU-macOS-arm64.pkg",
-          "sha256": "db53d6422e920243fcdcb205865d8639c6422646b9328d9ce6b5dd25ce009dc1",
-          "sizeBytes": 2416
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Center-AU-macOS-arm64.pkg",
+          "sha256": "d59d23b67fea81d96917ccaf35ed2cf9cd213299d527ee2f15f94d2c7b8ea159",
+          "sizeBytes": 3966544
         }
       }
     },
@@ -271,24 +271,24 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.1.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Compressor-VST3-macOS-arm64.pkg",
-          "sha256": "c879c6c0e9df10f1fa2769f0cb8a41c937e7dc0313b6052bf698df7dbb4fdec9",
-          "sizeBytes": 2406
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Compressor-VST3-macOS-arm64.pkg",
+          "sha256": "c80ed2f20122da837dd185d481bbab26da52d8f690fba2211c66f187ca8f6fba",
+          "sizeBytes": 4709881
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.1.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Compressor-AU-macOS-arm64.pkg",
-          "sha256": "d0f0bbf45a22646ed713cfbb44bc50e5f65dbc6e8884360667bfc17fe3367e61",
-          "sizeBytes": 2414
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Compressor-AU-macOS-arm64.pkg",
+          "sha256": "6f02feb11b106679f4f94d43a9d3829210d563b3d0dd19f8ca366b8a8ecee8d3",
+          "sizeBytes": 4598266
         }
       }
     },
     {
       "id": "tb_distortion",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "latestUpdate": {
         "version": "2.1.0",
         "date": "2026-12-01",
@@ -323,18 +323,18 @@
       "macos": {
         "formats": {
           "vst3": {
-            "version": "1.0.5",
+            "version": "1.0.6",
             "bundleName": "TB-Distortion.vst3",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r109-2026-12-05/TB-Distortion-VST3-macOS-arm64.zip",
-            "sha256": "93a1c8eb51e997f92b821b1dd4c9765e0d0240ff690ee11c3c6181c09e1b0576",
-            "sizeBytes": 4785429
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r112-2026-12-06/TB-Distortion-VST3-macOS-arm64.zip",
+            "sha256": "94873bfec1942b69a5f9da03622d54e13a5cfa99f648ebf831dd97f4cbdd87bc",
+            "sizeBytes": 4785491
           },
           "au": {
-            "version": "1.0.5",
+            "version": "1.0.6",
             "bundleName": "TB-Distortion.component",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r109-2026-12-05/TB-Distortion-AU-macOS-arm64.zip",
-            "sha256": "4e74aca5b8ef7914711e2cb1ea16b607a9624214e86835abf78cc295b44cd288",
-            "sizeBytes": 4674747
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r112-2026-12-06/TB-Distortion-AU-macOS-arm64.zip",
+            "sha256": "95e0260d15ed8e13e894df43ac5ca0f7015272eea2b1addc734e62498e868b8f",
+            "sizeBytes": 4674825
           }
         }
       },
@@ -352,25 +352,25 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "arm64",
-          "version": "1.0.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Distortion-VST3-macOS-arm64.pkg",
-          "sha256": "abc0baa0407adeed77cc0d5b9926ae82ab9fc926c2623be1a98037bc8021dc0b",
-          "sizeBytes": 2405
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Distortion-VST3-macOS-arm64.pkg",
+          "sha256": "4a0f2e21bac70c898b136926104e8030494d7f95d408454a38e797281aee3eae",
+          "sizeBytes": 4784796
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
-          "version": "1.0.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Distortion-AU-macOS-arm64.pkg",
-          "sha256": "cd2ac1be71357eed31a641d99a03a195336b6140d04324dcafae3bda126cf190",
-          "sizeBytes": 2433
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Distortion-AU-macOS-arm64.pkg",
+          "sha256": "2dda6e1fb11a05dbcf0c9ede03860f5dc764a9c338ea7a843b1cf01214b9fd06",
+          "sizeBytes": 4674066
         }
       }
     },
     {
       "id": "tb_disperser",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "latestUpdate": {
         "version": "2.1.0",
         "date": "2026-12-01",
@@ -405,18 +405,18 @@
       "macos": {
         "formats": {
           "vst3": {
-            "version": "0.1.3",
+            "version": "0.1.4",
             "bundleName": "TB-Disperser.vst3",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r109-2026-12-05/TB-Disperser-VST3-macOS-arm64.zip",
-            "sha256": "cff7d3159ea67566b168a6155a35bdaaff884e4906f5d226d51b9e4ac7ca3370",
-            "sizeBytes": 4102575
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r112-2026-12-06/TB-Disperser-VST3-macOS-arm64.zip",
+            "sha256": "eca80c28357420135337ffa0bd3c4557d785be903e4cde03ff65376e16836be1",
+            "sizeBytes": 4102558
           },
           "au": {
-            "version": "0.1.3",
+            "version": "0.1.4",
             "bundleName": "TB-Disperser.component",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r109-2026-12-05/TB-Disperser-AU-macOS-arm64.zip",
-            "sha256": "dcd78e4657b60e025d09ca8a73cced9d63ad54c17321e039647b0ae4a0b53222",
-            "sizeBytes": 3997606
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r112-2026-12-06/TB-Disperser-AU-macOS-arm64.zip",
+            "sha256": "74fff05aa6db8e3d75a8ddddb90933a9c1678404dcafdcb9fb822637d488423f",
+            "sizeBytes": 3997604
           }
         }
       },
@@ -434,19 +434,19 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "arm64",
-          "version": "0.1.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Disperser-VST3-macOS-arm64.pkg",
-          "sha256": "547d10d54b2ddd340d9f54156561a2fe9808bca100b9d66493d55f7182b8aecb",
-          "sizeBytes": 2399
+          "version": "0.1.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Disperser-VST3-macOS-arm64.pkg",
+          "sha256": "5081c9945cd014e117f25051a99788da6a9f656887d8ad86a125330e7a1ea8d8",
+          "sizeBytes": 4101676
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
-          "version": "0.1.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Disperser-AU-macOS-arm64.pkg",
-          "sha256": "baacb6945e16446229d384533f1dde75e1168e16fac029604adda133eaa4524d",
-          "sizeBytes": 2420
+          "version": "0.1.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Disperser-AU-macOS-arm64.pkg",
+          "sha256": "0ceb6e61b4b0fd00fa1b77a32d35bc54768ef485f5f3d13bc82ee60fa7191ab6",
+          "sizeBytes": 3996994
         }
       }
     },
@@ -599,18 +599,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Colorizer-VST3-macOS-arm64.pkg",
-          "sha256": "ee726890b9b7d9ddb377757d2e1a9ce0701849d9263b5a0c356a5facb0965049",
-          "sizeBytes": 2406
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Colorizer-VST3-macOS-arm64.pkg",
+          "sha256": "fa701a11c2633db1d4f7f039ad623a69a3efc7579ffcea24ac1bf5ac865e0621",
+          "sizeBytes": 4093181
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Colorizer-AU-macOS-arm64.pkg",
-          "sha256": "f584c063a73f9cb508fbdedae76fdd3ab90e31f31a4952aa4faf7ef3f8075b3b",
-          "sizeBytes": 2419
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Colorizer-AU-macOS-arm64.pkg",
+          "sha256": "9629718be7728bcb0b9a9aff1989cc90176ca5af16dbfc6d6a82505931738531",
+          "sizeBytes": 3988732
         }
       }
     },
@@ -681,18 +681,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-InvertedFlanger-VST3-macOS-arm64.pkg",
-          "sha256": "dc3606907e2ef0a27e949993b5cc2eecd44dbabfcb29306b68a2144fc2f522da",
-          "sizeBytes": 2406
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-InvertedFlanger-VST3-macOS-arm64.pkg",
+          "sha256": "f544722cd2b50fb556ba53f1882a693c4731b3f82fb5ace032ebbb03e1a34965",
+          "sizeBytes": 4096575
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-InvertedFlanger-AU-macOS-arm64.pkg",
-          "sha256": "5c2453f85fcf39e7e8086a318201ad1f8d9c9648b2354fafc5e32f662f4d301c",
-          "sizeBytes": 2420
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-InvertedFlanger-AU-macOS-arm64.pkg",
+          "sha256": "5140b3fcffbdaae62b3fbcbf4464165cce6c23a1a7e0897d5e01cf6e8c718037",
+          "sizeBytes": 3993410
         }
       }
     },
@@ -763,18 +763,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-InvertedPhaser-VST3-macOS-arm64.pkg",
-          "sha256": "d04a24503ef6167177fc9f995cec14a8d937ca7995fe187332c26be98181a2d4",
-          "sizeBytes": 2406
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-InvertedPhaser-VST3-macOS-arm64.pkg",
+          "sha256": "c41397d047dc0e20c83ed7d5a70de75bc81d014f50a3aaac2b89df2d24264517",
+          "sizeBytes": 4114441
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-InvertedPhaser-AU-macOS-arm64.pkg",
-          "sha256": "893080e4b7c6b406e92322cf927c48554c7e7adfb6f577743f165d126d69e65a",
-          "sizeBytes": 2420
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-InvertedPhaser-AU-macOS-arm64.pkg",
+          "sha256": "e3f0246ea964cd6216171710593cf670059ecb32f8452026007336fa0cd88560",
+          "sizeBytes": 4009807
         }
       }
     },
@@ -927,18 +927,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.1.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-NoiseRemover-VST3-macOS-arm64.pkg",
-          "sha256": "ac5c2b9df477e25edcd3f888a7284823c7bcb9ffc3fcb6b955312ceec14e91c5",
-          "sizeBytes": 2409
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-NoiseRemover-VST3-macOS-arm64.pkg",
+          "sha256": "33efff46b8f7d925f58e589615ceff69ba74fb3a88955625e0e40e24dfc2232a",
+          "sizeBytes": 5347638
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.1.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-NoiseRemover-AU-macOS-arm64.pkg",
-          "sha256": "95f4ad3920942a12e6e2333df78d2bf2bb0af065d4330ffba2bafaa7c0493040",
-          "sizeBytes": 2417
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-NoiseRemover-AU-macOS-arm64.pkg",
+          "sha256": "b38fd681aff30d0866e3cd5154396f395035537a1b657ff2437a2ce88e376ca0",
+          "sizeBytes": 5237875
         }
       }
     },
@@ -1008,18 +1008,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.6",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-ParallelReverb-VST3-macOS-arm64.pkg",
-          "sha256": "c5604c618930fae34f63145681990029273648f6ed5fca158bafdcdc4c966060",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-ParallelReverb-VST3-macOS-arm64.pkg",
+          "sha256": "72d2f49349bfb387867e3351a41fa90180911beb24aeef675b2cc59509886b96",
+          "sizeBytes": 4719188
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.6",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-ParallelReverb-AU-macOS-arm64.pkg",
-          "sha256": "c178bea1e0e73345894b2d2e54d625234d884f03f725ffd5a077a2512e7324c4",
-          "sizeBytes": 2421
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-ParallelReverb-AU-macOS-arm64.pkg",
+          "sha256": "fa6d4e17ae708cd47f134703d16bf4a80f0eccb47554312a7862a1c0fe510f66",
+          "sizeBytes": 4610725
         }
       }
     },
@@ -1090,18 +1090,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.1.6",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Scrambler-VST3-macOS-arm64.pkg",
-          "sha256": "741bbbbc9dc0c1396cf697568147055ef0bbb53362ab7c3157252b037b193131",
-          "sizeBytes": 2404
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Scrambler-VST3-macOS-arm64.pkg",
+          "sha256": "ba6a4a9895c786a3d058fafd17aba36fb1630950d50060eeb4522a5730991ca5",
+          "sizeBytes": 3826643
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.1.6",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Scrambler-AU-macOS-arm64.pkg",
-          "sha256": "b0aad5cdebe470f507126cd4b7033de6bc0be1e8b370b21accee9d4f342419ce",
-          "sizeBytes": 2415
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Scrambler-AU-macOS-arm64.pkg",
+          "sha256": "251dc473e976ad9469c24753f6fae2538a68a5a6320bf09e71a4e4b95f255792",
+          "sizeBytes": 3719001
         }
       }
     },
@@ -1172,18 +1172,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-SpectralTransientShaper-VST3-macOS-arm64.pkg",
-          "sha256": "7c92a0d97125267d926eea2f7026cb1a420bb813f8104b6016bd42fa22fda39c",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-SpectralTransientShaper-VST3-macOS-arm64.pkg",
+          "sha256": "b8082d0a2aabc25fd6d8b0d21185b33f69f314531d3ce46ebeed414f7305ab8b",
+          "sizeBytes": 3904162
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-SpectralTransientShaper-AU-macOS-arm64.pkg",
-          "sha256": "1dcb4eaee7aa136d21d1d510c43f5818152c97ff88fc18b13d345171b43733b9",
-          "sizeBytes": 2422
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-SpectralTransientShaper-AU-macOS-arm64.pkg",
+          "sha256": "a6c7bccf29eefc5503daf0e108f38342a5974d684ad804be4dc571aafa658bd6",
+          "sizeBytes": 3794627
         }
       }
     },
@@ -1254,18 +1254,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-StepShifter-VST3-macOS-arm64.pkg",
-          "sha256": "58761ccea3dab9a4824029db5909e672ae31de74489190c3946f26acbf8df75f",
-          "sizeBytes": 2406
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-StepShifter-VST3-macOS-arm64.pkg",
+          "sha256": "23ec75e09d19d17fff44994a4ed3047745f9ec5d3d6d1b885ac03aaacf564940",
+          "sizeBytes": 4492735
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-StepShifter-AU-macOS-arm64.pkg",
-          "sha256": "40805d524a39a3e0452ec6df672416b2f06bf24c121553138b0d7f98a7643743",
-          "sizeBytes": 2421
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-StepShifter-AU-macOS-arm64.pkg",
+          "sha256": "8f5103265cecabad11f01c523b635fad21911e20406d52b1965ec4bb92a5ab42",
+          "sizeBytes": 4380035
         }
       }
     },
@@ -1336,18 +1336,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.6",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Tune-VST3-macOS-arm64.pkg",
-          "sha256": "3faaac37cf2aec6f2862fc767c7399a4c7c587263d7f3446b51e6026481e57e2",
-          "sizeBytes": 2405
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Tune-VST3-macOS-arm64.pkg",
+          "sha256": "366437df6f8cceda224a1530f6230ab70b6852d7375829cfa613fec96da035bf",
+          "sizeBytes": 5293336
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.6",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Tune-AU-macOS-arm64.pkg",
-          "sha256": "7f2e90cd5d5b2a056631304356e3a24423ad929171b43028c2b1028916d36328",
-          "sizeBytes": 2415
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Tune-AU-macOS-arm64.pkg",
+          "sha256": "f6816398c8e1368f3a631fb3e5f579ec338eb4630f5a96ea7736627194a65d20",
+          "sizeBytes": 5185590
         }
       }
     },
@@ -1418,18 +1418,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.10",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Volume-VST3-macOS-arm64.pkg",
-          "sha256": "62d23db515fa993c74d8851746439ddedefa799df3572705f529545e587608fa",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Volume-VST3-macOS-arm64.pkg",
+          "sha256": "4c5db957d922493fda7a0ae9fe7dec86f75421e6a2eecb743c94f053f9936771",
+          "sizeBytes": 4177327
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.10",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Volume-AU-macOS-arm64.pkg",
-          "sha256": "6d091f9e89fd6764a45d9b47111048aa95b78a0b623cbd34b6aecf17d6051620",
-          "sizeBytes": 2414
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Volume-AU-macOS-arm64.pkg",
+          "sha256": "1f56bd35352776b9f93ee8cb574ef85e66935ecda12efed41f72295a0aa86d4f",
+          "sizeBytes": 4073967
         }
       }
     },
@@ -1499,18 +1499,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Vocoder-VST3-macOS-arm64.pkg",
-          "sha256": "ca14917c83a7c299ceb8973efe909c71addc8d80c336d2c3f26e5c9fd7bd184c",
-          "sizeBytes": 2400
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Vocoder-VST3-macOS-arm64.pkg",
+          "sha256": "2bb4c038636dabc5d43fac13fcd530ee8858c8a4f463cfe1edb4d5efd83e007a",
+          "sizeBytes": 4727926
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Vocoder-AU-macOS-arm64.pkg",
-          "sha256": "d0c28d71a2eca481c57f1a84eaa916b7d89500a1cbb0dc181c65867a3f16cf7e",
-          "sizeBytes": 2414
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Vocoder-AU-macOS-arm64.pkg",
+          "sha256": "9c707c9275197c21ca764e94629a1d7f64f9028bc17b482997c4e2476c224ada",
+          "sizeBytes": 4613664
         }
       }
     },
@@ -1581,18 +1581,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-XYZPanner-VST3-macOS-arm64.pkg",
-          "sha256": "f63cfb44003a4bafa69830c640a51e7314b3fc87b236036e2e87533b8b026f7f",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-XYZPanner-VST3-macOS-arm64.pkg",
+          "sha256": "ba2e30cc41386459bcdaf2699ea7429e1dea063a97f7b43ac873c5e655c11807",
+          "sizeBytes": 3883254
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-XYZPanner-AU-macOS-arm64.pkg",
-          "sha256": "93ba2396e0dcd71be87951feb6c03918751a1754adb0dc4f4c28f2ca82fee364",
-          "sizeBytes": 2420
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-XYZPanner-AU-macOS-arm64.pkg",
+          "sha256": "a9950dc66a4018287726816ddad715fb46cda74c674c3094522eb1ce520739a8",
+          "sizeBytes": 3771195
         }
       }
     },
@@ -1663,18 +1663,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "0.4.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Limiter-VST3-macOS-arm64.pkg",
-          "sha256": "824f02d1d68fe9c81e561652045584a529c032cbb3e59a06a9ab7a84d52c1ed3",
-          "sizeBytes": 2402
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Limiter-VST3-macOS-arm64.pkg",
+          "sha256": "c6fd87c63a3cb35a124b7ec8192a5b2219602490ceee3cfdb0f074cee98539c3",
+          "sizeBytes": 4275986
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "0.4.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Limiter-AU-macOS-arm64.pkg",
-          "sha256": "5f602b55d3d40d8b8cfc41b1b3a29f12e3a74e810ee2ad640348316a01a2a59c",
-          "sizeBytes": 2420
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Limiter-AU-macOS-arm64.pkg",
+          "sha256": "f6a25153dcfd8e041b9b87d89240a5a8e24587b859e58ac910a8072706a2bce9",
+          "sizeBytes": 4167959
         }
       }
     },
@@ -1744,18 +1744,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "0.1.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-SubLow-VST3-macOS-arm64.pkg",
-          "sha256": "c327c10dbd9a475813933a3cdfe1f587905702270bf08c7c5c7bc3849d8ea3d7",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-SubLow-VST3-macOS-arm64.pkg",
+          "sha256": "46d56e0dac1381e52c471e1d991921927fef1bf1a0cb0f56c02bab6f664faf8f",
+          "sizeBytes": 4119758
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "0.1.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-SubLow-AU-macOS-arm64.pkg",
-          "sha256": "655195f65e237b61525bbffc14b5e6962ba26acf95bd6f8c5019dbcec1f66c67",
-          "sizeBytes": 2419
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-SubLow-AU-macOS-arm64.pkg",
+          "sha256": "ea9948b35bbcc7d90032c00875d9488ca05d39b385fc13ebd1e940ebb7b67ba7",
+          "sizeBytes": 4013671
         }
       }
     },
@@ -1826,18 +1826,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Delay-VST3-macOS-arm64.pkg",
-          "sha256": "d87d61588d03e1b63912fd08808383643a579bac1ab149f2d323abdee6de15f0",
-          "sizeBytes": 2399
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Delay-VST3-macOS-arm64.pkg",
+          "sha256": "c239bb09d0a75cb51514718a0d32fff24ee452543c90dd652b8aa1c9722e24fb",
+          "sizeBytes": 3288776
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.5",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Delay-AU-macOS-arm64.pkg",
-          "sha256": "39329697125dc605dde9c635898102ef5cd16437ac1c26364bfd39ca6fd3db34",
-          "sizeBytes": 2414
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Delay-AU-macOS-arm64.pkg",
+          "sha256": "5e75d8fce9c4df8a2aa294c9ae1bb19f9ee02c8b39ca86a0f6202f83e07b4010",
+          "sizeBytes": 3185459
         }
       }
     },
@@ -1908,18 +1908,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-PitchShifter-VST3-macOS-arm64.pkg",
-          "sha256": "63a73b571706645f0d930a9628353d38a78561d50d797b578b3fde1b05ea025a",
-          "sizeBytes": 2409
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-PitchShifter-VST3-macOS-arm64.pkg",
+          "sha256": "0dc5432bff713cbdfc4bd99a1a2ef13bc4f0c01e651adc82c0abba567e22be2f",
+          "sizeBytes": 4078396
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-PitchShifter-AU-macOS-arm64.pkg",
-          "sha256": "0cca3eed28a608da68250898957380e5aac44feaa1d3175464d3339f34b17d9b",
-          "sizeBytes": 2421
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-PitchShifter-AU-macOS-arm64.pkg",
+          "sha256": "3542e3d4776085ac7ae46a05d806307e9351851ab23d294911587e1f013d20ae",
+          "sizeBytes": 3973601
         }
       }
     },
@@ -1990,18 +1990,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Resonator-VST3-macOS-arm64.pkg",
-          "sha256": "38cc85f06e92106ae9038486c1ad7a1b27e2c76a6e96166a1a585a6862ae82ef",
-          "sizeBytes": 2399
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Resonator-VST3-macOS-arm64.pkg",
+          "sha256": "9c48991e6931cbb18d3762fd9a64c7f141dd7b56b5edccb9bcbd291e9de3de59",
+          "sizeBytes": 6582121
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Resonator-AU-macOS-arm64.pkg",
-          "sha256": "90bf5ed6cf575d3df22efc21094a2076d54af1101719abd5743fdeb4de7f067a",
-          "sizeBytes": 2421
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Resonator-AU-macOS-arm64.pkg",
+          "sha256": "32f39c514ac7837c8215e9ae687bb01e843a2eae50d1bd531cf7687603079f17",
+          "sizeBytes": 6478073
         }
       }
     },
@@ -2072,18 +2072,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-RingModulation-VST3-macOS-arm64.pkg",
-          "sha256": "4dfd5af34cb1e2d439abdc48e46604a2d5c4a1d2d6ebd008e85ffde6ae046ada",
-          "sizeBytes": 2407
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-RingModulation-VST3-macOS-arm64.pkg",
+          "sha256": "f712309707da88b6144111f61b9be9ca77544d1db931600629fffc9dae044b49",
+          "sizeBytes": 6202108
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-RingModulation-AU-macOS-arm64.pkg",
-          "sha256": "d0f8f0cae6b5fc29b823963154b5eee85754c36746077d796d7cc983e59a2572",
-          "sizeBytes": 2421
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-RingModulation-AU-macOS-arm64.pkg",
+          "sha256": "5dedcf611acac41d519c7f3ed5ec4fad5013f17513455a1cfbbf21202f9eda3a",
+          "sizeBytes": 6095118
         }
       }
     },
@@ -2154,18 +2154,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Recorder-VST3-macOS-arm64.pkg",
-          "sha256": "0ce8ae7605af003437db359c1b5e1e9788509a7365c4905bfbae26fc42a62609",
-          "sizeBytes": 2399
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Recorder-VST3-macOS-arm64.pkg",
+          "sha256": "399157f69a9ef356a4220ece94a4d44bc3e583b56e08e32ab101ffd5224fed04",
+          "sizeBytes": 3510692
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Recorder-AU-macOS-arm64.pkg",
-          "sha256": "ae2cc8ccf11ab60e7aeabca403f6bff7cd27a16b51efbf0c75e73bb2ab7691e0",
-          "sizeBytes": 2414
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Recorder-AU-macOS-arm64.pkg",
+          "sha256": "761a4898af349ecd0860a781d1719c7dbc91138750220df1077383df23c2ea04",
+          "sizeBytes": 3403087
         }
       }
     },
@@ -2236,18 +2236,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Shimmer-VST3-macOS-arm64.pkg",
-          "sha256": "be2ddfdd1c478e790417478b1fbf05217bf76f4bdeb65a7ca6db15be96b44791",
-          "sizeBytes": 2405
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Shimmer-VST3-macOS-arm64.pkg",
+          "sha256": "306784355bae06fd96122bfecd95b8e31f03eb090a2733bbb38773d33a83642d",
+          "sizeBytes": 4195168
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Shimmer-AU-macOS-arm64.pkg",
-          "sha256": "60d787e7a8407570da8e42f6fa8f93afcaf035b1679ca5f961eba3537f60d67c",
-          "sizeBytes": 2413
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Shimmer-AU-macOS-arm64.pkg",
+          "sha256": "23547b970119e19ca34f2a19a7ed6852a7f16eecf713462b486a8f58aff99379",
+          "sizeBytes": 4093512
         }
       }
     },
@@ -2300,18 +2300,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Exciter-VST3-macOS-arm64.pkg",
-          "sha256": "eb190ee8ac7c1bbb45a0f7ee9909be67755dda9d5139df5bfb2867f7853683bf",
-          "sizeBytes": 2401
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Exciter-VST3-macOS-arm64.pkg",
+          "sha256": "217d65348247c0418d3c2016b7e4987ef0de8082ebd4468aed73f204f3d97161",
+          "sizeBytes": 3827970
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Exciter-AU-macOS-arm64.pkg",
-          "sha256": "2c9ed38965ba2c00923650c9e37c59b89d29b77a9fdc3c361ccc5f66dab912eb",
-          "sizeBytes": 2422
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Exciter-AU-macOS-arm64.pkg",
+          "sha256": "c67ffaae50872d789aa26d250a945c5d662b0cf1a322fedf970f3d211f607589",
+          "sizeBytes": 3718349
         }
       },
       "macos": {
@@ -2391,18 +2391,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Tape-VST3-macOS-arm64.pkg",
-          "sha256": "327066f46834d5246e3df867069ca543d33c4aac50070d57fa4215c6d83400a5",
-          "sizeBytes": 2398
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Tape-VST3-macOS-arm64.pkg",
+          "sha256": "2b1ed17c98b830ae0dfd0ab4b944ce06fa03f66bb7e62fd62b65a14efb7a5918",
+          "sizeBytes": 3051845
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Tape-AU-macOS-arm64.pkg",
-          "sha256": "31f7ef208ddc68c3d90171e0c5d4f1beb9136279f7fd565c285b9a56fcd9cd95",
-          "sizeBytes": 2411
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Tape-AU-macOS-arm64.pkg",
+          "sha256": "2a9daaa42aa8ea100090e3cd4f3e233345b22df715e3c6bab231d66b609f3804",
+          "sizeBytes": 2947008
         },
         "windowsVst3": {
           "kind": "installer",
@@ -2464,18 +2464,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-DeEsser-VST3-macOS-arm64.pkg",
-          "sha256": "527d962651e52977e9642fa19555f9c4ef2be66e3da719a82dc6a3493fbcb6e8",
-          "sizeBytes": 2404
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-DeEsser-VST3-macOS-arm64.pkg",
+          "sha256": "c1561e868dcbec1d6e7ccf930e043932b87b7ea4eeb90ca93a4488f85f3c8839",
+          "sizeBytes": 4677704
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-DeEsser-AU-macOS-arm64.pkg",
-          "sha256": "bad2b8c5901f74de96c907096f99e6b4d2860e873a894cb02390a2b3345682d4",
-          "sizeBytes": 2413
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-DeEsser-AU-macOS-arm64.pkg",
+          "sha256": "23ab6eaf35560594ad6edf638b63718a53f2f5893b68043e2b92ab01c16c89d7",
+          "sizeBytes": 4569253
         }
       },
       "macos": {
@@ -2546,18 +2546,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-FilterTable-VST3-macOS-arm64.pkg",
-          "sha256": "cbc7f55d1d91c6d958c24da0a6fb8dad0248898ad44b7e875f08674167902c09",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-FilterTable-VST3-macOS-arm64.pkg",
+          "sha256": "bee25a76b7ab0c6a05118d1e14c65db819365e47efe6fb234e812f42f2b21430",
+          "sizeBytes": 4787453
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.3",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-FilterTable-AU-macOS-arm64.pkg",
-          "sha256": "20912b3c6554e9abf09e85a58358df5f19ebf9d5cf44bf94c5aa5c29b245806c",
-          "sizeBytes": 2416
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-FilterTable-AU-macOS-arm64.pkg",
+          "sha256": "3fe5a3b4b729f7134dbc4b7cd31e2636026fc805d221315e5f92720d8d1dd1de",
+          "sizeBytes": 4677315
         }
       },
       "macos": {
@@ -2627,18 +2627,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-GrainPhaser-VST3-macOS-arm64.pkg",
-          "sha256": "40b5d105b6b8a219ffbb8ae1dc00e58ebbd7e8dab8bfeb646c2498a4d3c54a02",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-GrainPhaser-VST3-macOS-arm64.pkg",
+          "sha256": "a4f9503fcedf403dc6bd7b137ff3406cb47529faf7f3e160d83469f195c2a649",
+          "sizeBytes": 4554445
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-GrainPhaser-AU-macOS-arm64.pkg",
-          "sha256": "95bff82d66108fcf9511be46400d2a98567a4d3f4f8a0e3c8e604a4413c582d4",
-          "sizeBytes": 2414
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-GrainPhaser-AU-macOS-arm64.pkg",
+          "sha256": "ad2b03e45e76531f0a9cadd87c5afcebb5bfd9f5b24b22e0d0ac381ddbb2a918",
+          "sizeBytes": 4442616
         }
       },
       "macos": {
@@ -2919,18 +2919,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Louder-VST3-macOS-arm64.pkg",
-          "sha256": "589a2e87a930642ed01e588ea2c57b7eb1d2a10e8a32a75c49be369e60d48464",
-          "sizeBytes": 2402
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Louder-VST3-macOS-arm64.pkg",
+          "sha256": "5018b2c411770ae68c6ebfcee67012e7797e9c9968e6b2ae8441ae29c936e942",
+          "sizeBytes": 4711828
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Louder-AU-macOS-arm64.pkg",
-          "sha256": "378a916609840f87b74e725f72baa246a1fc83917d2c32da5c4386ecaacb7bac",
-          "sizeBytes": 2414
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Louder-AU-macOS-arm64.pkg",
+          "sha256": "8c412ab892b4d88a253498ca11d00af8a75232d7b847a4eb2adcbba38453b8b6",
+          "sizeBytes": 4601644
         }
       },
       "macos": {
@@ -3002,18 +3002,18 @@
           "format": "VST3",
           "architecture": "arm64",
           "version": "1.0.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Convolusion-VST3-macOS-arm64.pkg",
-          "sha256": "c8fdf9619ae9af42197fcb0bcef27c311cf97e0b92e91354b7f1f1d255de3612",
-          "sizeBytes": 2403
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Convolusion-VST3-macOS-arm64.pkg",
+          "sha256": "4a66a228ad6f2659e1db32be37e10bf70a11fa099f283b86d18e26232c3e8d57",
+          "sizeBytes": 4717528
         },
         "macosAu": {
           "kind": "installer",
           "format": "AU",
           "architecture": "arm64",
           "version": "1.0.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r109-2026-12-05/TB-Convolusion-AU-macOS-arm64.pkg",
-          "sha256": "91f9ab8c115f5b7a7658731ea241377a3289aa4bb87b8bc84a738f962f2e002f",
-          "sizeBytes": 2419
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-Convolusion-AU-macOS-arm64.pkg",
+          "sha256": "6418ae860b01de16b686ed2e50012341b6d1a067f85dd15efc4166591cbd3335",
+          "sizeBytes": 4610984
         }
       },
       "macos": {
