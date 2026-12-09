@@ -6,6 +6,12 @@
 
 <!-- Keep only the latest three update dates. Add the newest date at the top whenever this repository is updated. -->
 
+## 2026-12-10
+
+Added TB Tube 1.0.0 to the catalog with its canonical DISPLAY logo, verified Windows VST3 ZIP, and Windows installer. TB Tube is a mastering tube saturator with seven models, an input-history density, a switchable Signature path, and a 135-preset bank.
+
+Human repeated A/B listening, DAW coverage beyond Cubase 14, the macOS build, and code signing remain open for TB Tube and are tracked in its RELEASE_QA.md.
+
 ## 2026-12-06
 
 TB Disperser 0.1.4 and TB Distortion 1.0.6 for macOS (Apple Silicon AU/VST3) from SVN r112: the editor header and logo slot grow to 48 px, with the window and its size limits adjusted to match (Disperser 840 × 448, Distortion 588 × 344). Both builds passed bundle version, arm64, moduleinfo and signature checks plus AU validation; new ZIPs and PKG installers are on the [SVN r112 release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-svn-r112-2026-12-06). Windows versions and prices are unchanged. PKGs are unsigned and not notarized.
@@ -115,7 +121,7 @@ Professional English scripts and rendered 25–50 second MP3 voiceovers are avai
 
 ## 📦 Included Plug-ins
 
-The catalog currently contains 37 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
+The catalog currently contains 38 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
 
 Detailed manuals for the established catalog set are available in English, Korean, Simplified Chinese, Japanese, Spanish, Russian, German, French, Brazilian Portuguese, Italian, Dutch, Swedish, Polish, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, and Czech. Browse the [multilingual manual index](Documents/README.md) to download PDFs by language.
 

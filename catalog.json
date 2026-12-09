@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-06T15:53:55+09:00",
+  "updatedAt": "2026-12-10T01:24:13+09:00",
   "hubVersion": "1.3.19",
   "languages": [
     {
@@ -3032,6 +3032,53 @@
             "sha256": "5aae018ff453a8dce157d5990a13a09192d3d18a5ae7cc09bb8ea534f68f822a",
             "sizeBytes": 4611532
           }
+        }
+      }
+    },
+    {
+      "id": "tb_tube",
+      "updatedAt": "2026-12-10",
+      "latestUpdate": {
+        "version": "1.0.0",
+        "date": "2026-12-10",
+        "notesKo": [
+          "마스터 버스를 위한 진공관 새추레이터를 첫 공개 버전으로 냈습니다. 모델 7종, 입력 이력에 반응하는 밀도, 어택 보호·저역 올패스·그레인·에어 틱을 묶은 Signature 경로를 담았습니다.",
+          "프리셋 135개를 넣었습니다. 시작점 8개와 시그니처 11개, 그리고 악기별 사용처 38종을 Touch·Balance·Push 세 단계로 펼친 114개입니다.",
+          "Windows x64 Release 빌드에서 DSP·상태 543건, 실제 VST3 호스트 31건, 네 인스턴스 동시 처리 45건, UI 37건, 청취 렌더 468건을 통과했습니다. 사람의 반복 청감 A/B와 Cubase 외 DAW 검수, macOS 빌드와 코드 서명은 아직입니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_tube.png",
+        "descriptionKo": "원음의 어택과 정위를 지키면서 배음과 밀도를 더하는 마스터링용 진공관 새추레이터입니다.",
+        "tags": [
+          "Saturation",
+          "Harmonics",
+          "Mastering"
+        ],
+        "order": 38,
+        "visible": true
+      },
+      "name": "TB Tube",
+      "version": "1.0.0",
+      "category": "Distortion",
+      "price": 7,
+      "description": "Tube saturation for the master bus.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_tube.png?v=1.0.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tube.zip?v=1.0.0",
+        "sha256": "719ca7fac4c044c0edae7f568f5002a81460cf09e16f08153fa8cbbd6fca9e70",
+        "sizeBytes": 4345755
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-10/TB-Tube-1.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "3149836821742c3324b1fdbe9479d63bc6a7c44be196ff6c22e725438e1a46b8",
+          "sizeBytes": 8530432
         }
       }
     }
