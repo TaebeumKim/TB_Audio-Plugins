@@ -10,6 +10,8 @@
 
 TB EQ 2.1.0 for Windows adds reference-spectrum loading, capture and level-normalized difference display, and corrects short and oversized processing-block handling. The VST3 host contract is unchanged apart from the version. The macOS downloads and price are unchanged; manual DAW listening and installer execution remain unverified. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-eq-windows-v2.1.0).
 
+TB Tube 1.0.1 for Windows fixes Grain texture timing when automation crosses zero. Host block sizes now produce consistent results. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-tube-windows-v1.0.1).
+
 ## 2026-12-10
 
 Added TB Tube 1.0.0 to the catalog with its canonical DISPLAY logo, verified Windows VST3 ZIP, and Windows installer. TB Tube is a mastering tube saturator with seven models, an input-history density, a switchable Signature path, and a 135-preset bank.
