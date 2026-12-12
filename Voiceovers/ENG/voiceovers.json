@@ -48,11 +48,6 @@
       "script": "Meet TB Inverted Phaser—a sharper, more forceful take on phase modulation. Instead of adding an all-pass-shifted copy to the dry signal, it subtracts that copy, producing deep cancellation notches with hard, defined edges. Control up to twelve stages, shape the spacing and density of the comb-like pattern, and drive the motion with five LFO forms plus random jitter. Independent Amount and Mix levels can move from structured dry-wet motion to exposed, highly colored residual textures. An integrated analyzer shows the incoming spectrum and the filter response together. For pads, sustained chords, and harmonic material, TB Inverted Phaser creates focused movement with a distinctly aggressive signature."
     },
     {
-      "source_folder": "TB_JewelDiggerAndFinder",
-      "display_name": "TB Jewel Digger and Finder",
-      "script": "Meet TB Jewel Digger and Finder—a pitch-aware resonant shimmer processor that discovers the hidden harmonic jewels inside a sound. Its scale-aligned filter bank uses Base Note, Scale, and Density to select musical resonances, then sends only those chosen components into an octave-up shimmer loop. The result is not a generic reverb washing over everything. It is a focused crystalline layer that grows above pads, guitars, piano, vocal tails, field recordings, and ambience while respecting the harmonic center. For ambient and cinematic production, TB Jewel Digger and Finder delivers luminous space, controlled motion, and a powerful sense of harmony without sacrificing the original source."
-    },
-    {
       "source_folder": "TB_Limiter",
       "display_name": "TB Limiter",
       "script": "Meet TB Limiter—a professional, stereo-linked true-peak mastering limiter built around eight decisive controls. Drive density with Input, set an independent final Ceiling, shape micro-peaks with Enhance, and control recovery through Release and program-aware RMS Assist. RMS Balance can gently correct persistent left-right energy drift, while Attack determines how the fixed two-millisecond lookahead shapes each future peak. Fixed high-quality oversampling, latency-aligned bypass, and independent true-peak verification keep performance predictable from forty-four point one to one hundred ninety-two kilohertz. Optional sixteen- or twenty-four-bit TPDF dither completes the final delivery stage. TB Limiter delivers loud, controlled masters with precision—not hidden processing."
@@ -91,11 +86,6 @@
       "source_folder": "TB_Shimmer",
       "display_name": "TB Shimmer",
       "script": "Meet TB Shimmer—a professional granular shimmer environment where fragments of sound become a rising, evolving prism. Real-time grains can shift in pitch, reverse, scatter across stereo space, and vary independently in level, position, and tuning. Each generation can climb through pitch-shifted feedback, then pass through early all-pass diffusion into a spacious eight-line late reverb network. The result moves from smooth bloom to bright sparks, from raw particles to a wide, floating cloud, without building a risky multi-plug-in feedback chain. On pads, guitars, vocals, keys, and rhythmic loops, TB Shimmer creates luminous motion, powerful depth, and a polished cinematic tail."
-    },
-    {
-      "source_folder": "TB_StepShifter",
-      "display_name": "TB Step Shifter",
-      "script": "Meet TB Step Shifter—a spectral harmonic shifter that transforms pitch without simply resampling the entire spectrum. It tracks the input’s fundamental frequency, isolates the harmonic series, and moves selected harmonics to new positions while preserving the source’s timing. In Pitch Shift mode, the detected series is relocated. In Colorize mode, the fundamental can remain grounded while upper harmonics are retuned for a new tonal identity. Step defines how much of the harmonic structure moves, and Dry/Wet Mix controls the final impact. On vocals, acoustic guitar, pads, and other clearly pitched material, TB Step Shifter creates precise, unusual color with a professional edge that conventional pitch shifting cannot match."
     },
     {
       "source_folder": "TB_SubLow",

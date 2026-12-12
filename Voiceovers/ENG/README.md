@@ -1,6 +1,6 @@
 # English Plugin Description Voiceovers
 
-These 28 voiceovers cover 26 of the 29 products in the current public GitHub `catalog.json`, plus two additional local products: TB Audio Player and TB Board. Scripts use each product's `PRODUCT_BRIEF.md` when available, with local manuals, release notes, and implemented controls used for catalog products that do not have a dedicated brief.
+These 26 voiceovers describe the products listed below. Scripts use each product's `PRODUCT_BRIEF.md` when available, with local manuals, release notes, and implemented controls used for catalog products that do not have a dedicated brief.
 
 - Direction: professional, energetic, selectively emphatic
 - Voice: `en-US-GuyNeural`
@@ -8,7 +8,6 @@ These 28 voiceovers cover 26 of the 29 products in the current public GitHub `ca
 - Format: mono MP3, 24 kHz, 48 kbps
 - Required duration: 25–50 seconds
 - Verified duration range: 32.81–43.27 seconds
-- Public catalog coverage: 26 of 29 products
 - Source scripts: `voiceovers.json`
 - Rendered audio: `audio/`
 
@@ -23,7 +22,6 @@ These 28 voiceovers cover 26 of the 29 products in the current public GitHub `ca
 | `TB_Distotion` | TB Distortion | 36.96 s |
 | `TB_Colorizer` | TB Colorizer | 38.57 s |
 | `TB_InvertedPhaser` | TB Inverted Phaser | 39.38 s |
-| `TB_JewelDiggerAndFinder` | TB Jewel Digger and Finder | 37.97 s |
 | `TB_Limiter` | TB Limiter | 43.27 s |
 | `TB_NoiseRemover` | TB Noise Remover | 40.82 s |
 | `TB_PitchShifter` | TB Pitch Shifter | 39.48 s |
@@ -32,7 +30,6 @@ These 28 voiceovers cover 26 of the 29 products in the current public GitHub `ca
 | `TB_RingModulation` | TB Ring Modulation | 40.20 s |
 | `TB_Scrambler` | TB Scrambler | 40.25 s |
 | `TB_Shimmer` | TB Shimmer | 37.99 s |
-| `TB_StepShifter` | TB Step Shifter | 41.28 s |
 | `TB_SubLow` | TB SubLow | 40.46 s |
 | `TB_Vocoder` | TB Vocoder | 37.68 s |
 | `TB_Compressor` | TB Compressor | 40.51 s |

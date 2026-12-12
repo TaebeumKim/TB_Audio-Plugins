@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-10T01:24:13+09:00",
+  "updatedAt": "2026-12-12T13:25:21+09:00",
   "hubVersion": "1.3.19",
   "languages": [
     {
@@ -779,88 +779,6 @@
       }
     },
     {
-      "id": "tb_jewel_digger",
-      "updatedAt": "2026-12-01",
-      "latestUpdate": {
-        "version": "1.3.1",
-        "date": "2026-12-01",
-        "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.3.1로 정렬했습니다."
-        ]
-      },
-      "portfolio": {
-        "image": "assets/plugins/tb_jewel_digger.png",
-        "descriptionKo": "높은 배음과 반짝이는 잔향을 더해 숨은 디테일을 드러냅니다.",
-        "tags": [
-          "Harmonics",
-          "Shimmer",
-          "Spectral"
-        ],
-        "order": 9,
-        "visible": true
-      },
-      "name": "TB Jewel Digger & Finder",
-      "version": "1.3.1",
-      "category": "Creative",
-      "price": 1,
-      "description": "Harmonic enhancement.",
-      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_jewel_digger.png?v=1.3.1",
-      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
-      "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_JewelDiggerAndFinder.zip?v=1.3.1",
-        "sha256": "58dfb4f1054eed6d932b303ec545e8cefe10a2667fa81865c76c3bc9aa292ba9",
-        "sizeBytes": 3243217
-      },
-      "macos": {
-        "formats": {
-          "vst3": {
-            "version": "1.0.2",
-            "bundleName": "TB-JewelDiggerAndFinder.vst3",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r36-full-audit-2026-08-05/TB-JewelDiggerAndFinder-VST3-macOS-arm64.zip",
-            "sha256": "a1345bb40bcb016a0d29ee4691b0746c0a62e28966c6b6c5c7ee2c2f6441eceb",
-            "sizeBytes": 3078352
-          },
-          "au": {
-            "version": "1.0.2",
-            "bundleName": "TB-JewelDiggerAndFinder.component",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r36-full-audit-2026-08-05/TB-JewelDiggerAndFinder-AU-macOS-arm64.zip",
-            "sha256": "c92599c7951108eb8425c74ce93c4090911d594824b689f0f282405c297e0657",
-            "sizeBytes": 2973245
-          }
-        }
-      },
-      "webDownloads": {
-        "windowsVst3": {
-          "kind": "installer",
-          "format": "VST3",
-          "architecture": "x64",
-          "version": "1.3.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Jewel-Digger-1.3.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "8b08c2d32b58019c8aa274b6e2d4a98a9ae3d36a8288613037e8c49827380b34",
-          "sizeBytes": 4672332
-        },
-        "macosVst3": {
-          "kind": "installer",
-          "format": "VST3",
-          "architecture": "arm64",
-          "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-2026-08-11/TB-JewelDiggerAndFinder-VST3-macOS-arm64.pkg",
-          "sha256": "105043662dbbf216057dc035bcffa2aca6d359637fe4a7ff8c97d32f5c3f7b01",
-          "sizeBytes": 3076543
-        },
-        "macosAu": {
-          "kind": "installer",
-          "format": "AU",
-          "architecture": "arm64",
-          "version": "1.0.2",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-2026-08-11/TB-JewelDiggerAndFinder-AU-macOS-arm64.pkg",
-          "sha256": "cd25dc523c02711329c1f606cca8cd26383523435d2e07dd2eb4be75c2cf058a",
-          "sizeBytes": 2972148
-        }
-      }
-    },
-    {
       "id": "tb_noise_remover",
       "updatedAt": "2026-12-05",
       "latestUpdate": {
@@ -1184,88 +1102,6 @@
           "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-SpectralTransientShaper-AU-macOS-arm64.pkg",
           "sha256": "a6c7bccf29eefc5503daf0e108f38342a5974d684ad804be4dc571aafa658bd6",
           "sizeBytes": 3794627
-        }
-      }
-    },
-    {
-      "id": "tb_step_shifter",
-      "updatedAt": "2026-12-05",
-      "latestUpdate": {
-        "version": "2.2.1",
-        "date": "2026-12-01",
-        "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 2.2.1로 정렬했습니다."
-        ]
-      },
-      "portfolio": {
-        "image": "assets/plugins/tb_step_shifter.png",
-        "descriptionKo": "배음을 계단처럼 이동시켜 반복적이고 디지털한 피치 움직임을 만듭니다.",
-        "tags": [
-          "Beta",
-          "Harmonics",
-          "Pitch"
-        ],
-        "order": 14,
-        "visible": true
-      },
-      "name": "TB Step Shifter (Beta)",
-      "version": "2.2.1",
-      "category": "Creative",
-      "price": 1,
-      "description": "Harmonic pitch shifting.",
-      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_step_shifter.png?v=2.2.1",
-      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
-      "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_StepShifter.zip?v=2.2.1",
-        "sha256": "a266253d3da92358bbb38a9725a506fc0f90706826f0c4ee2e318b52be7417f1",
-        "sizeBytes": 3613326
-      },
-      "macos": {
-        "formats": {
-          "vst3": {
-            "version": "1.0.4",
-            "bundleName": "TB-StepShifter.vst3",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r109-2026-12-05/TB-StepShifter-VST3-macOS-arm64.zip",
-            "sha256": "76807213a1685fe8d07501344fb0e82893c77f04d20c0e96e99d955b3fc8e4a9",
-            "sizeBytes": 4494290
-          },
-          "au": {
-            "version": "1.0.4",
-            "bundleName": "TB-StepShifter.component",
-            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r109-2026-12-05/TB-StepShifter-AU-macOS-arm64.zip",
-            "sha256": "7a0fe508ba29f34434a95fda67de33d6105a501b227a19bde70bf313d0ff0e83",
-            "sizeBytes": 4380751
-          }
-        }
-      },
-      "webDownloads": {
-        "windowsVst3": {
-          "kind": "installer",
-          "format": "VST3",
-          "architecture": "x64",
-          "version": "2.2.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Step-Shifter-2.2.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "27ed7c438509ab70cbb855a0d577c82754ba49796d6ffb3353515db0c96be23a",
-          "sizeBytes": 4944339
-        },
-        "macosVst3": {
-          "kind": "installer",
-          "format": "VST3",
-          "architecture": "arm64",
-          "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-StepShifter-VST3-macOS-arm64.pkg",
-          "sha256": "23ec75e09d19d17fff44994a4ed3047745f9ec5d3d6d1b885ac03aaacf564940",
-          "sizeBytes": 4492735
-        },
-        "macosAu": {
-          "kind": "installer",
-          "format": "AU",
-          "architecture": "arm64",
-          "version": "1.0.4",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r112-2026-12-06/TB-StepShifter-AU-macOS-arm64.pkg",
-          "sha256": "8f5103265cecabad11f01c523b635fad21911e20406d52b1965ec4bb92a5ab42",
-          "sizeBytes": 4380035
         }
       }
     },

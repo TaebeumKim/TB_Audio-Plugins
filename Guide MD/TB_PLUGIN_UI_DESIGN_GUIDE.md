@@ -239,14 +239,12 @@ TB UI는 기능을 나열한 소프트웨어 패널이 아니라, 그래픽 디�
 | `TB_Disperser` | `#D83A45` Phase Ruby / `#8FA6B8` Delay Slate | 메인 포인터·그룹딜레이 곡선 / 주파수 마커·지연 영역 | 고유 HEX 조합 |
 | `TB_EQ` | `#3FC8E4` LED Cyan / `#E1AD66` Dynamic Amber / `#9C82E8` Spectral Violet / `#6BAF5E` Mid Leaf / `#EF78B8` Side Pink | LED 링·응답 곡선·활성 상태 / 다이내믹 밴드 / 스펙트럴 밴드 / Mid 채널 / Side 채널 | 고유 HEX 조합. LED Cyan은 `#54D3FF`(`TB_NoiseRemover`)와 dE 약 12로 근접하므로 두 제품을 나란히 놓고 비교할 것 |
 | `TB_InvertedFlanger` | `#C9A253` Antique Brass / `#E6C684` Scope Gold | 노브 포인터·레이블 / 출력 파형 | 고유 HEX 조합 |
-| `TB_InvertedPhaser` | `#E07D73` Coral Red / `#C0DDCA` Pale Mint | 메인 포인터 / 입력 스펙트럼 | `TB_StepShifter`와 동일 |
-| `TB_JewelDiggerAndFinder` | `#79C9C3` Mineral Teal / `#D99063` Earth Orange | Find 모드 / Dig 모드 | 고유 HEX |
+| `TB_InvertedPhaser` | `#E07D73` Coral Red / `#C0DDCA` Pale Mint | 메인 포인터 / 입력 스펙트럼 |  |
 | `TB_Limiter` | `#F1E8D2` Calibration Ivory / `#91A2B5` Peak Steel | 노브 포인터·Ceiling 기준 마커 / True Peak 수치·보조 분석 | 밝은 교정 표식과 저채도 피크 분석의 고유 조합 |
 | `TB_MultiBandCompressor` | `#C65350` Signal Red / `#7088B2` Slate Blue / `#4F805F` Control Green / `#A94B49` Oxide Red / `#3F7558` Console Green / `#4D6FA8` Enamel Blue / `#C7C1AD` Calibration Ivory / `#AA985D` Aged Brass / `#817C66` Dark Pale Yellow / `#20242C`·`#141820` Graph Depth | Delta·Bypass·header `C` / input spectrum·sidechain·analyzer action·header `M` / 일반 On·header `B` / Band 1–4의 낮은 alpha zone fill·outline / 비활성 tick·cap tint / 현재값 tick·marker / 단일 actual DSP response·0 dB datum / plot-only background | charcoal/graphite 바탕의 저채도 studio set. Custom editor 표시명은 정확히 `Multi Band Compressor`이고 M/B/C는 `#7088B2/#4F805F/#C65350`, 나머지 문자는 `#D9DAE1`이다. Aged Brass는 작은 calibration tick/marker에만 제한하고 주황 concept accent로 확장하지 않는다. Pointer-free neutral raster Bakelite body는 회전시키지 않고 cap tint·marker·값만 procedural layer로 표시한다. Analyzer 중심 UI에서 85% 판독성과 8개의 균등한 100 px pitch를 확보하기 위해 visible rotary `50 px`를 사용하며, 이는 `41 px` 기본값의 근거 있는 제품 예외다. Response plot은 물리 top/zero/bottom `38/188/338`과 150 px 양 half를 유지하되 `+12/+6/0/-24/-48 dB`를 piecewise 매핑한다. Plot 전폭의 `#817C66`, alpha `1.0`, `3.0 px` rounded stroke 하나가 idle/outside-band에서는 0 dB datum이고 active 구간만 actual DSP gain에 따라 변형된다. Range maximum은 node Y로만 표시하며 별도 fixed datum, configured/red overlay, gain fill/shadow/gradient는 금지한다. INPUT은 같은 log-frequency X에서 독립 `0…-96 dBFS` Y축과 top `0 dBFS` caption을 사용한다. Stereo Link host parameter/state/DSP는 호환성을 위해 유지하지만 custom editor에는 `LINK` control/label/bounds/hit target을 두지 않는다. `TB_Limiter`의 Ivory/Steel과 나란히 비교해 단일 dark-pale-yellow live response와 4-band set으로 제품 식별을 확인할 것 |
 | `TB_NoiseRemover` | `#E8A13C` Signal Amber / `#E7E2D2` Bakelite Cream | 활성 LED·입력 스펙트럼 / 각인 텍스트 | 앰버 계열 근접군과 비교 필요 |
-| `TB_ParallelReverb` | `#2F9C45` Glue Enamel Green (`#4FBF63`→`#187A33`) / `#F18C17` Bright Enamel Orange (`#FFAB3D`→`#C96C07`) / `#A3183F` Space Enamel Crimson (`#C62C55`→`#77102C`) / `#E07D73` Coral Red | 세 병렬 리버브 엔진 / 공통 포인터 | 공통 포인터가 `TB_InvertedPhaser`, `TB_StepShifter`와 동일 |
-| `TB_SpectralTransientShaper` | `#E7A05F` Attack Amber / `#8FC9AD` Sustain Mint / `#E07D73` Coral Red | Attack / Sustain / 공통 활성 상태 | 공통 활성색이 `TB_InvertedPhaser`, `TB_StepShifter`와 동일 |
-| `TB_StepShifter` | `#E07D73` Coral Red / `#C0DDCA` Pale Mint | 메인 포인터 / 보조 시각화 | `TB_InvertedPhaser`와 동일 |
+| `TB_ParallelReverb` | `#2F9C45` Glue Enamel Green (`#4FBF63`→`#187A33`) / `#F18C17` Bright Enamel Orange (`#FFAB3D`→`#C96C07`) / `#A3183F` Space Enamel Crimson (`#C62C55`→`#77102C`) / `#E07D73` Coral Red | 세 병렬 리버브 엔진 / 공통 포인터 | 공통 포인터가 `TB_InvertedPhaser`와 동일 |
+| `TB_SpectralTransientShaper` | `#E7A05F` Attack Amber / `#8FC9AD` Sustain Mint / `#E07D73` Coral Red | Attack / Sustain / 공통 활성 상태 | 공통 활성색이 `TB_InvertedPhaser`와 동일 |
 | `TB_Vocoder` | `#F0005A` Laser Crimson / `#0047FF` Spectral Cobalt | 메인 포인터·활성 상태·모듈레이터 표시 / 캐리어·대비 표시 | 고유 HEX 조합 |
 | `TB_XYZPanner` | `#ED9251` Spatial Orange / `#78C4BD` Spatial Teal | 메인 포인터 / 공간 그리드 | 고유 HEX |
 | `TB_Distortion` | `#D6E04A` Voltage Lime / `#7086FF` Jitter Indigo | 메인 포인터와 활성 범위 / TB 변조 표시 | 고유 HEX 조합 |
@@ -941,10 +939,9 @@ painter-order를 적용해 후면 요소를 전면 몸통·꼬리·액세서리�
 | `TB_Disperser` | 몸체 뒤부터 외곽선이 가까운 두 위상 경로로 갈라지고 꼬리에서 다시 합쳐지는 마크 |
 | `TB_Distortion` | 입·몸체·눈·꼬리의 경로 자체가 같은 큰 pixel grid에 맞춰 계단화된 마크 |
 | `TB_EQ` | 같은 크기·색·높이의 동일 마크 3개가 등간격으로 반복됨 |
-| `TB_GenderChanger` / `TB_Colorizer` | 별도 색 띠 없이 마크 자신의 획이 머리부터 꼬리까지 과장된 gradient로 바뀜 |
+| `TB_Colorizer` | 별도 색 띠 없이 마크 자신의 획이 머리부터 꼬리까지 과장된 gradient로 바뀜 |
 | `TB_InvertedFlanger` | V자 주둥이와 두 눈을 남기고 몸체 전체를 좌향 비행기 fuselage·wing·tail 실루엣으로 재작도한 마크 |
 | `TB_InvertedPhaser` | **상하 반전**된 전체 몸체가 중심 주위에서 단계적으로 회전하며 휘어지는 rotational distortion 마크. 꼬리만 돌린 twirl로 끝내지 않는다. |
-| `TB_JewelDiggerAndFinder` | 몸체 뒤 흐름과 연결된 곡괭이는 날 끝을 더 길고 날카롭게 만들고, 곡괭이 왼쪽에 작은 4-point 반짝임 하나를 둔다. |
 | `TB_Limiter` | 단일 ceiling 선에 등·꼬리가 맞닿고 그 아래에서 강하게 압축되며 원형 눈 내부가 교차선으로 바뀐 마크 |
 | `TB_NoiseRemover` | 원형 피시와 접힌 이중 꼬리를 유지하고 실제로 두꺼운 headphone을 착용한 모습으로 그린다. 꼬리 위의 headband는 `M181 211 C186 151 209 119 240 120 C266 121 291 140 303 168 L279 178 C271 158 257 146 241 146 C219 146 205 169 202 215 Z`의 흰색 fill·stroke 없음 면이며, 끝단이 ear-cup unit의 최상단에 직접 겹쳐져야 한다. unit은 `M265 165 C288 164 305 180 311 202 L316 246 C319 272 302 292 278 294 C253 296 234 275 233 248 L233 210 C234 188 246 171 265 165 Z`의 흰색 fill·stroke 없음 단일 면이다. 별도 `filledBridge`, inner pad, 색 분할, silver 과일·잎 emblem과 bite mark를 모두 두지 않는다. painter-order는 `꼬리·후면 연결부 → 흰색 headband → 검정 몸통·흰 외곽선·눈 → 흰색 unit`이며, band와 unit은 같은 흰색 면처럼 이음새 없이 연결한다. headphone 부품에는 stroke·outline·text를 넣지 않는다. |
 | `TB_ParallelReverb` | cyan·magenta·yellow 마크 3개가 촘촘히 겹치고 각 경로 바로 뒤에 넓은 동색 blur가 붙는다. 선명층의 opacity를 낮추고 blur와 gradient bloom을 강화해 군집 전체가 이전보다 더 흐릿한 reverb decay로 읽히게 한다. |
@@ -954,7 +951,6 @@ painter-order를 적용해 후면 요소를 전면 몸통·꼬리·액세서리�
 | `TB_Scrambler` | 원본을 뒤에 두지 않고 실루엣 자체를 5×5 안팎의 큰 셀로 다시 샘플링한 마크 |
 | `TB_Shimmer` | 원형 피시의 몸체와 접힌 이중 꼬리 계보를 유지하고, 몸체 뒤쪽에서 크기가 작아지는 세 개의 반투명 grain 파편이 우상향한다. 각 파편은 Ice Pearl에서 Opal Bloom으로 옅게 변하며 서로 다른 위치와 크기를 가져 pitch 상승과 흩어지는 cloud를 함께 읽게 한다. 별도 음표·별·스펙트럼 막대는 두지 않는다. |
 | `TB_SpectralTransientShaper` | 승인 원형의 피시 몸체와 접힌 이중 꼬리를 **구조적으로 보존**하되 꼬리를 팔로 바꾸거나 지우지 않는다. 해부학적으로 자연스러운 큰 근육 양팔이 몸통 양쪽에서 돋아나 일반적인 좌우 대칭 double-biceps 힘자랑 자세를 이룬다. 양팔 transform의 Y translation은 `128`로 고정해 어깨와 몸통 부착부를 낮추고, 원래 두 눈의 계보를 유지해 더 크게 그린 뒤 안쪽으로 내려가는 흰 눈썹으로 화난 표정을 만든다. painter-order는 `꼬리·후면 연결부 → 불투명 검정 fill 양팔 → 검정 몸통 fill → 두 부착부만 국소 mask한 몸통 외곽선 → 커진 원형 눈 → 화난 눈썹` 순이다. 몸통 fill로 낮아진 양쪽 root를 자연스럽게 숨기고 각 부착부의 몸통 외곽선만 생략한다. 별도 shoulder bridge·separator halo·trench는 금지하며, 근접면 오른팔이 교차하는 꼬리 일부는 자연스럽게 가릴 수 있다. |
-| `TB_StepShifter` | 원형 계보를 유지한 작은 마크가 별도로 그린 세 단 계단 위에 놓임 |
 | `TB_SubLow` | 별도로 돌출된 bass neck을 없애고 피시 전체 실루엣 자체를 bass headstock으로 재작도한다. 몸체 안 4현과 외곽 tuning peg로 베이스 헤드를 강조한다. |
 | `TB_UnityLUFSMeter` | 몸체 높이와 직접 이어지는 loudness 단차와 unity 기준선으로 변형된 마크 |
 | `TB_Vocoder` | 두 원형 눈 영역 자체를 두 lens와 bridge가 있는 visor 음각으로 다시 판 마크 |
@@ -963,8 +959,8 @@ painter-order를 적용해 후면 요소를 전면 몸통·꼬리·액세서리�
 
 등록부 검수 시 다음을 확인한다.
 
-- `Compressor`의 상·하 guide, `Limiter` ceiling, `StepShifter`의 세 단 계단,
-  `JewelDiggerAndFinder`의 곡괭이 왼쪽 반짝임, `NoiseRemover`의 착용한 headphone,
+- `Compressor`의 상·하 guide, `Limiter` ceiling,
+  `NoiseRemover`의 착용한 headphone,
   `SpectralTransientShaper`의 사람 양팔, `AutoTune`의 전면 마이크와 `ParallelReverb`의
   gradient bloom은 등록부에 한해 허용한 통제 요소다.
 - 등록부에 없는 별도 소품, 글자, 이니셜, badge 또는 clip-art가 남아 있지 않다.

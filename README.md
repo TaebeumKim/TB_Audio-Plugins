@@ -121,7 +121,7 @@ Professional English scripts and rendered 25–50 second MP3 voiceovers are avai
 
 ## 📦 Included Plug-ins
 
-The catalog currently contains 38 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
+The catalog currently contains 36 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
 
 Detailed manuals for the established catalog set are available in English, Korean, Simplified Chinese, Japanese, Spanish, Russian, German, French, Brazilian Portuguese, Italian, Dutch, Swedish, Polish, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, and Czech. Browse the [multilingual manual index](Documents/README.md) to download PDFs by language.
 
@@ -143,8 +143,6 @@ Detailed manuals for the established catalog set are available in English, Korea
 <img width="1200" alt="TB Inverted Flanger updated UI example" src="Portfolio/Mockups/tb_inverted_flanger.png" />
 #### TB Inverted Phaser
 <img width="1200" alt="TB Inverted Phaser updated UI example" src="Portfolio/Mockups/tb_inverted_phaser.png" />
-#### TB Jewel Digger & Finder
-<img width="1200" alt="TB Jewel Digger & Finder updated UI example" src="Portfolio/Mockups/tb_jewel_digger.png" />
 #### TB Noise Remover
 <img width="1200" alt="TB Noise Remover updated UI example" src="Portfolio/Mockups/tb_noise_remover.png" />
 #### TB Parallel Reverb
@@ -153,8 +151,6 @@ Detailed manuals for the established catalog set are available in English, Korea
 <img width="1200" alt="TB Scrambler updated UI example" src="Portfolio/Mockups/tb_scrambler.png" />
 #### TB Spectral Transient Shaper
 <img width="1200" alt="TB Spectral Transient Shaper updated UI example" src="Portfolio/Mockups/tb_transient_shaper.png" />
-#### TB Step Shifter (Beta)
-<img width="1200" alt="TB Step Shifter (Beta) updated UI example" src="Portfolio/Mockups/tb_step_shifter.png" />
 #### TB Tune
 <img width="1200" alt="TB Tune updated UI example" src="Portfolio/Mockups/tb_tune.png" />
 #### TB Volume
