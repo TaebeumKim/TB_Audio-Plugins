@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-12T15:48:56+09:00",
+  "updatedAt": "2026-12-12T20:55:45+09:00",
   "hubVersion": "1.3.19",
   "languages": [
     {
@@ -124,13 +124,12 @@
   "plugins": [
     {
       "id": "tb_center",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.5.0",
-        "date": "2026-12-01",
+        "version": "1.5.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.5.0로 정렬했습니다."
+          "비정상 입력 샘플이 정위·상관도 계산에 남지 않도록 처리했습니다."
         ]
       },
       "portfolio": {
@@ -145,16 +144,16 @@
         "visible": true
       },
       "name": "TB Center",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "category": "Utility",
       "price": 7,
       "description": "Stereo centering.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_center.png?v=1.5.0",
       "youtubeUrl": "https://www.youtube.com/shorts/r3sLUpHpYHM",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Center.zip?v=1.5.0",
-        "sha256": "08a8b541dba134b49d724a15b1a2d8f8eb658bc93e32e716050fbaf8c4a40ae9",
-        "sizeBytes": 3392843
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Center.zip?v=1.5.1",
+        "sha256": "2b18ea7247d7ca9a536649ef387a7b3a23339771e77c958757d4a4f62e24b917",
+        "sizeBytes": 3501400
       },
       "macos": {
         "formats": {
@@ -179,10 +178,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.5.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Center-1.5.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "0a019fef3677d26145026075d1b0ccae917bcf4810ab4189b65d400de2ebe865",
-          "sizeBytes": 4796168
+          "version": "1.5.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Center-1.5.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "3b3decdfdb604a2bc15c0ea62bd1e626ce5a231aa51dd33d6baaf773c0ddcf38",
+          "sizeBytes": 4796250
         },
         "macosVst3": {
           "kind": "installer",
@@ -206,13 +205,12 @@
     },
     {
       "id": "tb_compressor",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "2.3.0",
-        "date": "2026-12-01",
+        "version": "2.3.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 2.3.0로 정렬했습니다."
+          "오디오 블록을 준비된 크기로 나눠 처리하고 바이패스 복귀 시 드라이 버퍼 재할당을 줄였습니다."
         ]
       },
       "portfolio": {
@@ -227,16 +225,16 @@
         "visible": true
       },
       "name": "TB Compressor",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "category": "Dynamics",
       "price": 5,
       "description": "Peak and RMS compression.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_compressor.png?v=2.3.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Compressor.zip?v=2.3.0",
-        "sha256": "a78415ffe6cc36038a8f5ec82ba9ee69dc4f6860d2078c0dd53fcbdb385ac08c",
-        "sizeBytes": 3822975
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Compressor.zip?v=2.3.1",
+        "sha256": "fe87b89054216ade056174af6cf848948b08f3be08530de3b68a05a9304552f0",
+        "sizeBytes": 3948806
       },
       "macos": {
         "formats": {
@@ -261,10 +259,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "2.3.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Compressor-2.3.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "d681e5a4cc7298371ce8e54cb0de26959636eb58707d705447c6db2024d2ff27",
-          "sizeBytes": 5107260
+          "version": "2.3.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Compressor-2.3.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "97173b0b30211ec43fe98d6f416057297ff60a8ebfe6390554f66859d3d10204",
+          "sizeBytes": 5106966
         },
         "macosVst3": {
           "kind": "installer",
@@ -288,13 +286,12 @@
     },
     {
       "id": "tb_distortion",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "2.1.0",
-        "date": "2026-12-01",
+        "version": "2.1.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 2.1.0로 정렬했습니다."
+          "프리셋 헤더·메뉴를 정리하고 큰 오디오 블록과 비정상 입력의 처리를 개선했습니다."
         ]
       },
       "portfolio": {
@@ -309,16 +306,16 @@
         "visible": true
       },
       "name": "TB Distortion",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "category": "Distortion",
       "price": 3,
       "description": "Multi-stage distortion.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_distortion.png?v=2.1.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Distortion.zip?v=2.1.0",
-        "sha256": "23ea813aeace7c0aca81073788f473af4b6beafd9d9e96d74cdc4ccdc7f7d8d2",
-        "sizeBytes": 3905388
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Distortion.zip?v=2.1.1",
+        "sha256": "16372c355ad46efbb31196e3a68c931f20cf832bfa9c08d7b0e161b8868a34c0",
+        "sizeBytes": 4031531
       },
       "macos": {
         "formats": {
@@ -343,10 +340,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "2.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Distortion-2.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "f0fbe50de2787cfcda81aef13e55280977797cbc150fd51dcc948fc2c6f3296b",
-          "sizeBytes": 5192376
+          "version": "2.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Distortion-2.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "13b457c24cfa9a31551138fd6baf8e53f24965da3bd27ec1f27b66137392c6c8",
+          "sizeBytes": 5193217
         },
         "macosVst3": {
           "kind": "installer",
@@ -370,13 +367,12 @@
     },
     {
       "id": "tb_disperser",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "2.1.0",
-        "date": "2026-12-01",
+        "version": "2.1.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 2.1.0로 정렬했습니다."
+          "고정된 주파수·Pinch·Speed의 계수를 재사용하고 비정상 입력을 차단했습니다. 프리셋 헤더도 갱신했습니다."
         ]
       },
       "portfolio": {
@@ -391,16 +387,16 @@
         "visible": true
       },
       "name": "TB Disperser",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "category": "Creative",
       "price": 4,
       "description": "Phase dispersion.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_disperser.png?v=2.1.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Disperser.zip?v=2.1.0",
-        "sha256": "bf7a767d2789d35eba8c7b6735321079028d1851b9121b48c408376e5574dc17",
-        "sizeBytes": 3415606
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Disperser.zip?v=2.1.1",
+        "sha256": "35353ccf9d035a9dd0fa8c69e03f14271cfef52b2c98d47d4615ca62e9ca355c",
+        "sizeBytes": 3523406
       },
       "macos": {
         "formats": {
@@ -425,10 +421,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "2.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Disperser-2.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "ec9a6a2bbed179fb03a649b35cfd423f62018980aefccdcbeb70ea50f157b98e",
-          "sizeBytes": 4809398
+          "version": "2.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Disperser-2.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "ed790d0a2e340e7e389f87b4f1e2300c03a8f5247073502884c916313ff7af28",
+          "sizeBytes": 4809688
         },
         "macosVst3": {
           "kind": "installer",
@@ -616,13 +612,12 @@
     },
     {
       "id": "tb_inverted_flanger",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "3.1.0",
-        "date": "2026-12-01",
+        "version": "3.1.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 3.1.0로 정렬했습니다."
+          "호스트 초기화 시 지연·피드백 상태를 초기화하고 지연선 경계와 좌우 탭 계산을 개선했습니다."
         ]
       },
       "portfolio": {
@@ -637,16 +632,16 @@
         "visible": true
       },
       "name": "TB Inverted Flanger",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "category": "Modulation",
       "price": 1,
       "description": "Inverted flanging.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_inverted_flanger.png?v=3.1.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_InvertedFlanger.zip?v=3.1.0",
-        "sha256": "bf6d9381e3c949f30a7992d219ae2531b47aad0875c9857a616338ad86af27b1",
-        "sizeBytes": 3416856
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_InvertedFlanger.zip?v=3.1.1",
+        "sha256": "d7201f9cd09c508aea7e285baa38bfd8661a31271c36290d50b47ad5931e9c8b",
+        "sizeBytes": 3525865
       },
       "macos": {
         "formats": {
@@ -671,10 +666,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "3.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Inverted-Flanger-3.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "eadb631fedbd2f83ac4e26ae90315f69f8fa0d2c83959e721c9865b581e0b43a",
-          "sizeBytes": 4822717
+          "version": "3.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-InvertedFlanger-3.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "7f81b3aa8cec2fdd629ea4b1b4086e36738caaa9cb2f381eb9c71f51ee314196",
+          "sizeBytes": 4822534
         },
         "macosVst3": {
           "kind": "installer",
@@ -698,13 +693,12 @@
     },
     {
       "id": "tb_inverted_phaser",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "4.1.0",
-        "date": "2026-12-01",
+        "version": "4.1.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 4.1.0로 정렬했습니다."
+          "호스트 초기화 시 올패스·피드백·LFO를 초기화하고 고정값의 계수 재계산을 줄였습니다."
         ]
       },
       "portfolio": {
@@ -719,16 +713,16 @@
         "visible": true
       },
       "name": "TB Inverted Phaser",
-      "version": "4.1.0",
+      "version": "4.1.1",
       "category": "Modulation",
       "price": 1,
       "description": "Subtractive phasing.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_inverted_phaser.png?v=4.1.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_InvertedPhaser.zip?v=4.1.0",
-        "sha256": "d03cf055539e0cb3564d0ce9e9859f9d8579b771910a19d3ac60247cafddd2b0",
-        "sizeBytes": 3437598
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_InvertedPhaser.zip?v=4.1.1",
+        "sha256": "9d3d2c937a5d75b812f83458cb91e7d10ffa9dc4792cb74aa3901a550ef45cc6",
+        "sizeBytes": 3547913
       },
       "macos": {
         "formats": {
@@ -753,10 +747,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "4.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Inverted-Phaser-4.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "e52744eff9ab5989b4d3474cd60a96d5dcfacdfcd9c33f13b7b5379e8af1a6a5",
-          "sizeBytes": 4836942
+          "version": "4.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-InvertedPhaser-4.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "54e88b389fc56168003aa2d9e62a92625074df2bd2ce655f00cebd9f1e30df0c",
+          "sizeBytes": 4836609
         },
         "macosVst3": {
           "kind": "installer",
@@ -780,13 +774,12 @@
     },
     {
       "id": "tb_noise_remover",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "3.1.1",
-        "date": "2026-12-01",
+        "version": "3.1.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 3.1.1로 정렬했습니다."
+          "음성 모델·게이트·바이패스를 같은 블록 크기로 처리하고 사용하지 않는 미터 집계를 생략했습니다."
         ]
       },
       "portfolio": {
@@ -801,16 +794,16 @@
         "visible": true
       },
       "name": "TB Noise Remover",
-      "version": "3.1.1",
+      "version": "3.1.2",
       "category": "Restoration",
       "price": 5,
       "description": "Learnable neural and spectral noise removal.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_noise_remover.png?v=3.1.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_NoiseRemover.zip?v=3.1.1",
-        "sha256": "4acedc1f3c1f6ff917fa164cd174efe88bb217951730255de7b1e7d1eef76a23",
-        "sizeBytes": 10526533
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_NoiseRemover.zip?v=3.1.2",
+        "sha256": "2f20e6da7bfe3bb35ac562b353538bb8b019618700f9cc90dda94d45d691fd9f",
+        "sizeBytes": 10840507
       },
       "macos": {
         "formats": {
@@ -835,10 +828,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "3.1.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Noise-Remover-3.1.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "f46dbe69c881cc038158cb89020182cba08462aff8a845faa9a8952269b54c55",
-          "sizeBytes": 9458627
+          "version": "3.1.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-NoiseRemover-3.1.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "cf86b24e0ded6e424e3684a6e701e3a63b2cd38d175aced788cd0c1c81471441",
+          "sizeBytes": 9458972
         },
         "macosVst3": {
           "kind": "installer",
@@ -862,12 +855,12 @@
     },
     {
       "id": "tb_parallel_reverb",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "3.3.1",
-        "date": "2026-11-26",
+        "version": "3.3.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "호스트 bypass 복귀 때 잔향이 다시 튀어나오지 않도록 세 엔진을 안전하게 비우고 실제 활성 엔진·pre-delay·decay·shimmer를 반영해 tail 보고를 보정했습니다. 기존 파라미터·CID·프리셋 계약은 유지했습니다."
+          "큰 오디오 블록과 바이패스 전환을 준비된 크기로 분할하고 콜백 중 버퍼 재할당을 줄였습니다."
         ]
       },
       "portfolio": {
@@ -882,16 +875,16 @@
         "visible": true
       },
       "name": "TB Parallel Reverb",
-      "version": "3.3.1",
+      "version": "3.3.2",
       "category": "Reverb",
       "price": 4,
       "description": "Three-engine parallel reverb.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_parallel_reverb.png?v=3.3.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_ParallelReverb.zip?v=3.3.1",
-        "sha256": "04a31ee10935aca2b5d3068a4b6b6cfa24ef8133ddf193b0c96e958cf6910f9a",
-        "sizeBytes": 3062966
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_ParallelReverb.zip?v=3.3.2",
+        "sha256": "c0fa629e2e7a917e05a77b3963658cb7ad442427c3233ffccfd1fd7d54817731",
+        "sizeBytes": 3968770
       },
       "macos": {
         "formats": {
@@ -916,10 +909,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "3.3.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/tb-parallel-reverb-windows-v3.3.1/TB-Parallel-Reverb-3.3.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "0d2edab8bc6ffdcad16d6746f3cca5517e85fec0dbcbf938f61a01b0394b74af",
-          "sizeBytes": 4321735
+          "version": "3.3.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-ParallelReverb-3.3.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "472d563b41e69fde2e67778b31baa8478dac57c91508e288010e19a39120f790",
+          "sizeBytes": 5123477
         },
         "macosVst3": {
           "kind": "installer",
@@ -943,13 +936,12 @@
     },
     {
       "id": "tb_scrambler",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "3.1.0",
-        "date": "2026-12-01",
+        "version": "3.1.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 3.1.0로 정렬했습니다."
+          "입력의 비정상 값을 차단하고 FFT 대역 매핑의 불필요한 재생성을 줄였습니다. 공통 프리셋 헤더를 반영했습니다."
         ]
       },
       "portfolio": {
@@ -964,16 +956,16 @@
         "visible": true
       },
       "name": "TB Scrambler",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "category": "Creative",
       "price": 3,
       "description": "Scramble and glitch effects.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_scrambler.png?v=3.1.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Scrambler.zip?v=3.1.0",
-        "sha256": "3d6f3fe9334b822222b1d75cb8d81605649a5deeb63e2bab0516fe7e67056521",
-        "sizeBytes": 2950203
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Scrambler.zip?v=3.1.1",
+        "sha256": "7b532a13f5456d41eec0dfebf43b002555013ca73af934b91b698bd591122242",
+        "sizeBytes": 3072372
       },
       "macos": {
         "formats": {
@@ -998,10 +990,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "3.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Scrambler-3.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "9c1d002c5a0af472d99d53f296eef553c8e928e02808f8a1771f9ead49db6e50",
-          "sizeBytes": 4247122
+          "version": "3.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Scrambler-3.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "aab6d83df4f7e9ba7c34e2acc4f3181523b927882273d7a734f97837385801f6",
+          "sizeBytes": 4246167
         },
         "macosVst3": {
           "kind": "installer",
@@ -1025,13 +1017,12 @@
     },
     {
       "id": "tb_transient_shaper",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.5.1",
-        "date": "2026-12-01",
+        "version": "1.5.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.5.1로 정렬했습니다."
+          "동기 처리 경로의 불필요한 메모리 할당을 없애고 공통 프리셋 UI를 반영했습니다."
         ]
       },
       "portfolio": {
@@ -1046,16 +1037,16 @@
         "visible": true
       },
       "name": "TB Spectral Transient Shaper",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "category": "Dynamics",
       "price": 8,
       "description": "Spectral transient shaping.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_transient_shaper.png?v=1.5.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_SpectralTransientShaper.zip?v=1.5.1",
-        "sha256": "a88a79f16ddb8a8b5374fe7f6ff4dffabd04b19453367d875666ce93e8774433",
-        "sizeBytes": 3026936
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_SpectralTransientShaper.zip?v=1.5.2",
+        "sha256": "4b0136148172bbd158e63526a300f6fbd3c5a2f37f88cd42356b9090f99c9643",
+        "sizeBytes": 3155094
       },
       "macos": {
         "formats": {
@@ -1080,10 +1071,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.5.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Spectral-Transient-Shaper-1.5.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "65f21d3e8c9bac0e88c04c8b08938beacf37510c18d78444fc213d054aac5c94",
-          "sizeBytes": 4299413
+          "version": "1.5.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-SpectralTransientShaper-1.5.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "24cafca2eaa341fc8f515789b58f93a6c60769a4ea37c4a5140b54a60faecec7",
+          "sizeBytes": 4300742
         },
         "macosVst3": {
           "kind": "installer",
@@ -1107,13 +1098,12 @@
     },
     {
       "id": "tb_tune",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "2.2.1",
-        "date": "2026-12-01",
+        "version": "2.2.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 2.2.1로 정렬했습니다."
+          "비정상 입력을 차단하고 호스트 초기화 시 지연선과 복귀 페이드를 함께 초기화합니다."
         ]
       },
       "portfolio": {
@@ -1128,16 +1118,16 @@
         "visible": true
       },
       "name": "TB Tune",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "category": "Voice",
       "price": 1,
       "description": "Vocal pitch correction.",
-      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_tune.png?v=2.2.1",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_tune.png?v=2.2.2&logo=20261212-bc784bf96271",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tune.zip?v=2.2.1",
-        "sha256": "410fdbb00fc7e3239b31c3015a76e5246b2de68740b5d928d562d1df167c563b",
-        "sizeBytes": 4411947
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tune.zip?v=2.2.2",
+        "sha256": "4ec2fd9bbfadcec3e9b2350a8ce9e173aff0362ce2692d0555926750636a30c3",
+        "sizeBytes": 4536310
       },
       "macos": {
         "formats": {
@@ -1162,10 +1152,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "2.2.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Tune-2.2.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "00a24ea919d3f651f0f213b151aa03a886d7739ea3b85c757a4834b091e3a5a3",
-          "sizeBytes": 5692692
+          "version": "2.2.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Tune-2.2.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "52194e18dd647351a67d5e0c19babd338311fd5d3b01fcd70bc467e700d9c12c",
+          "sizeBytes": 5691911
         },
         "macosVst3": {
           "kind": "installer",
@@ -1189,13 +1179,12 @@
     },
     {
       "id": "tb_volume",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.3.1",
-        "date": "2026-12-01",
+        "version": "1.3.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.3.1로 정렬했습니다."
+          "리미터의 릴리스 계수와 누적 이득 정밀도를 높이고 이동평균 계산을 개선했습니다."
         ]
       },
       "portfolio": {
@@ -1210,16 +1199,16 @@
         "visible": true
       },
       "name": "TB Volume",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "category": "Utility",
       "price": 1,
       "description": "Simple gain control.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_volume.png?v=1.3.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Volume.zip?v=1.3.1",
-        "sha256": "cdff67925e8378133200ddc62dc5315d7b4572a6a71c575b54f9ce297346d529",
-        "sizeBytes": 3496748
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Volume.zip?v=1.3.2",
+        "sha256": "29fb99dff0c19d36bdaa336a27883df3205e28e859a684734ba3704e2ddf4746",
+        "sizeBytes": 3607577
       },
       "macos": {
         "formats": {
@@ -1244,10 +1233,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.3.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Volume-1.3.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "931c3225cdeaaa5b1168ebe7529630e06b12e33f71843e05287b123bab8a8624",
-          "sizeBytes": 4848320
+          "version": "1.3.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Volume-1.3.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "1c66a677d498b5ef75068c1eba8470cd9cbfb4a2d87b409a8ef790fbbe0a0c71",
+          "sizeBytes": 4847716
         },
         "macosVst3": {
           "kind": "installer",
@@ -1271,13 +1260,12 @@
     },
     {
       "id": "tb_vocoder",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "3.0.1",
-        "date": "2026-12-01",
+        "version": "3.1.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 3.0.1로 정렬했습니다."
+          "대역 연결 MATRIX, 최대 100밴드, 2~10차 필터와 구간별 캐리어 공진 조절을 추가했습니다. 기존 제품 식별자와 자동화 ID를 유지합니다."
         ]
       },
       "portfolio": {
@@ -1291,16 +1279,16 @@
         "visible": true
       },
       "name": "TB Vocoder (Beta)",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "category": "Creative",
       "price": 2,
       "description": "Vocoder.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_vocoder.png?v=3.0.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Vocoder.zip?v=3.0.1",
-        "sha256": "e0b1c48839e29402c558e8a4a1d47535727050f711c24d55859ffdf827e6239b",
-        "sizeBytes": 3829047
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Vocoder.zip?v=3.1.0",
+        "sha256": "715a5b4e2afe2be9600d0d2ce6375d9ffb8816ee76493e1c422beb43c0f24845",
+        "sizeBytes": 3546002
       },
       "macos": {
         "formats": {
@@ -1325,10 +1313,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "3.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Vocoder-3.0.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "4bd389b71a0030865c971108503fc515fb2d77c82e285e2d905a247e9f51f0c3",
-          "sizeBytes": 5111164
+          "version": "3.1.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Vocoder-3.1.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "aaee9b0273a1f0329a3d07bfc846448cff340e3640dfd837dd2fc0a0d702b28e",
+          "sizeBytes": 4826941
         },
         "macosVst3": {
           "kind": "installer",
@@ -1352,13 +1340,12 @@
     },
     {
       "id": "tb_xyz_panner",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.5.1",
-        "date": "2026-12-01",
+        "version": "1.6.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.5.1로 정렬했습니다."
+          "최대 16개 점의 3차원 PATH를 1~16마디로 반복하는 기능을 추가하고 x64 HRTF 계산을 최적화했습니다."
         ]
       },
       "portfolio": {
@@ -1373,16 +1360,16 @@
         "visible": true
       },
       "name": "TB XYZ Panner",
-      "version": "1.5.1",
+      "version": "1.6.0",
       "category": "Utility",
       "price": 2,
       "description": "Multi-axis panning.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_xyz_panner.png?v=1.5.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_XYZPanner.zip?v=1.5.1",
-        "sha256": "634e984aef62fff391d5622c2d4a50c3f54b0257629103130968da43bf5c4a1e",
-        "sizeBytes": 3357861
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_XYZPanner.zip?v=1.6.0",
+        "sha256": "349cff05e0b770cb1b7a0d8fd60b76f84c740b97857ddbcb16774b02ab573c81",
+        "sizeBytes": 3505153
       },
       "macos": {
         "formats": {
@@ -1407,10 +1394,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.5.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-XYZ-Panner-1.5.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "5f0fef03deefaf6ccb272090b7b3d26752f879aafba14084cbc4828cc9bbb2ce",
-          "sizeBytes": 4444996
+          "version": "1.6.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-XYZPanner-1.6.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "8a078fdde48a7824ed6d2f48588850034189f7b68d9994fd715c67f1acfe9401",
+          "sizeBytes": 4460087
         },
         "macosVst3": {
           "kind": "installer",
@@ -1434,13 +1421,12 @@
     },
     {
       "id": "tb_limiter",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.4.0",
-        "date": "2026-12-01",
+        "version": "1.5.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.4.0로 정렬했습니다."
+          "측정 구간과 목표 LUFS를 바탕으로 입력 게인을 제안하는 기능을 추가했습니다. 제안값은 사용자가 직접 적용합니다."
         ]
       },
       "portfolio": {
@@ -1455,16 +1441,16 @@
         "visible": true
       },
       "name": "TB Limiter",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "category": "Dynamics",
       "price": 4,
       "description": "True peak mastering limiter.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_limiter.png?v=1.4.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Limiter.zip?v=1.4.0",
-        "sha256": "12fe920675fbc1d81ee6fdc0a70afa578544167291a05d04a2c7cfd725fa027d",
-        "sizeBytes": 3405407
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Limiter.zip?v=1.5.0",
+        "sha256": "069f9303b81be1eaa5c8f5c213850c7a8706e7148a5bca84d942d669c8db6a73",
+        "sizeBytes": 3537426
       },
       "macos": {
         "formats": {
@@ -1489,10 +1475,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.4.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Limiter-1.4.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "710194e6b125d471053e8ad63e2d13a825d5b2d713f822f432905ab1090891b3",
-          "sizeBytes": 4694217
+          "version": "1.5.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Limiter-1.5.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "a0320055c2aa6317994c4c3f4bebdafc303973201c32e55e076a2d6cf96f699f",
+          "sizeBytes": 4698530
         },
         "macosVst3": {
           "kind": "installer",
@@ -1516,12 +1502,12 @@
     },
     {
       "id": "tb_sublow",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.4.0",
-        "date": "2026-11-21",
+        "version": "1.4.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "실제 Body·Bloom·Punch와 생성된 서브 에너지에 반응하는 링 표시, 공통 재질·서체를 적용했습니다. DSP·파라미터·프리셋은 유지합니다."
+          "최신 소스의 공통 프리셋 헤더와 메뉴 디자인을 Windows VST3에 반영했습니다."
         ]
       },
       "portfolio": {
@@ -1536,16 +1522,16 @@
         "visible": true
       },
       "name": "TB SubLow",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "category": "Creative",
       "price": 3,
       "description": "Sub-bass generator.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_sublow.png?v=1.4.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_SubLow.zip?v=1.4.0",
-        "sha256": "1a386ace59feb83ad7a51bf21a56f0c356804114a8010fa8cd7b3da07d571b5e",
-        "sizeBytes": 2723262
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_SubLow.zip?v=1.4.1",
+        "sha256": "b406f6b539d4bb87e7cc6b92584f79be9cc6fa704f3ca0cca3f5d82206107492",
+        "sizeBytes": 3548444
       },
       "macos": {
         "formats": {
@@ -1570,10 +1556,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.4.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/tb-sublow-windows-v1.4.0/TB-SubLow-1.4.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "822845066a718c1ce2f2791013ea546842d1d7f2d8b51da67617c6111029dcd5",
-          "sizeBytes": 4006532
+          "version": "1.4.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-SubLow-1.4.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "192c53ebfe5066bc5728dc63ab7fcfa48dfae2730b678287ff4cd43bb54621e4",
+          "sizeBytes": 4831020
         },
         "macosVst3": {
           "kind": "installer",
@@ -1679,13 +1665,12 @@
     },
     {
       "id": "tb_pitch_shifter",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "3.1.0",
-        "date": "2026-12-01",
+        "version": "3.1.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 3.1.0로 정렬했습니다."
+          "스펙트럼 변환과 원음 지연선에 비정상 입력이 남지 않도록 수정했습니다."
         ]
       },
       "portfolio": {
@@ -1700,16 +1685,16 @@
         "visible": true
       },
       "name": "TB Pitch Shifter",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "category": "Pitch",
       "price": 1,
       "description": "Pitch shifting with an additional formant-envelope shift.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_pitch_shifter.png?v=3.1.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_PitchShifter.zip?v=3.1.0",
-        "sha256": "dcca4ffc1f751d3ae29ddd7a55f28195230b3a170f969818e86ac1855e48a440",
-        "sizeBytes": 3381894
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_PitchShifter.zip?v=3.1.1",
+        "sha256": "24d1cfae44fd17e8d0f82d1e5e539648dc56acdbdde6c98e288569aaf10e7095",
+        "sizeBytes": 3493501
       },
       "macos": {
         "formats": {
@@ -1734,10 +1719,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "3.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Pitch-Shifter-3.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "37d6e82d3be0034c4bf1a00a8ca3951a6036b554ffe97fde4b3b9581fb7dc5c1",
-          "sizeBytes": 4787982
+          "version": "3.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-PitchShifter-3.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "a5c9f3a0f077184ca46c3abcb359ee3a6213648cc3d8a1bab421fa0e8442dc56",
+          "sizeBytes": 4787926
         },
         "macosVst3": {
           "kind": "installer",
@@ -1761,13 +1746,12 @@
     },
     {
       "id": "tb_resonator",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.2.0",
-        "date": "2026-12-01",
+        "version": "1.2.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.2.0로 정렬했습니다."
+          "비정상 입력을 차단하고 음높이·Body·Memory가 고정된 구간의 모드 재계산을 줄였습니다."
         ]
       },
       "portfolio": {
@@ -1782,16 +1766,16 @@
         "visible": true
       },
       "name": "TB Resonator",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "category": "Creative",
       "price": 2,
       "description": "Tunable modal resonator for pitched, playable textures.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_resonator.png?v=1.2.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Resonator.zip?v=1.2.0",
-        "sha256": "067e8a79a67b1518c4c6847a1abb12695409c2b184dbb4d10270e1de213ac245",
-        "sizeBytes": 5707632
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Resonator.zip?v=1.2.1",
+        "sha256": "94c3c131be3648b3553ba23446c288f123aea0567d332ac6a410cb83dbd541ed",
+        "sizeBytes": 5994639
       },
       "macos": {
         "formats": {
@@ -1816,10 +1800,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.2.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Resonator-1.2.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "ded533512759c902f8ec81199c54713c3c0bdf81e73dec6e0f7518110c88fc81",
-          "sizeBytes": 6822848
+          "version": "1.2.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Resonator-1.2.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "3e0fee2c12968b5c33fdcd157187a207660453e405c913f25d072add2ff5d2a3",
+          "sizeBytes": 6823461
         },
         "macosVst3": {
           "kind": "installer",
@@ -1843,13 +1827,12 @@
     },
     {
       "id": "tb_ring_modulation",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.2.0",
-        "date": "2026-12-01",
+        "version": "1.2.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.2.0로 정렬했습니다."
+          "비정상 입력을 차단하고 관련 값이 바뀌는 구간에만 계수를 갱신합니다."
         ]
       },
       "portfolio": {
@@ -1864,16 +1847,16 @@
         "visible": true
       },
       "name": "TB Ring Modulation",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "category": "Modulation",
       "price": 2,
       "description": "Ring modulation from tremolo to metallic sidebands.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_ring_modulation.png?v=1.2.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_RingModulation.zip?v=1.2.0",
-        "sha256": "3d119b89e6b8438ae5ae07057da94bf14f9781d5270601853642ea59e421f61d",
-        "sizeBytes": 5496813
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_RingModulation.zip?v=1.2.1",
+        "sha256": "c6e4bb874b910916acf09d2c649767a950be1cc255d32f82fe81d41c0cbb95d2",
+        "sizeBytes": 5614770
       },
       "macos": {
         "formats": {
@@ -1898,10 +1881,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.2.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Ring-Modulation-1.2.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "509db28e07f98fb295247f5f3dc5fa1391d916b5b98b4d3d349469d982da9ef5",
-          "sizeBytes": 6855850
+          "version": "1.2.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-RingModulation-1.2.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "04f1f42bd18d5ae407df865ecabf31a486ec3014ff3786eac573b4dce853a912",
+          "sizeBytes": 6855894
         },
         "macosVst3": {
           "kind": "installer",
@@ -1925,13 +1908,12 @@
     },
     {
       "id": "tb_recorder",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.0.1",
-        "date": "2026-08-21",
+        "version": "1.0.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "현재 녹음 상태 표시와 일시정지·재개 동작을 포함한 최신 Recorder 빌드를 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본 버전을 1.0.1로 정렬했습니다."
+          "현재 소스 기준으로 Windows VST3를 다시 빌드하고 배포 버전·메타데이터를 정렬했습니다."
         ]
       },
       "portfolio": {
@@ -1946,16 +1928,16 @@
         "visible": true
       },
       "name": "TB Recorder",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "Utility",
       "price": 1,
       "description": "Insert-point recording with format conversion and splitting.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_recorder.png?v=1.0.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Recorder.zip?v=1.0.1",
-        "sha256": "494cb96194b8df6a700335553591a5d77d66aabbe10f2459b0778b9aaf52c31f",
-        "sizeBytes": 2928667
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Recorder.zip?v=1.0.2",
+        "sha256": "cebba1eb4bf6da52b3ac3aefd99d0914a0e9540feeb2a5eaa0b24a1acdd8940e",
+        "sizeBytes": 3056648
       },
       "macos": {
         "formats": {
@@ -1980,10 +1962,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-installers-2026-08-21/TB-Recorder-1.0.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "f4741063cfceffaf8698a213a1b12333bc42c1ab27e9611aaefd2953e5aad2a0",
-          "sizeBytes": 4209580
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Recorder-1.0.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "1d600d2a5620c53e99d9e4c8f841a0fd4cbb4333615a51a40bc9305dd127c2b9",
+          "sizeBytes": 4210454
         },
         "macosVst3": {
           "kind": "installer",
@@ -2007,13 +1989,12 @@
     },
     {
       "id": "tb_shimmer",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "2.1.1",
-        "date": "2026-12-01",
+        "version": "2.2.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 2.1.1로 정렬했습니다."
+          "SPRAY SCALE로 새 그레인의 음정을 지정 음계에 맞추는 기능을 추가했습니다."
         ]
       },
       "portfolio": {
@@ -2028,16 +2009,16 @@
         "visible": true
       },
       "name": "TB Shimmer",
-      "version": "2.1.1",
+      "version": "2.2.0",
       "category": "Creative",
       "price": 2,
       "description": "Granular shimmer with pitch feedback and diffuse tails.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_shimmer.png?v=2.1.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Shimmer.zip?v=2.1.1",
-        "sha256": "1693359f5eb5502a2efe7e83176e586c969eae754c8a967896a2e0480fc923dc",
-        "sizeBytes": 3492616
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Shimmer.zip?v=2.2.0",
+        "sha256": "543c4189f286eb069224616e9a72f624fb6c46f89725fc47f42523978bdab1b9",
+        "sizeBytes": 3606121
       },
       "macos": {
         "formats": {
@@ -2062,10 +2043,10 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "2.1.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Shimmer-2.1.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "ffeb9ac43f766e6971dfb68557473a1b4975de64ed163f131cf4c3e0fc7efe1f",
-          "sizeBytes": 4891006
+          "version": "2.2.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Shimmer-2.2.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "ab0102aaeb84af5bf3a58c94fc051aced6acc05ec02234373dd5ad1f82414967",
+          "sizeBytes": 4893056
         },
         "macosVst3": {
           "kind": "installer",
@@ -2171,13 +2152,12 @@
     },
     {
       "id": "tb_tape",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.0.1",
-        "date": "2026-12-01",
+        "version": "1.1.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.0.1로 정렬했습니다."
+          "STOP TIME과 START TIME에 DAW 템포를 따르는 12단계 음표 동기화를 추가했습니다."
         ]
       },
       "portfolio": {
@@ -2192,16 +2172,16 @@
         "visible": true
       },
       "name": "TB Tape",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "category": "Creative",
       "price": 2,
       "description": "Custom-curve tape stop and start effects.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_tape.png?v=1.0.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tape.zip?v=1.0.1",
-        "sha256": "c3a84422dce9ae2db270eab4aba4e74093631dd4364123d7ccbe531ade31d041",
-        "sizeBytes": 2355759
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tape.zip?v=1.1.0",
+        "sha256": "fb10e98db59d72b5ab6bbf65b7503083af921c3353cd4d1dc5ba24dd1f29268b",
+        "sizeBytes": 2465646
       },
       "macos": {
         "formats": {
@@ -2244,22 +2224,21 @@
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Tape-1.0.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "dc9e3f891732a0d1512a630d8c2f5e2bf86cc3dad7c7727ff9ab5e488c3228ca",
-          "sizeBytes": 3802381
+          "version": "1.1.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Tape-1.1.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "ce58685151842be5932c7ff83c98fa0365d8424d8e77a7052fc79f3cb0846143",
+          "sizeBytes": 3805166
         }
       }
     },
     {
       "id": "tb_deesser",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.1.1",
-        "date": "2026-12-01",
+        "version": "1.1.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.1.1로 정렬했습니다."
+          "최신 소스의 공통 프리셋 헤더와 메뉴 디자인을 Windows VST3에 반영했습니다."
         ]
       },
       "portfolio": {
@@ -2274,26 +2253,26 @@
         "visible": true
       },
       "name": "TB De-Esser",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "category": "Dynamics",
       "price": 2,
       "description": "Level-independent de-essing that preserves vocal air and diction.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_deesser.png?v=1.1.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_DeEsser.zip?v=1.1.1",
-        "sha256": "e50717de622236e742d9406dad1ab87a98a9d9683cda4cfc859815cff6fbddad",
-        "sizeBytes": 3793113
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_DeEsser.zip?v=1.1.2",
+        "sha256": "56932fc93df2dba8149f557c18719efa1ac0292311aaa56cd0e54bd30e1576d5",
+        "sizeBytes": 3918961
       },
       "webDownloads": {
         "windowsVst3": {
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.1.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-DeEsser-1.1.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "0b34fa396e81c19d86bcef7c3234366e3a3c67763ca6229cb912dd41d38ae035",
-          "sizeBytes": 5082493
+          "version": "1.1.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-DeEsser-1.1.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "112f79fcd20ab8337cb680e76019b1022b728ef87708977c9370c1a035e69857",
+          "sizeBytes": 5083062
         },
         "macosVst3": {
           "kind": "installer",
@@ -2417,12 +2396,12 @@
     },
     {
       "id": "tb_grain_phaser",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "2.0.1",
-        "date": "2026-11-23",
+        "version": "2.1.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "다섯 노브를 TB 공통 래스터 노브로 바꿨습니다. 검정·인광 초록 화면과 DSP는 그대로입니다."
+          "LOW CUT·HIGH CUT으로 효과 대역을 제한하는 기능을 추가했습니다. 범위 밖은 지연을 맞춘 원음으로 유지합니다."
         ]
       },
       "portfolio": {
@@ -2437,26 +2416,26 @@
         "visible": true
       },
       "name": "TB Grain Phaser",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "category": "Modulation",
       "price": 5,
       "description": "Spectral phasing with dense notches and stereo motion.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_grain_phaser.png?v=2.0.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_GrainPhaser.zip?v=2.0.1",
-        "sha256": "9de2378bd833a66e39eddaf4982c81c4dc927accab0f3c7a0c8d1157ac793175",
-        "sizeBytes": 2941806
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_GrainPhaser.zip?v=2.1.0",
+        "sha256": "2243ac37602a384468d8eeb580ddbba0bfa5ec8982058b536e0e3ea68fc3d09b",
+        "sizeBytes": 3918052
       },
       "webDownloads": {
         "windowsVst3": {
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "2.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/tb-grain-phaser-windows-v2.0.1/TB-Grain-Phaser-2.0.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "8ef0caeeeece3e2574cbd269b2e89631399cae14026ec9823cf95a637d29fd1f",
-          "sizeBytes": 4252359
+          "version": "2.1.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-GrainPhaser-2.1.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "15d552cc0267afd39c3c91055330691f1a40ca1dddac05ccc09a3763432cb354",
+          "sizeBytes": 5081193
         },
         "macosVst3": {
           "kind": "installer",
@@ -2498,13 +2477,12 @@
     },
     {
       "id": "tb_multiband_compressor",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "2.1.0",
-        "date": "2026-12-01",
+        "version": "2.2.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 2.1.0로 정렬했습니다."
+          "여섯 밴드에 FOLLOW를 추가했습니다. 평균 RMS 변화에 따라 임계값이 기준값의 ±12 dB 범위에서 움직입니다."
         ]
       },
       "portfolio": {
@@ -2519,26 +2497,26 @@
         "visible": true
       },
       "name": "TB Multiband Compressor",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "category": "Dynamics",
       "price": 7,
       "description": "Six-band dynamics with free placement, sidechain 1-6, lookahead, and Linear Slope control.",
-      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_multiband_compressor.png?v=2.1.0",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_multiband_compressor.png?v=2.2.0&logo=20261212-0379809d98fe",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_MultiBandCompressor.zip?v=2.1.0",
-        "sha256": "2f29b473377adc9983401f82270c74a4887b7feac565872a8b8b86294decc1e5",
-        "sizeBytes": 3875419
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_MultiBandCompressor.zip?v=2.2.0",
+        "sha256": "1ff3e247710c17084d1f326c8b208b3b90a12b824d08b7f1a39dd8a3866789f3",
+        "sizeBytes": 4005904
       },
       "webDownloads": {
         "windowsVst3": {
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "2.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Multiband-Compressor-2.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "48b47e52cbf0431e1101ab924e1c58a7c01e96e872536a816a9b8dda7241c7d0",
-          "sizeBytes": 5137122
+          "version": "2.2.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-MultiBandCompressor-2.2.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "b5a03f8cf80c03ad542c1071d14992782bfe1b4578c04c7c50de0899b7295a36",
+          "sizeBytes": 5140475
         },
         "macosVst3": {
           "kind": "installer",
@@ -2580,13 +2558,12 @@
     },
     {
       "id": "tb_geometry_reverb",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.0.1",
-        "date": "2026-12-01",
+        "version": "1.0.2",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.0.1로 정렬했습니다."
+          "IR 전환 완료 후 읽기 위치와 바이패스 출력 게인 곡선을 수정했습니다."
         ]
       },
       "portfolio": {
@@ -2601,39 +2578,37 @@
         "visible": true
       },
       "name": "TB Geometry Reverb",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "Reverb",
       "price": 5,
       "description": "Mesh-based reverb with controllable scale, materials, and placement.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_geometry_reverb.png?v=1.0.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_GeometryReverb.zip?v=1.0.1",
-        "sha256": "0078d0948068b85d28d707b94c77c56b86941a1f30a5c7cd76874754e862c3d3",
-        "sizeBytes": 4389348
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_GeometryReverb.zip?v=1.0.2",
+        "sha256": "0b64e46af8a2c5c10fe4716cf22af048321eb0b874cca7a4d1823bc5f225c934",
+        "sizeBytes": 4529571
       },
       "webDownloads": {
         "windowsVst3": {
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Geometry-Reverb-1.0.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "8bec1d83ae04353317cf9094599f677a1fbe28272d24da3767db9126c27a6f27",
-          "sizeBytes": 5563319
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-GeometryReverb-1.0.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "2238277bdfece021601ebcef0a78bb7da1b4353b832d6ef48c8b7f764f09b8d5",
+          "sizeBytes": 5563292
         }
       }
     },
     {
       "id": "tb_audio_player",
-      "updatedAt": "2026-08-17",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.0.0",
-        "date": "2026-08-02",
+        "version": "1.0.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "Released a compact one-shot sample player for WAV, AIFF, FLAC, and Ogg files with browser loading and immediate playback.",
-          "Added an automatable rising-edge Trigger, click-free 50 ms retrigger and Stop fades, sample-rate conversion, state recall, presets, and Undo/Redo.",
-          "Passed the 17/17 Release Harness, VST3 host-contract checks, and Standalone launch smoke test."
+          "같은 샘플레이트의 일반 재생을 블록 단위로 처리해 불필요한 샘플별 연산을 줄였습니다."
         ]
       },
       "portfolio": {
@@ -2648,27 +2623,37 @@
         "visible": true
       },
       "name": "TB AudioPlayer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Instrument",
       "price": 3,
       "description": "One-shot sample playback with automatable triggering.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_audio_player.png?v=1.0.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_AudioPlayer.zip?v=1.0.0",
-        "sha256": "de643800781155b3c776b4f844b5cefcc4c6e27606e42ac063fdfee4bdc970cc",
-        "sizeBytes": 11284141
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_AudioPlayer.zip?v=1.0.1",
+        "sha256": "21e7f659e2ba0234c05d37ed2245b5c08457bc014ec29826dc124ef545d2cd35",
+        "sizeBytes": 5931754
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.0.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-AudioPlayer-1.0.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "582cc02ce012eeec392a1513e05641bdc5f7ed27d4a0300099b81c01f363d4c9",
+          "sizeBytes": 7136190
+        }
       }
     },
     {
       "id": "tb_ambient",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.0.1",
-        "date": "2026-12-01",
+        "version": "1.1.0",
+        "date": "2026-12-12",
         "notesKo": [
-          "소스에 기록된 최신 UI·프리셋 변경과 공통 창 크기 조절을 Windows VST3에 반영했습니다.",
-          "카탈로그, VST3 moduleinfo, 설치본, Hub ZIP 버전을 1.0.1로 정렬했습니다."
+          "10~100% HUMIDITY로 거리별 고역 공기 흡음을 조절합니다. 기본값 50%에서는 기존 소리를 유지합니다."
         ]
       },
       "portfolio": {
@@ -2683,38 +2668,37 @@
         "visible": true
       },
       "name": "TB Ambient",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "category": "Utility",
       "price": 4,
       "description": "Outdoor distance and ground tone without a reverb tail.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_ambient.png?v=1.0.1",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Ambient.zip?v=1.0.1",
-        "sha256": "fa7abc8b1282894f4c4cfe508b1773eb0712f52f9de8c3bf2075e1908e5d6ff6",
-        "sizeBytes": 3270034
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Ambient.zip?v=1.1.0",
+        "sha256": "a66d1fb54ae98d7b5f9474148f5f1bfdd8efb1ee7374e6638b279f03d670352b",
+        "sizeBytes": 3381373
       },
       "webDownloads": {
         "windowsVst3": {
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.0.1",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Ambient-1.0.1-Windows-x64-VST3-Setup.exe",
-          "sha256": "4c53138cc802594ac65d2f425a4b4e19ff01137612e691b556b357cdfbb02bca",
-          "sizeBytes": 4697671
+          "version": "1.1.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Ambient-1.1.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "241cb470ef9c18ba0c31801ad7c8c2a2a028e154b810c97df288606a3bf1bc5e",
+          "sizeBytes": 4700540
         }
       }
     },
     {
       "id": "tb_loudness",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "latestUpdate": {
-        "version": "1.1.0",
-        "date": "2026-12-01",
+        "version": "1.1.1",
+        "date": "2026-12-12",
         "notesKo": [
-          "TB Louder 이름과 최신 UI v3, 가변 창, 교차주파수 조정 빌드를 반영했습니다.",
-          "기존 상태·파라미터 호환성을 유지하면서 Windows VST3와 패키지를 1.1.0으로 정렬했습니다."
+          "최신 소스의 공통 프리셋 헤더와 메뉴 디자인을 Windows VST3에 반영했습니다."
         ]
       },
       "portfolio": {
@@ -2729,26 +2713,26 @@
         "visible": true
       },
       "name": "TB Louder",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "Dynamics",
       "price": 5,
       "description": "Controllable body, density and LFE send.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_loudness.png?v=logo-20261202",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Louder.zip?v=1.1.0",
-        "sha256": "02a693f55ef9cb70808b4238f29032d155df1209255813418d92ebb3b6b98172",
-        "sizeBytes": 3814418
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Louder.zip?v=1.1.1",
+        "sha256": "a7d7cf21e7ac3227df499e64e0f32923432b746ea2d29d9aeb632df830b9e617",
+        "sizeBytes": 3939248
       },
       "webDownloads": {
         "windowsVst3": {
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "1.1.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Louder-1.1.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "33013795f88dbebbff53ea9ebac11d0f7ea7e219ccbc6586f6f9efc2de7fc8db",
-          "sizeBytes": 5102962
+          "version": "1.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-12/TB-Louder-1.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "d3395660a6a08128e5b60f58b2334eb2bd3b4b9b8f9482aa17e30870f9de3828",
+          "sizeBytes": 5102233
         },
         "macosVst3": {
           "kind": "installer",
