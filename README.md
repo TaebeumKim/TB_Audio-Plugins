@@ -6,6 +6,10 @@
 
 <!-- Keep only the latest three update dates. Add the newest date at the top whenever this repository is updated. -->
 
+## 2026-12-12
+
+TB EQ 2.1.0 for Windows adds reference-spectrum loading, capture and level-normalized difference display, and corrects short and oversized processing-block handling. The VST3 host contract is unchanged apart from the version. The macOS downloads and price are unchanged; manual DAW listening and installer execution remain unverified. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-eq-windows-v2.1.0).
+
 ## 2026-12-10
 
 Added TB Tube 1.0.0 to the catalog with its canonical DISPLAY logo, verified Windows VST3 ZIP, and Windows installer. TB Tube is a mastering tube saturator with seven models, an input-history density, a switchable Signature path, and a 135-preset bank.
@@ -18,76 +22,6 @@ TB Disperser 0.1.4 and TB Distortion 1.0.6 for macOS (Apple Silicon AU/VST3) fro
 
 Fixed the macOS PKG installers: the SVN r109 PKGs for 31 plug-ins (AU and VST3) contained no plug-in files and installed only empty folders. All 62 PKGs are rebuilt from the verified release ZIPs on the [SVN r112 installers release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-macos-installers-svn-r112-2026-12-06); plug-in versions other than Disperser and Distortion are unchanged.
 
-## 2026-12-02
-
-Added TB Convolusion 1.0.0 to the catalog with its canonical DISPLAY logo, feature mockup, verified Windows VST3 ZIP, and Windows installer.
-
-Replaced the TB Louder Hub and fallback logos with the current canonical logo and refreshed the catalog cache token.
-
-## 2026-12-01
-
-Windows x64 VST3 updates for 31 catalog plug-ins from SVN r109 are published with matching Hub ZIPs, installers, catalog versions, and internal module versions. Filter Table moves to 3.0.0 for its filter-model and state migration, and TB Loudness is now TB Louder 1.1.0. Manual DAW and listening checks remain recorded in each product's QA notes.
-
-## 2026-11-28
-
-TB Delay 1.2.2 and TB Loudness 1.0.0 for Windows x64 VST3. Delay fixes the high-FEEDBACK last-step hang; Loudness adds CLEAN/POWER/CRASH drive, band focus, LFE Leek and the UI v3 house style. See [the Loudness release notes](reporting/releases/2026-11-28/TB_Loudness.md) and [the Delay release notes](reporting/releases/2026-11-28/TB_Delay.md).
-
-## 2026-11-26
-
-Two follow-up Windows x64 VST3 updates: TB Delay 1.2.1 and TB Parallel Reverb 3.3.1. Both fixes preserve existing CIDs, parameter IDs, state/preset contracts and catalogue prices. See [the release notes](reporting/releases/2026-11-26/README.md).
-
-## 2026-11-25
-
-TB Compressor 2.2.0 for Windows x64 VST3: corrected latency reporting and host bypass alignment, OUTPUT moved after the saturator, linear-phase oversampling and a redesigned editor. Sessions using the saturator with a non-zero OUTPUT, or oversampling, may sound different. See [the release notes](reporting/releases/2026-11-25/TB_Compressor.md).
-
-## 2026-11-23
-
-Fifteen follow-up Windows x64 VST3 updates: TB De-Esser 1.1.0, TB Shimmer 2.1.0, TB Filter Table 2.0.1, TB Limiter 1.3.1, TB Pitch Shifter 3.0.1, TB Tune 2.2.0, TB Volume 1.3.0, and TB Resonator 1.1.0, TB Ring Modulation 1.1.0, TB Vocoder (Beta) 3.0.0, TB Noise Remover 3.1.0, TB Center 1.4.0, TB Delay 1.2.0, TB Parallel Reverb 3.3.0, TB Grain Phaser 2.0.1. The later eight bring the TB common visual language plus the logic fixes listed in the release notes. Existing prices and macOS downloads are unchanged. See [the release notes](reporting/releases/2026-11-23/README.md).
-
-### Latest macOS updates
-
-| Release | Products and highlights |
-| --- | --- |
-| [SVN r87 — 2026-10-07](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-svn-r87-2026-10-07) | 22 changed products with Apple Silicon AU/VST3 builds; macOS 11.0+; AAX omitted; packages are unsigned and not notarized. |
-| [SVN r80 — 2026-08-22](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-svn-r80-2026-08-22) | TB Delay, Grain Phaser, Parallel Reverb, and Recorder AU/VST3 updates; macOS 11.0+; automated product checks passed. |
-| [SVN r66 — 2026-08-14](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-svn-r66-2026-08-14) | TB Tune, Delay, EQ, Exciter, FilterTable, MultiBand Compressor, PitchShifter, Vocoder, and Volume AU/VST3 updates. |
-
-## 2026-11-21
-
-Windows x64 VST3 suite update. Each release below includes a Hub ZIP and Windows installer; catalogue prices and existing macOS downloads are unchanged.
-
-The shared raster-part cache now stores software images, fixing a Windows plug-in unload/shutdown hang caused by retaining static Direct2D images. Source and packaged module hashes are checked so a file locked by another process cannot silently ship an older build.
-
-| Plug-in | Version | Main change |
-| --- | --- | --- |
-| [TB Disperser](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-disperser-windows-v2.0.0) | 2.0.0 | Redesigned editor with actual group-delay response |
-| [TB Distortion](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-distortion-windows-v2.0.0) | 2.0.0 | Transfer/Drive-led editor and type plates |
-| [TB Exciter](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-exciter-windows-v1.3.0) | 1.3.0 | Signal-reactive Sparkle display and shared materials/fonts |
-| [TB Filter Table](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-filter-table-windows-v2.0.0) | 2.0.0 | One-screen editor plus LFO tempo sync, envelope motion and stereo spread |
-| [TB Colorizer](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-colorizer-windows-v3.0.0) | 3.0.0 | Response-led editor without synthetic harmonic decoration |
-| [TB Inverted Flanger](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-inverted-flanger-windows-v3.0.0) | 3.0.0 | New INVERT control, actual-rate comb display and host program-number persistence |
-| [TB Inverted Phaser](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-inverted-phaser-windows-v4.0.0) | 4.0.0 | New INVERT control, full-width response display and grouped controls |
-| [TB Limiter](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-limiter-windows-v1.3.0) | 1.3.0 | Four-second gain-reduction history and refreshed materials/fonts |
-| [TB Noise Remover](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-noise-remover-windows-v3.0.0) | 3.0.0 | Serial speech isolation, adaptive gate and smaller FFT model export |
-| [TB Parallel Reverb](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-parallel-reverb-windows-v3.2.0) | 3.2.0 | 16-line FDN, input diffusion/decay compensation and 150 presets |
-| [TB Pitch Shifter](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-pitch-shifter-windows-v3.0.0) | 3.0.0 | Redesigned editor, corrected startup pitch and 75 ms tail reporting |
-| [TB Scrambler](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-scrambler-windows-v3.0.0) | 3.0.0 | Actual 31-band mapping display and draggable band edges |
-| [TB Spectral Transient Shaper](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-transient-shaper-windows-v1.5.0) | 1.5.0 | Shared materials/fonts and corrected knob-travel rendering |
-| [TB SubLow](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-sublow-windows-v1.4.0) | 1.4.0 | Real Body/Bloom/Punch/sub-energy rings |
-| [TB XYZ Panner](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-xyz-panner-windows-v1.5.0) | 1.5.0 | Correct near-field boundaries/arc anchors and shared materials/fonts |
-
-Compatibility: existing plug-in IDs and product parameter contracts are retained. Noise Remover's Basic mode is stronger at the same REDUCTION value and reports 5120 samples at 48 kHz (previously 2048); review old sessions and use at least 128 samples at 44.1/48 kHz or 256 at 88.2/96 kHz. Parallel Reverb preserves the original 100 preset positions, but its upgraded decay/diffusion model changes the sound. Pitch Shifter preserves its existing pitch/formant coupling, not automatic formant compensation. Manual DAW listening, interactive GUI checks, installer execution and code-signing entitlement checks are not part of automated release verification.
-
-## 2026-11-13
-
-- Released [TB EQ 2.0.3 for Windows x64 VST3](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-eq-windows-v2.0.3) with a unified applied-response curve, cleaner spectral range guides, and tighter analyzer/control layout. Spectral regression 723/723, latency handoff, all-pass, and Analyzer UX checks passed.
-- Released [TB Multiband Compressor 2.0.0 for Windows x64 VST3](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-multiband-compressor-windows-v2.0.0) with six bands, schema 5, 126 parameters, Sidechain 1–6, band Lookahead, Linear Slope, Solo, A/B, and EXPERT controls. DSP 76/76 and Processor Integration 11/11 passed.
-- Released [TB Delay 1.1.0 for Windows x64 VST3](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-delay-windows-v1.1.0) with cleaner low-frequency Shift, bounded Tape varispeed, safer time crossfades and feedback, high-frequency repeat preservation, wet compensation, and level-independent ducking. Delay validation passed 37/37.
-
-## 2026-10-15
-
-- Released [TB XYZ Panner 1.4.1 for Windows x64 VST3](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-xyz-panner-windows-v1.4.1) with corrected Side View coordinates, a restored Front/Back knob, clearer control layout, and reliable Undo/Redo grouping.
-- Improved low-sample-rate filter stability, Height automation transitions, and headphone-mode re-entry. All 164 DSP and 48 editor checks passed; existing parameter/state contracts and macOS downloads are preserved. Live DAW listening remains unverified.
 
 # Buy me a coffee?
 https://ko-fi.com/teamimpulseimpact
