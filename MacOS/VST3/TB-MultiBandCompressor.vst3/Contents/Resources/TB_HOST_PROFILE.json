@@ -1,0 +1,1537 @@
+{
+  "contractVersion": 1,
+  "pluginKey": "tb.multiband_compressor",
+  "componentClassId": "ABCDEF019182FAEB5462536454624D62",
+  "stateSchemaVersion": 5,
+  "presetFormatVersion": 5,
+  "parameters": [
+    {
+      "vst3ParamId": 108124,
+      "sourceParamId": "mix",
+      "semanticRole": "dry_wet_mix",
+      "description": "Global dry/wet mix.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1141971201,
+      "sourceParamId": "output",
+      "semanticRole": "output_gain",
+      "description": "Final output gain.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 773352680,
+      "sourceParamId": "bypass",
+      "semanticRole": "host_bypass",
+      "description": "Host-recognized global bypass.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 757438110,
+      "sourceParamId": "band1_enabled",
+      "semanticRole": "band_1_band_enabled",
+      "description": "Band 1: Enables this free dynamic band.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 462695801,
+      "sourceParamId": "band1_frequency",
+      "semanticRole": "band_1_processing_frequency",
+      "description": "Band 1: Processing-band centre frequency.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 714434766,
+      "sourceParamId": "band1_bandwidth",
+      "semanticRole": "band_1_processing_bandwidth",
+      "description": "Band 1: Processing-band width in octaves.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1134726280,
+      "sourceParamId": "band1_threshold",
+      "semanticRole": "band_1_dynamics_threshold",
+      "description": "Band 1: Detector threshold.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 559904730,
+      "sourceParamId": "band1_range",
+      "semanticRole": "band_1_signed_gain_range",
+      "description": "Band 1: Signed maximum dynamic gain change.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 559910568,
+      "sourceParamId": "band1_ratio",
+      "semanticRole": "band_1_dynamics_ratio",
+      "description": "Band 1: Compression or expansion ratio.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1855685451,
+      "sourceParamId": "band1_attack",
+      "semanticRole": "band_1_envelope_attack",
+      "description": "Band 1: Detector attack time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1310143332,
+      "sourceParamId": "band1_release",
+      "semanticRole": "band_1_envelope_release",
+      "description": "Band 1: Detector release time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1472612102,
+      "sourceParamId": "band1_knee",
+      "semanticRole": "band_1_soft_knee",
+      "description": "Band 1: Soft-knee width.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 109948420,
+      "sourceParamId": "band1_output",
+      "semanticRole": "band_1_band_output_gain",
+      "description": "Band 1: Static output gain for this band.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1472672614,
+      "sourceParamId": "band1_mode",
+      "semanticRole": "band_1_dynamics_mode",
+      "description": "Band 1: Compression or expansion mode.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "compress"
+        },
+        {
+          "step": 1,
+          "key": "expand"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 218955038,
+      "sourceParamId": "band1_source",
+      "semanticRole": "band_1_detector_source",
+      "description": "Band 1: Internal or mapped Sidechain 1 external detector source.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "internal"
+        },
+        {
+          "step": 1,
+          "key": "external"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 770578457,
+      "sourceParamId": "band1_detector_mode",
+      "semanticRole": "band_1_detector_filter_mode",
+      "description": "Band 1: Detector follows the processing band or uses its own free filter.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "band"
+        },
+        {
+          "step": 1,
+          "key": "free"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1871659174,
+      "sourceParamId": "band1_detector_frequency",
+      "semanticRole": "band_1_detector_frequency",
+      "description": "Band 1: Detector filter centre frequency, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 2123398139,
+      "sourceParamId": "band1_detector_bandwidth",
+      "semanticRole": "band_1_detector_bandwidth",
+      "description": "Band 1: Detector filter width in octaves, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 690823358,
+      "sourceParamId": "band1_stereo_link",
+      "semanticRole": "band_1_stereo_link",
+      "description": "Band 1: Detector stereo-link amount.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1339624080,
+      "sourceParamId": "band1_audition",
+      "semanticRole": "band_1_detector_audition",
+      "description": "Band 1: Listens to this band's detector signal; always off in presets.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1097467295,
+      "sourceParamId": "band2_enabled",
+      "semanticRole": "band_2_band_enabled",
+      "description": "Band 2: Enables this free dynamic band.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 813228090,
+      "sourceParamId": "band2_frequency",
+      "semanticRole": "band_2_processing_frequency",
+      "description": "Band 2: Processing-band centre frequency.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1064967055,
+      "sourceParamId": "band2_bandwidth",
+      "semanticRole": "band_2_processing_bandwidth",
+      "description": "Band 2: Processing-band width in octaves.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1485258569,
+      "sourceParamId": "band2_threshold",
+      "semanticRole": "band_2_dynamics_threshold",
+      "description": "Band 2: Detector threshold.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1447408411,
+      "sourceParamId": "band2_range",
+      "semanticRole": "band_2_signed_gain_range",
+      "description": "Band 2: Signed maximum dynamic gain change.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1447414249,
+      "sourceParamId": "band2_ratio",
+      "semanticRole": "band_2_dynamics_ratio",
+      "description": "Band 2: Compression or expansion ratio.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1451012138,
+      "sourceParamId": "band2_attack",
+      "semanticRole": "band_2_envelope_attack",
+      "description": "Band 2: Detector attack time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1650172517,
+      "sourceParamId": "band2_release",
+      "semanticRole": "band_2_envelope_release",
+      "description": "Band 2: Detector release time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1501241253,
+      "sourceParamId": "band2_knee",
+      "semanticRole": "band_2_soft_knee",
+      "description": "Band 2: Soft-knee width.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1852758755,
+      "sourceParamId": "band2_output",
+      "semanticRole": "band_2_band_output_gain",
+      "description": "Band 2: Static output gain for this band.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1501301765,
+      "sourceParamId": "band2_mode",
+      "semanticRole": "band_2_dynamics_mode",
+      "description": "Band 2: Compression or expansion mode.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "compress"
+        },
+        {
+          "step": 1,
+          "key": "expand"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1961765373,
+      "sourceParamId": "band2_source",
+      "semanticRole": "band_2_detector_source",
+      "description": "Band 2: Internal or mapped Sidechain 2 external detector source.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "internal"
+        },
+        {
+          "step": 1,
+          "key": "external"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 130646618,
+      "sourceParamId": "band2_detector_mode",
+      "semanticRole": "band_2_detector_filter_mode",
+      "description": "Band 2: Detector follows the processing band or uses its own free filter.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "band"
+        },
+        {
+          "step": 1,
+          "key": "free"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1462834949,
+      "sourceParamId": "band2_detector_frequency",
+      "semanticRole": "band_2_detector_frequency",
+      "description": "Band 2: Detector filter centre frequency, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1714573914,
+      "sourceParamId": "band2_detector_bandwidth",
+      "semanticRole": "band_2_detector_bandwidth",
+      "description": "Band 2: Detector filter width in octaves, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 397420351,
+      "sourceParamId": "band2_stereo_link",
+      "semanticRole": "band_2_stereo_link",
+      "description": "Band 2: Detector stereo-link amount.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1143110575,
+      "sourceParamId": "band2_audition",
+      "semanticRole": "band_2_detector_audition",
+      "description": "Band 2: Listens to this band's detector signal; always off in presets.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1437496480,
+      "sourceParamId": "band3_enabled",
+      "semanticRole": "band_3_band_enabled",
+      "description": "Band 3: Enables this free dynamic band.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1163760379,
+      "sourceParamId": "band3_frequency",
+      "semanticRole": "band_3_processing_frequency",
+      "description": "Band 3: Processing-band centre frequency.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1415499344,
+      "sourceParamId": "band3_bandwidth",
+      "semanticRole": "band_3_processing_bandwidth",
+      "description": "Band 3: Processing-band width in octaves.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1835790858,
+      "sourceParamId": "band3_threshold",
+      "semanticRole": "band_3_dynamics_threshold",
+      "description": "Band 3: Detector threshold.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 187428444,
+      "sourceParamId": "band3_range",
+      "semanticRole": "band_3_signed_gain_range",
+      "description": "Band 3: Signed maximum dynamic gain change.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 187434282,
+      "sourceParamId": "band3_ratio",
+      "semanticRole": "band_3_dynamics_ratio",
+      "description": "Band 3: Compression or expansion ratio.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1046338825,
+      "sourceParamId": "band3_attack",
+      "semanticRole": "band_3_envelope_attack",
+      "description": "Band 3: Detector attack time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1990201702,
+      "sourceParamId": "band3_release",
+      "semanticRole": "band_3_envelope_release",
+      "description": "Band 3: Detector release time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1529870404,
+      "sourceParamId": "band3_knee",
+      "semanticRole": "band_3_soft_knee",
+      "description": "Band 3: Soft-knee width.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1448085442,
+      "sourceParamId": "band3_output",
+      "semanticRole": "band_3_band_output_gain",
+      "description": "Band 3: Static output gain for this band.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1529930916,
+      "sourceParamId": "band3_mode",
+      "semanticRole": "band_3_dynamics_mode",
+      "description": "Band 3: Compression or expansion mode.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "compress"
+        },
+        {
+          "step": 1,
+          "key": "expand"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1557092060,
+      "sourceParamId": "band3_source",
+      "semanticRole": "band_3_detector_source",
+      "description": "Band 3: Internal or mapped Sidechain 3 external detector source.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "internal"
+        },
+        {
+          "step": 1,
+          "key": "external"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1638198427,
+      "sourceParamId": "band3_detector_mode",
+      "semanticRole": "band_3_detector_filter_mode",
+      "description": "Band 3: Detector follows the processing band or uses its own free filter.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "band"
+        },
+        {
+          "step": 1,
+          "key": "free"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1054010724,
+      "sourceParamId": "band3_detector_frequency",
+      "semanticRole": "band_3_detector_frequency",
+      "description": "Band 3: Detector filter centre frequency, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1305749689,
+      "sourceParamId": "band3_detector_bandwidth",
+      "semanticRole": "band_3_detector_bandwidth",
+      "description": "Band 3: Detector filter width in octaves, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 104017344,
+      "sourceParamId": "band3_stereo_link",
+      "semanticRole": "band_3_stereo_link",
+      "description": "Band 3: Detector stereo-link amount.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 946597070,
+      "sourceParamId": "band3_audition",
+      "semanticRole": "band_3_detector_audition",
+      "description": "Band 3: Listens to this band's detector signal; always off in presets.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1777525665,
+      "sourceParamId": "band4_enabled",
+      "semanticRole": "band_4_band_enabled",
+      "description": "Band 4: Enables this free dynamic band.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1514292668,
+      "sourceParamId": "band4_frequency",
+      "semanticRole": "band_4_processing_frequency",
+      "description": "Band 4: Processing-band centre frequency.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1766031633,
+      "sourceParamId": "band4_bandwidth",
+      "semanticRole": "band_4_processing_bandwidth",
+      "description": "Band 4: Processing-band width in octaves.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 38839499,
+      "sourceParamId": "band4_threshold",
+      "semanticRole": "band_4_dynamics_threshold",
+      "description": "Band 4: Detector threshold.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1074932125,
+      "sourceParamId": "band4_range",
+      "semanticRole": "band_4_signed_gain_range",
+      "description": "Band 4: Signed maximum dynamic gain change.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1074937963,
+      "sourceParamId": "band4_ratio",
+      "semanticRole": "band_4_dynamics_ratio",
+      "description": "Band 4: Compression or expansion ratio.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 641665512,
+      "sourceParamId": "band4_attack",
+      "semanticRole": "band_4_envelope_attack",
+      "description": "Band 4: Detector attack time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 182747239,
+      "sourceParamId": "band4_release",
+      "semanticRole": "band_4_envelope_release",
+      "description": "Band 4: Detector release time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1558499555,
+      "sourceParamId": "band4_knee",
+      "semanticRole": "band_4_soft_knee",
+      "description": "Band 4: Soft-knee width.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1043412129,
+      "sourceParamId": "band4_output",
+      "semanticRole": "band_4_band_output_gain",
+      "description": "Band 4: Static output gain for this band.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1558560067,
+      "sourceParamId": "band4_mode",
+      "semanticRole": "band_4_dynamics_mode",
+      "description": "Band 4: Compression or expansion mode.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "compress"
+        },
+        {
+          "step": 1,
+          "key": "expand"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1152418747,
+      "sourceParamId": "band4_source",
+      "semanticRole": "band_4_detector_source",
+      "description": "Band 4: Internal or mapped Sidechain 4 external detector source.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "internal"
+        },
+        {
+          "step": 1,
+          "key": "external"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 998266588,
+      "sourceParamId": "band4_detector_mode",
+      "semanticRole": "band_4_detector_filter_mode",
+      "description": "Band 4: Detector follows the processing band or uses its own free filter.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "band"
+        },
+        {
+          "step": 1,
+          "key": "free"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 645186499,
+      "sourceParamId": "band4_detector_frequency",
+      "semanticRole": "band_4_detector_frequency",
+      "description": "Band 4: Detector filter centre frequency, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 896925464,
+      "sourceParamId": "band4_detector_bandwidth",
+      "semanticRole": "band_4_detector_bandwidth",
+      "description": "Band 4: Detector filter width in octaves, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1958097985,
+      "sourceParamId": "band4_stereo_link",
+      "semanticRole": "band_4_stereo_link",
+      "description": "Band 4: Detector stereo-link amount.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 750083565,
+      "sourceParamId": "band4_audition",
+      "semanticRole": "band_4_detector_audition",
+      "description": "Band 4: Listens to this band's detector signal; always off in presets.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1836359143,
+      "sourceParamId": "phase_mode",
+      "semanticRole": "processing_phase_mode",
+      "description": "Selects Dynamic or Linear processing topology.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "dynamic"
+        },
+        {
+          "step": 1,
+          "key": "linear"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1420097723,
+      "sourceParamId": "oversampling",
+      "semanticRole": "processing_oversampling",
+      "description": "Selects Off, 2x, 4x, or 8x dynamics-path oversampling.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "2x"
+        },
+        {
+          "step": 2,
+          "key": "4x"
+        },
+        {
+          "step": 3,
+          "key": "8x"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1131625090,
+      "sourceParamId": "lookahead",
+      "semanticRole": "dynamics_lookahead",
+      "description": "Global lookahead time from 0 to 20 ms.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 265463330,
+      "sourceParamId": "band1_channel_mode",
+      "semanticRole": "band_1_channel_mode",
+      "description": "Band 1: Selects Stereo, Mid, or Side processing.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "stereo"
+        },
+        {
+          "step": 1,
+          "key": "mid"
+        },
+        {
+          "step": 2,
+          "key": "side"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1907388353,
+      "sourceParamId": "band2_channel_mode",
+      "semanticRole": "band_2_channel_mode",
+      "description": "Band 2: Selects Stereo, Mid, or Side processing.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "stereo"
+        },
+        {
+          "step": 1,
+          "key": "mid"
+        },
+        {
+          "step": 2,
+          "key": "side"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1401829728,
+      "sourceParamId": "band3_channel_mode",
+      "semanticRole": "band_3_channel_mode",
+      "description": "Band 3: Selects Stereo, Mid, or Side processing.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "stereo"
+        },
+        {
+          "step": 1,
+          "key": "mid"
+        },
+        {
+          "step": 2,
+          "key": "side"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 896271103,
+      "sourceParamId": "band4_channel_mode",
+      "semanticRole": "band_4_channel_mode",
+      "description": "Band 4: Selects Stereo, Mid, or Side processing.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "stereo"
+        },
+        {
+          "step": 1,
+          "key": "mid"
+        },
+        {
+          "step": 2,
+          "key": "side"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 2117554850,
+      "sourceParamId": "band5_enabled",
+      "semanticRole": "band_5_band_enabled",
+      "description": "Band 5: Enables this free dynamic band.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1864824957,
+      "sourceParamId": "band5_frequency",
+      "semanticRole": "band_5_processing_frequency",
+      "description": "Band 5: Processing-band centre frequency.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 2116563922,
+      "sourceParamId": "band5_bandwidth",
+      "semanticRole": "band_5_processing_bandwidth",
+      "description": "Band 5: Processing-band width in octaves.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 389371788,
+      "sourceParamId": "band5_threshold",
+      "semanticRole": "band_5_dynamics_threshold",
+      "description": "Band 5: Detector threshold.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1962435806,
+      "sourceParamId": "band5_range",
+      "semanticRole": "band_5_signed_gain_range",
+      "description": "Band 5: Signed maximum dynamic gain change.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1962441644,
+      "sourceParamId": "band5_ratio",
+      "semanticRole": "band_5_dynamics_ratio",
+      "description": "Band 5: Compression or expansion ratio.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 236992199,
+      "sourceParamId": "band5_attack",
+      "semanticRole": "band_5_envelope_attack",
+      "description": "Band 5: Detector attack time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 522776424,
+      "sourceParamId": "band5_release",
+      "semanticRole": "band_5_envelope_release",
+      "description": "Band 5: Detector release time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1587128706,
+      "sourceParamId": "band5_knee",
+      "semanticRole": "band_5_soft_knee",
+      "description": "Band 5: Soft-knee width.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 638738816,
+      "sourceParamId": "band5_output",
+      "semanticRole": "band_5_band_output_gain",
+      "description": "Band 5: Static output gain for this band.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1587189218,
+      "sourceParamId": "band5_mode",
+      "semanticRole": "band_5_dynamics_mode",
+      "description": "Band 5: Compression or expansion mode.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "compress"
+        },
+        {
+          "step": 1,
+          "key": "expand"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 747745434,
+      "sourceParamId": "band5_source",
+      "semanticRole": "band_5_detector_source",
+      "description": "Band 5: Internal or mapped Sidechain 5 external detector source.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "internal"
+        },
+        {
+          "step": 1,
+          "key": "external"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 358334749,
+      "sourceParamId": "band5_detector_mode",
+      "semanticRole": "band_5_detector_filter_mode",
+      "description": "Band 5: Detector follows the processing band or uses its own free filter.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "band"
+        },
+        {
+          "step": 1,
+          "key": "free"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 236362274,
+      "sourceParamId": "band5_detector_frequency",
+      "semanticRole": "band_5_detector_frequency",
+      "description": "Band 5: Detector filter centre frequency, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 488101239,
+      "sourceParamId": "band5_detector_bandwidth",
+      "semanticRole": "band_5_detector_bandwidth",
+      "description": "Band 5: Detector filter width in octaves, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1664694978,
+      "sourceParamId": "band5_stereo_link",
+      "semanticRole": "band_5_stereo_link",
+      "description": "Band 5: Detector stereo-link amount.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 553570060,
+      "sourceParamId": "band5_audition",
+      "semanticRole": "band_5_detector_audition",
+      "description": "Band 5: Listens to this band's detector signal; always off in presets.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 310100387,
+      "sourceParamId": "band6_enabled",
+      "semanticRole": "band_6_band_enabled",
+      "description": "Band 6: Enables this free dynamic band.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 67873598,
+      "sourceParamId": "band6_frequency",
+      "semanticRole": "band_6_processing_frequency",
+      "description": "Band 6: Processing-band centre frequency.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 319612563,
+      "sourceParamId": "band6_bandwidth",
+      "semanticRole": "band_6_processing_bandwidth",
+      "description": "Band 6: Processing-band width in octaves.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 739904077,
+      "sourceParamId": "band6_threshold",
+      "semanticRole": "band_6_dynamics_threshold",
+      "description": "Band 6: Detector threshold.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 702455839,
+      "sourceParamId": "band6_range",
+      "semanticRole": "band_6_signed_gain_range",
+      "description": "Band 6: Signed maximum dynamic gain change.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 702461677,
+      "sourceParamId": "band6_ratio",
+      "semanticRole": "band_6_dynamics_ratio",
+      "description": "Band 6: Compression or expansion ratio.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1979802534,
+      "sourceParamId": "band6_attack",
+      "semanticRole": "band_6_envelope_attack",
+      "description": "Band 6: Detector attack time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 862805609,
+      "sourceParamId": "band6_release",
+      "semanticRole": "band_6_envelope_release",
+      "description": "Band 6: Detector release time.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1615757857,
+      "sourceParamId": "band6_knee",
+      "semanticRole": "band_6_soft_knee",
+      "description": "Band 6: Soft-knee width.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 234065503,
+      "sourceParamId": "band6_output",
+      "semanticRole": "band_6_band_output_gain",
+      "description": "Band 6: Static output gain for this band.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1615818369,
+      "sourceParamId": "band6_mode",
+      "semanticRole": "band_6_dynamics_mode",
+      "description": "Band 6: Compression or expansion mode.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "compress"
+        },
+        {
+          "step": 1,
+          "key": "expand"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 343072121,
+      "sourceParamId": "band6_source",
+      "semanticRole": "band_6_detector_source",
+      "description": "Band 6: Internal or mapped Sidechain 6 external detector source.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "internal"
+        },
+        {
+          "step": 1,
+          "key": "external"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1865886558,
+      "sourceParamId": "band6_detector_mode",
+      "semanticRole": "band_6_detector_filter_mode",
+      "description": "Band 6: Detector follows the processing band or uses its own free filter.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "band"
+        },
+        {
+          "step": 1,
+          "key": "free"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1975021697,
+      "sourceParamId": "band6_detector_frequency",
+      "semanticRole": "band_6_detector_frequency",
+      "description": "Band 6: Detector filter centre frequency, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 79277014,
+      "sourceParamId": "band6_detector_bandwidth",
+      "semanticRole": "band_6_detector_bandwidth",
+      "description": "Band 6: Detector filter width in octaves, used when the detector mode is free.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1371291971,
+      "sourceParamId": "band6_stereo_link",
+      "semanticRole": "band_6_stereo_link",
+      "description": "Band 6: Detector stereo-link amount.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 357056555,
+      "sourceParamId": "band6_audition",
+      "semanticRole": "band_6_detector_audition",
+      "description": "Band 6: Listens to this band's detector signal; always off in presets.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "off"
+        },
+        {
+          "step": 1,
+          "key": "on"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 390712478,
+      "sourceParamId": "band5_channel_mode",
+      "semanticRole": "band_5_channel_mode",
+      "description": "Band 5: Selects Stereo, Mid, or Side processing.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "stereo"
+        },
+        {
+          "step": 1,
+          "key": "mid"
+        },
+        {
+          "step": 2,
+          "key": "side"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 2032637501,
+      "sourceParamId": "band6_channel_mode",
+      "semanticRole": "band_6_channel_mode",
+      "description": "Band 6: Selects Stereo, Mid, or Side processing.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "stereo"
+        },
+        {
+          "step": 1,
+          "key": "mid"
+        },
+        {
+          "step": 2,
+          "key": "side"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1664344735,
+      "sourceParamId": "band1_lookahead",
+      "semanticRole": "band_1_lookahead_share",
+      "description": "Band 1: Share of the global lookahead this band uses, 0 to 100 %.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 2014877024,
+      "sourceParamId": "band2_lookahead",
+      "semanticRole": "band_2_lookahead_share",
+      "description": "Band 2: Share of the global lookahead this band uses, 0 to 100 %.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 217925665,
+      "sourceParamId": "band3_lookahead",
+      "semanticRole": "band_3_lookahead_share",
+      "description": "Band 3: Share of the global lookahead this band uses, 0 to 100 %.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 568457954,
+      "sourceParamId": "band4_lookahead",
+      "semanticRole": "band_4_lookahead_share",
+      "description": "Band 4: Share of the global lookahead this band uses, 0 to 100 %.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 918990243,
+      "sourceParamId": "band5_lookahead",
+      "semanticRole": "band_5_lookahead_share",
+      "description": "Band 5: Share of the global lookahead this band uses, 0 to 100 %.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 1269522532,
+      "sourceParamId": "band6_lookahead",
+      "semanticRole": "band_6_lookahead_share",
+      "description": "Band 6: Share of the global lookahead this band uses, 0 to 100 %.",
+      "aiWritable": false
+    },
+    {
+      "vst3ParamId": 561157192,
+      "sourceParamId": "band1_slope",
+      "semanticRole": "band_1_linear_slope",
+      "description": "Band 1: Band edge slope in Linear processing; Dynamic processing ignores it.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "6db_oct"
+        },
+        {
+          "step": 1,
+          "key": "12db_oct"
+        },
+        {
+          "step": 2,
+          "key": "24db_oct"
+        },
+        {
+          "step": 3,
+          "key": "48db_oct"
+        },
+        {
+          "step": 4,
+          "key": "brickwall"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1448660873,
+      "sourceParamId": "band2_slope",
+      "semanticRole": "band_2_linear_slope",
+      "description": "Band 2: Band edge slope in Linear processing; Dynamic processing ignores it.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "6db_oct"
+        },
+        {
+          "step": 1,
+          "key": "12db_oct"
+        },
+        {
+          "step": 2,
+          "key": "24db_oct"
+        },
+        {
+          "step": 3,
+          "key": "48db_oct"
+        },
+        {
+          "step": 4,
+          "key": "brickwall"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 188680906,
+      "sourceParamId": "band3_slope",
+      "semanticRole": "band_3_linear_slope",
+      "description": "Band 3: Band edge slope in Linear processing; Dynamic processing ignores it.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "6db_oct"
+        },
+        {
+          "step": 1,
+          "key": "12db_oct"
+        },
+        {
+          "step": 2,
+          "key": "24db_oct"
+        },
+        {
+          "step": 3,
+          "key": "48db_oct"
+        },
+        {
+          "step": 4,
+          "key": "brickwall"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1076184587,
+      "sourceParamId": "band4_slope",
+      "semanticRole": "band_4_linear_slope",
+      "description": "Band 4: Band edge slope in Linear processing; Dynamic processing ignores it.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "6db_oct"
+        },
+        {
+          "step": 1,
+          "key": "12db_oct"
+        },
+        {
+          "step": 2,
+          "key": "24db_oct"
+        },
+        {
+          "step": 3,
+          "key": "48db_oct"
+        },
+        {
+          "step": 4,
+          "key": "brickwall"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 1963688268,
+      "sourceParamId": "band5_slope",
+      "semanticRole": "band_5_linear_slope",
+      "description": "Band 5: Band edge slope in Linear processing; Dynamic processing ignores it.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "6db_oct"
+        },
+        {
+          "step": 1,
+          "key": "12db_oct"
+        },
+        {
+          "step": 2,
+          "key": "24db_oct"
+        },
+        {
+          "step": 3,
+          "key": "48db_oct"
+        },
+        {
+          "step": 4,
+          "key": "brickwall"
+        }
+      ]
+    },
+    {
+      "vst3ParamId": 703708301,
+      "sourceParamId": "band6_slope",
+      "semanticRole": "band_6_linear_slope",
+      "description": "Band 6: Band edge slope in Linear processing; Dynamic processing ignores it.",
+      "aiWritable": false,
+      "choices": [
+        {
+          "step": 0,
+          "key": "6db_oct"
+        },
+        {
+          "step": 1,
+          "key": "12db_oct"
+        },
+        {
+          "step": 2,
+          "key": "24db_oct"
+        },
+        {
+          "step": 3,
+          "key": "48db_oct"
+        },
+        {
+          "step": 4,
+          "key": "brickwall"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "presetId": "init",
+      "displayName": "Init",
+      "aiCallable": false
+    },
+    {
+      "presetId": "broad_control",
+      "displayName": "Broad Control",
+      "aiCallable": false
+    },
+    {
+      "presetId": "vocal_focus",
+      "displayName": "Vocal Focus",
+      "aiCallable": false
+    },
+    {
+      "presetId": "de_esser",
+      "displayName": "De-Esser",
+      "aiCallable": false
+    },
+    {
+      "presetId": "bass_foundation",
+      "displayName": "Bass Foundation",
+      "aiCallable": false
+    },
+    {
+      "presetId": "guitar_smooth",
+      "displayName": "Guitar Smooth",
+      "aiCallable": false
+    },
+    {
+      "presetId": "kick_shaper",
+      "displayName": "Kick Shaper",
+      "aiCallable": false
+    },
+    {
+      "presetId": "mix_bus_balance",
+      "displayName": "Mix Bus Balance",
+      "aiCallable": false
+    },
+    {
+      "presetId": "drum_bus_glue",
+      "displayName": "Drum Bus Glue",
+      "aiCallable": false
+    },
+    {
+      "presetId": "drum_punch",
+      "displayName": "Drum Punch",
+      "aiCallable": false
+    },
+    {
+      "presetId": "mud_control",
+      "displayName": "Mud Control",
+      "aiCallable": false
+    },
+    {
+      "presetId": "transparent_master",
+      "displayName": "Transparent Master",
+      "aiCallable": false
+    },
+    {
+      "presetId": "de_harsh_master",
+      "displayName": "De-Harsh Master",
+      "aiCallable": false
+    },
+    {
+      "presetId": "low_end_anchor",
+      "displayName": "Low End Anchor",
+      "aiCallable": false
+    },
+    {
+      "presetId": "stereo_focus",
+      "displayName": "Stereo Focus",
+      "aiCallable": false
+    },
+    {
+      "presetId": "kick_duck",
+      "displayName": "Kick Duck",
+      "aiCallable": false
+    },
+    {
+      "presetId": "vocal_pocket",
+      "displayName": "Vocal Pocket",
+      "aiCallable": false
+    },
+    {
+      "presetId": "kick_vocal_duck",
+      "displayName": "Kick + Vocal Duck",
+      "aiCallable": false
+    }
+  ]
+}

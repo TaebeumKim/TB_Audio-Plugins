@@ -4,18 +4,51 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Resources/Licenses/Archivo-OFL.txt</key>
+		<data>
+		NdVO/pV38gV+i9tfd+xQ4h/QwJw=
+		</data>
+		<key>Resources/Licenses/BarlowCondensed-OFL.txt</key>
+		<data>
+		0Nv26Iza0ItCcCIPDJL718n8HGs=
+		</data>
+		<key>Resources/Licenses/THIRD_PARTY_NOTICES.md</key>
+		<data>
+		RgjZnanRQzenvJuaPywxN3HnAKo=
+		</data>
 		<key>Resources/moduleinfo.json</key>
 		<data>
-		h+LserD6YKE+RAXZqTnlfcuGwmU=
+		VgEliRl9fcmen6FdGH5uFBaCPQ4=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Resources/Licenses/Archivo-OFL.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			EItOV8nHltPTjQQoyn7jneR62TGHMCcY2bLYhkubcWs=
+			</data>
+		</dict>
+		<key>Resources/Licenses/BarlowCondensed-OFL.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			GG11DrSWpMF6djhfgr5q6irBzy3gdKgR1jeGzzdOpz8=
+			</data>
+		</dict>
+		<key>Resources/Licenses/THIRD_PARTY_NOTICES.md</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			EHLoqIvQ7e6VcH8RaqQejpQQ+7YcC8rs9KtWHrkxzws=
+			</data>
+		</dict>
 		<key>Resources/moduleinfo.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZYuAIfLL125M8nW1rrJWL+YwecRJdyj9wQhsBdRWkTs=
+			vAjWs8DmpdmmeyZujSTwe7M279HAk6XFe17MseyMJyA=
 			</data>
 		</dict>
 	</dict>

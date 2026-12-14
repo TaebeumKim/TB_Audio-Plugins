@@ -6,6 +6,12 @@
 
 <!-- Keep only updates from the latest three calendar days (KST). Add the newest date at the top whenever this repository is updated. -->
 
+## 2026-12-14
+
+[macOS compatibility update](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-compat-2026-12-14) for Apple Silicon includes 30 updated plug-ins and the first AU and VST3 releases of Ambient, AudioPlayer and Geometry Reverb. Tune 1.0.7 fixes a startup crash and clears the bypass delay on reset. MultiBand Compressor 1.0.2 preserves the original AU automation order when moving to six bands. [Individual installers](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-macos-installers-compat-2026-12-14) are also available.
+
+All 66 formats passed state restoration, rendering at three sample rates and TB Hub staging checks. Bundles are ad hoc signed. Installers are unsigned and unnotarized. System-wide installation and manual DAW listening remain untested. This build uses the r112 source snapshot with Mac fixes. Windows downloads and prices are unchanged.
+
 ## 2026-12-12
 
 Published 29 additional Windows x64 VST3 updates with matching Hub ZIPs, installers and catalog hashes. New features use minor versions; fixes use patch versions. Tune and Multiband Compressor now use the current canonical logos. Filter Table is held because its regression harness still fails. Prices and macOS downloads are unchanged. See the [release manifest](reporting/releases/2026-12-12/README.md).
