@@ -8,6 +8,8 @@
 
 ## 2026-12-17
 
+TB Vocoder is now displayed without the Beta label, with an actual UI screenshot. Its existing Windows 3.1.0 release, prices and Windows/macOS downloads are unchanged.
+
 [TB Blender 1.1.0 for Windows](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-blender-windows-v1.1.0) brings cross-synthesis to voices, drums and instruments. Blend samples and generators in Wave 1–4, or route a live sidechain to Wave 4. Four generator presets are included as a separate download.
 
 The Windows x64 VST3 passed host checks at 44.1, 48 and 96 kHz. The installer is unsigned. System-wide setup, listening in a DAW and macOS builds remain untested.
@@ -92,8 +94,8 @@ Detailed manuals for the established catalog set are available in English, Korea
 <img width="1200" alt="TB Tune updated UI example" src="Portfolio/Mockups/tb_tune.png" />
 #### TB Volume
 <img width="1200" alt="TB Volume updated UI example" src="Portfolio/Mockups/tb_volume.png" />
-#### TB Vocoder (Beta)
-<img width="1200" alt="TB Vocoder (Beta) updated UI example" src="Portfolio/Mockups/tb_vocoder.png" />
+#### TB Vocoder
+<img width="1200" alt="TB Vocoder actual UI screenshot" src="Portfolio/Mockups/tb_vocoder.png" />
 #### TB XYZ Panner
 <img width="1200" alt="TB XYZ Panner updated UI example" src="Portfolio/Mockups/tb_xyz_panner.png" />
 #### TB Limiter
