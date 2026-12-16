@@ -6,6 +6,12 @@
 
 <!-- Keep only updates from the latest three calendar days (KST). Add the newest date at the top whenever this repository is updated. -->
 
+## 2026-12-17
+
+[TB Blender 1.1.0 for Windows](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-blender-windows-v1.1.0) brings cross-synthesis to voices, drums and instruments. Blend samples and generators in Wave 1–4, or route a live sidechain to Wave 4. Four generator presets are included as a separate download.
+
+The Windows x64 VST3 passed host checks at 44.1, 48 and 96 kHz. The installer is unsigned. System-wide setup, listening in a DAW and macOS builds remain untested.
+
 ## 2026-12-14
 
 [macOS compatibility update](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-compat-2026-12-14) for Apple Silicon includes 30 updated plug-ins and the first AU and VST3 releases of Ambient, AudioPlayer and Geometry Reverb. Tune 1.0.7 fixes a startup crash and clears the bypass delay on reset. MultiBand Compressor 1.0.2 preserves the original AU automation order when moving to six bands. [Individual installers](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-macos-installers-compat-2026-12-14) are also available.
@@ -19,13 +25,6 @@ Published 29 additional Windows x64 VST3 updates with matching Hub ZIPs, install
 TB EQ 2.1.0 for Windows adds reference-spectrum loading, capture and level-normalized difference display, and corrects short and oversized processing-block handling. The VST3 host contract is unchanged apart from the version. The macOS downloads and price are unchanged; manual DAW listening and installer execution remain unverified. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-eq-windows-v2.1.0).
 
 TB Tube 1.0.1 for Windows fixes Grain texture timing when automation crosses zero. Host block sizes now produce consistent results. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-tube-windows-v1.0.1).
-
-## 2026-12-10
-
-Added TB Tube 1.0.0 to the catalog with its canonical DISPLAY logo, verified Windows VST3 ZIP, and Windows installer. TB Tube is a mastering tube saturator with seven models, an input-history density, a switchable Signature path, and a 135-preset bank.
-
-Human repeated A/B listening, DAW coverage beyond Cubase 14, the macOS build, and code signing remain open for TB Tube and are tracked in its RELEASE_QA.md.
-
 
 # Buy me a coffee?
 https://ko-fi.com/teamimpulseimpact
@@ -59,7 +58,7 @@ Professional English scripts and rendered 25–50 second MP3 voiceovers are avai
 
 ## 📦 Included Plug-ins
 
-The catalog currently contains 36 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
+The catalog currently contains 37 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
 
 Detailed manuals for the established catalog set are available in English, Korean, Simplified Chinese, Japanese, Spanish, Russian, German, French, Brazilian Portuguese, Italian, Dutch, Swedish, Polish, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, and Czech. Browse the [multilingual manual index](Documents/README.md) to download PDFs by language.
 
@@ -131,6 +130,9 @@ Detailed manuals for the established catalog set are available in English, Korea
 <img width="1200" alt="TB AudioPlayer updated UI example" src="Portfolio/Mockups/tb_audio_player.png" />
 #### TB Ambient
 <img width="1200" alt="TB Ambient updated UI example" src="Portfolio/Mockups/tb_ambient.png" />
+#### TB Blender
+<img width="1200" alt="TB Blender with the Wave 1 wavetable generator open" src="Portfolio/Mockups/tb_blender.png" />
+
 ### Additional portfolio plug-ins
 
 This project has a completed mockup but is not a catalog release. TB Board remains intentionally excluded.
