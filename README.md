@@ -133,6 +133,11 @@ Detailed manuals for the established catalog set are available in English, Korea
 #### TB Ambient
 <img width="1200" alt="TB Ambient updated UI example" src="Portfolio/Mockups/tb_ambient.png" />
 #### TB Blender
+
+[Windows x64 VST3](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-blender-windows-v1.1.0) · [Four generator presets (ZIP)](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/tb-blender-windows-v1.1.0/TB-Blender-1.1.0-Presets.zip)
+
+To try the blend without external sample files, insert TB Blender on a track with audio, extract the ZIP and open **Hybrid Voice.tbblender** from **Load preset...**. It combines three generators and leaves Wave 4 available for a sidechain. The current plug-in download is Windows only.
+
 <img width="1200" alt="TB Blender with the Wave 1 wavetable generator open" src="Portfolio/Mockups/tb_blender.png" />
 
 ### Additional portfolio plug-ins
