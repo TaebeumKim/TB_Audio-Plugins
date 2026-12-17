@@ -1,7 +1,7 @@
 {
   "catalogVersion": 1,
   "updatedAt": "2026-12-17T02:33:29+09:00",
-  "hubVersion": "1.3.20",
+  "hubVersion": "1.3.21",
   "languages": [
     {
       "code": "ENG",
@@ -105,14 +105,14 @@
     }
   ],
   "hub": {
-    "version": "1.3.20",
+    "version": "1.3.21",
     "notes": "Refreshes cached Hub logos when a catalog icon URL changes, so updated product artwork appears without waiting for the seven-day cache lifetime.",
     "windows": {
-      "version": "1.3.20",
-      "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/hub-windows-v1.3.20/TBHub-Setup-1.3.20.exe",
-      "sha256": "e6a103097c17d235c73b6295015e1807a7c13d872f4a01db86b647a2e74a6a4c",
-      "sizeBytes": 60155280,
-      "notes": "Adds in-app Origin/Case A/B audio previews to plug-in cards."
+      "version": "1.3.21",
+      "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/hub-windows-v1.3.21/TBHub-Setup-1.3.21.exe",
+      "sha256": "e482ead6b8c00dba99202764ae26d0b6296981b726b0e46daa7f62e4af9525db",
+      "sizeBytes": 60167544,
+      "notes": "Adds plug-in reviews shared with the TB Hub website and a linked footer for our supporters."
     },
     "macos": {
       "version": "1.3.18",
