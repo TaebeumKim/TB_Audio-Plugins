@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-17T02:33:29+09:00",
+  "updatedAt": "2026-12-17T18:52:34.877Z",
   "hubVersion": "1.3.21",
   "languages": [
     {
@@ -115,11 +115,11 @@
       "notes": "Adds plug-in reviews shared with the TB Hub website and a linked footer for our supporters."
     },
     "macos": {
-      "version": "1.3.18",
-      "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/hub-macos-v1.3.18/TBHub-1.3.18-macOS-AppleSilicon.dmg",
-      "sha256": "c31a364ac03c0ff55b85f215f859a8b7dbdf1f6ea210f8afd0e36f486f8d556e",
-      "sizeBytes": 54959626,
-      "notes": "macOS 1.3.18: Windows feature parity, system-wide VST3/AU installs, offline catalog/icon caching, and refreshed 35-plugin metadata."
+      "version": "1.3.21",
+      "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/hub-macos-v1.3.21/TBHub-1.3.21-macOS-AppleSilicon.dmg",
+      "sha256": "5caec1eebcf7656ec0420f6497c4a4bb8490901c44a020ebaaf747f5aee0036a",
+      "sizeBytes": 54595370,
+      "notes": "Adds in-app audio A/B previews, shared plug-in reviews and the supporter footer on Apple Silicon."
     }
   },
   "plugins": [
