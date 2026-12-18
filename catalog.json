@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-19T01:41:01+09:00",
+  "updatedAt": "2026-12-19T02:44:20+09:00",
   "hubVersion": "1.3.22",
   "languages": [
     {
@@ -2312,13 +2312,14 @@
     },
     {
       "id": "tb_filter_table",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-19",
       "latestUpdate": {
-        "version": "3.0.0",
-        "date": "2026-12-01",
+        "version": "3.0.1",
+        "date": "2026-12-19",
         "notesKo": [
-          "테이블 모양을 필터 응답으로 직접 실현하는 3.0.0 DSP/UI와 상태 마이그레이션을 반영했습니다.",
-          "Cutoff·Phase 동작을 새 개념에 맞게 정리하고 120개 테이블과 20개 프리셋을 교체했습니다."
+          "가파른 필터 곡선과 깊은 노치의 정확도를 개선하고 프레임 전환 시 튀는 피크를 줄였습니다.",
+          "기존 120개 테이블에 필터 곡선 5,508개가 추가됐습니다. Resonance 기본값은 0%입니다.",
+          "기존 세션에서 Table 자동화를 사용했다면 선택한 테이블을 확인해 주세요."
         ]
       },
       "portfolio": {
@@ -2333,26 +2334,26 @@
         "visible": true
       },
       "name": "TB Filter Table",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "category": "Filter",
       "price": 4,
       "description": "Wavetable spectral filtering with morphing frames and phase modes.",
       "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_filter_table.png?v=3.0.0",
       "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
       "windows": {
-        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_FilterTable.zip?v=3.0.0",
-        "sha256": "fceff500d67b5aaa24248d194d60f2136b9bd8b68763631b6d96debb215597be",
-        "sizeBytes": 3904509
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_FilterTable.zip?v=3.0.1",
+        "sha256": "c63f6facf099d0ab797408f1f12cbe2300d4b02c9b9e9e473f3ced3b2c08ddd2",
+        "sizeBytes": 4038532
       },
       "webDownloads": {
         "windowsVst3": {
           "kind": "installer",
           "format": "VST3",
           "architecture": "x64",
-          "version": "3.0.0",
-          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-01/TB-Filter-Table-3.0.0-Windows-x64-VST3-Setup.exe",
-          "sha256": "6cce4cef6aeee778c9ab763e012eb1cb19223fc4bfc5d0a44b598f93bea5987e",
-          "sizeBytes": 5157386
+          "version": "3.0.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/tb-filter-table-windows-v3.0.1/TB-Filter-Table-3.0.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "8d154a64d890a073a18f1612edbda9f01a8c0b3b972322834e683ecb8fbac3c9",
+          "sizeBytes": 5162545
         },
         "macosVst3": {
           "kind": "installer",

@@ -10,7 +10,7 @@
 
 [35 Windows VST3 updates](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-windows-updates-2026-12-19) improve Geometry Reverb CPU use, fix Center lookahead and Convolusion unloading, and expand XYZ Panner to 47 factory presets. [TB Hub 1.3.22 for Windows](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/hub-windows-v1.3.22) verifies the signed catalog and adds consent-based download counts. Windows may still show an unknown publisher warning.
 
-The VST3 builds passed host-state and rendering checks, and all 37 packages passed Hub staging. Filter Table stays at its previous version after failing regression checks. See the [verification notes and hashes](reporting/releases/2026-12-19/README.md) for test scope and known issues. Prices and macOS downloads are unchanged.
+The VST3 builds passed host-state and rendering checks, and all 37 packages passed Hub staging. [Filter Table 3.0.1](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-filter-table-windows-v3.0.1) now passes all 96 DSP checks. Review the [Table automation and CPU notes](reporting/releases/2026-12-19/filter-table.md) before updating existing sessions. See the [verification notes and hashes](reporting/releases/2026-12-19/README.md) for test scope and known issues. Prices and macOS downloads are unchanged.
 
 ## 2026-12-17
 

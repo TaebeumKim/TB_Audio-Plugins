@@ -11,7 +11,7 @@
 - Ring Modulation now lists all 40 factory presets in its host profile.
 - The remaining updates simplify processing and remove unused code and assets.
 
-Blender 1.1.0 and Filter Table 3.0.0 use their existing public packages. The newer Filter Table candidate failed 25 of 96 DSP regression checks and is excluded. Prices, product IDs and macOS downloads are unchanged.
+Blender 1.1.0 and Filter Table 3.0.0 use their existing public packages. The initial Filter Table candidate failed 25 of 96 checks and was excluded from this batch. The [separate 3.0.1 update](filter-table.md) resolves those failures. Prices, product IDs and macOS downloads are unchanged.
 
 All 37 packages passed host loading, 8,281 parameter set/get cases in total, state restoration and rendering at 44.1, 48 and 96 kHz. The default test renders of all 35 updates matched the previous releases. TB Hub staged all 37 ZIPs and rejected a one-byte change in each ZIP and in the Hub installer. No system installation or DAW listening test was performed.
 
