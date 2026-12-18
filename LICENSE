@@ -1,21 +1,40 @@
-MIT License
+TB Audio Freeware License
 
-Copyright (c) 2026 TaebeumKim
+Copyright (c) 2026 Taebeum Kim (TaebeumKim). All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+TB Audio plug-ins, TB Hub, and the installers, presets, manuals and media
+published with them (the "Software") are provided free of charge under the
+terms below.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. You may
+   - download, install and use the Software on any number of computers you use;
+   - use the Software to create, record, mix, master, perform and publish audio,
+     music, video, games and other works, for personal or commercial purposes,
+     without paying royalties or giving credit.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   Audio and other works you create with the Software belong to you.
+
+2. You may not
+   - redistribute, re-upload, mirror, sell, rent, sublicense or bundle the
+     Software, in whole or in part, including on download sites, in plug-in or
+     sample collections, or inside installers for other products. To share the
+     Software, link to https://tbhub.netlify.app/ or
+     https://github.com/TaebeumKim/TB_Audio-Plugins instead;
+   - modify, decompile, disassemble or reverse engineer the Software, except
+     where applicable law expressly permits it;
+   - remove or alter copyright notices, or present the Software as your own.
+
+3. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+4. Termination
+   This license ends automatically if you break its terms. When it ends, stop
+   using the Software and delete your copies. Works you already created with the
+   Software remain yours.
+
+For questions about these terms, contact ktb7056@gmail.com.

@@ -12,26 +12,26 @@ TB Vocoder is now displayed without the Beta label, with an actual UI screenshot
 
 [TB Blender 1.1.0 for Windows](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-blender-windows-v1.1.0) brings cross-synthesis to voices, drums and instruments. Blend samples and generators in Wave 1–4, or route a live sidechain to Wave 4. Four generator presets are included as a separate download.
 
-The Windows x64 VST3 passed host checks at 44.1, 48 and 96 kHz. The installer is unsigned. System-wide setup, listening in a DAW and macOS builds remain untested.
+The Windows x64 VST3 passed host checks at 44.1, 48 and 96 kHz, and developer listening tests found no issues. The installer is not code-signed yet, and there is no macOS build yet. Other DAWs and system setups rely on [your reports](#-testing-and-feedback).
 
 ## 2026-12-14
 
 [macOS compatibility update](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-compat-2026-12-14) for Apple Silicon includes 30 updated plug-ins and the first AU and VST3 releases of Ambient, AudioPlayer and Geometry Reverb. Tune 1.0.7 fixes a startup crash and clears the bypass delay on reset. MultiBand Compressor 1.0.2 preserves the original AU automation order when moving to six bands. [Individual installers](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-macos-installers-compat-2026-12-14) are also available.
 
-All 66 formats passed state restoration, rendering at three sample rates and TB Hub staging checks. Bundles are ad hoc signed. Installers are unsigned and unnotarized. System-wide installation and manual DAW listening remain untested. This build uses the r112 source snapshot with Mac fixes. Windows downloads and prices are unchanged.
+All 66 formats passed state restoration, rendering at three sample rates and TB Hub staging checks. Bundles are ad hoc signed. Installers are not yet signed or notarized. Developer listening tests found no issues; other DAWs and system setups rely on [your reports](#-testing-and-feedback). This build uses the r112 source snapshot with Mac fixes. Windows downloads and prices are unchanged.
 
 ## 2026-12-12
 
 Published 29 additional Windows x64 VST3 updates with matching Hub ZIPs, installers and catalog hashes. New features use minor versions; fixes use patch versions. Tune and Multiband Compressor now use the current canonical logos. Filter Table is held because its regression harness still fails. Prices and macOS downloads are unchanged. See the [release manifest](reporting/releases/2026-12-12/README.md).
 
-TB EQ 2.1.0 for Windows adds reference-spectrum loading, capture and level-normalized difference display, and corrects short and oversized processing-block handling. The VST3 host contract is unchanged apart from the version. The macOS downloads and price are unchanged; manual DAW listening and installer execution remain unverified. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-eq-windows-v2.1.0).
+TB EQ 2.1.0 for Windows adds reference-spectrum loading, capture and level-normalized difference display, and corrects short and oversized processing-block handling. The VST3 host contract is unchanged apart from the version. The macOS downloads and price are unchanged. Developer listening tests found no issues; please [report](#-testing-and-feedback) anything you hear in other DAWs. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-eq-windows-v2.1.0).
 
 TB Tube 1.0.1 for Windows fixes Grain texture timing when automation crosses zero. Host block sizes now produce consistent results. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-tube-windows-v1.0.1).
 
 # Buy me a coffee?
 https://ko-fi.com/teamimpulseimpact
 
-# contect me
+# Contact me
 e-mail : ktb7056@gmail.com
 
 homepage : https://ktb-portfolio.netlify.app/
@@ -49,10 +49,29 @@ Welcome to **TB_Audio-Plugins**, a collection of professional-grade, free audio 
 
 ## ✨ Key Features
 * **Professional Audio Quality:** High-resolution DSP tailored for professional studio environments.
-* **Optimized Performance:** Lightweight and highly optimized for low CPU consumption.
-* **Cross-Platform Support:** Fully compatible with Windows, macOS, and Linux.
-* **Industry-Standard Formats:** Available in VST3 and Audio Unit (AU) formats.
-* **100% Free:** Completely free for both personal and commercial audio production.
+* **Real-Time Use:** Built to run in real time inside your DAW. Per-plug-in CPU figures will be published once benchmarking is complete.
+* **Platforms:** Windows (x64) and macOS (Apple Silicon).
+* **Industry-Standard Formats:** VST3 on Windows; VST3 and Audio Unit (AU) on macOS.
+* **100% Free:** Free for personal and commercial audio production. No account, license key, trial or subscription.
+* **Free for Good:** There are no plans to charge users. Development is supported by optional donations and sponsors.
+
+## 💻 System Requirements
+
+| | Windows | macOS |
+| --- | --- | --- |
+| Operating system | Windows 10 or later | macOS on Apple Silicon |
+| Processor | 64-bit (x64) | Apple Silicon (M1 or later) |
+| Formats | VST3 | VST3, AU |
+| Host | Any DAW or host that loads VST3 plug-ins | Any DAW or host that loads VST3 or AU plug-ins |
+
+* Intel Macs, 32-bit Windows and Linux are not supported.
+* macOS builds can arrive later than Windows builds, and a few plug-ins (for example TB Blender and TB Tube) are currently Windows-only. TB Hub shows the latest version available for each platform.
+
+## 🧪 Testing and feedback
+
+Every release passes automated host checks, including state save and restore and rendering at 44.1, 48 and 96 kHz. Developer listening tests in a DAW have found no audible problems so far.
+
+I can't test every DAW, operating system and audio interface myself. If a plug-in sounds wrong, crashes or won't load, please tell me through **Report a bug** on [tbhub.netlify.app](https://tbhub.netlify.app/#report) or by email. Include your DAW and version, operating system, plug-in version and sample rate.
 
 ## 🎙️ English Description Voiceovers
 
@@ -149,7 +168,11 @@ This project has a completed mockup but is not a catalog release. TB Board remai
 ## 🚀 Installation Guide
 
 ### 1. Download
-Go to the page of this repository and download the latest version compatible with your Operating System.
+The easiest way is **TB Hub**, which installs and updates every plug-in: download it from [tbhub.netlify.app](https://tbhub.netlify.app/). You can also download individual installers from this repository's [Releases](https://github.com/TaebeumKim/TB_Audio-Plugins/releases).
+
+The installers are not code-signed yet, so you may see a warning the first time:
+* **Windows:** if SmartScreen shows "Windows protected your PC", select **More info**, then **Run anyway**.
+* **macOS:** if the installer is blocked, open **System Settings > Privacy & Security** and select **Open Anyway**.
 
 ### 2. Manual Installation
 Extract the downloaded zip/archive file and move the plug-in files to your system's designated audio plug-in folders:
@@ -162,9 +185,15 @@ Extract the downloaded zip/archive file and move the plug-in files to your syste
 * **AU (Audio Unit):** `/Library/Audio/Plug-Ins/Components`
 
 ## 📄 License
-The pre-compiled binaries distributed in this repository are licensed under the terms of the **MIT License**. You are free to use these plug-ins in any commercial or non-commercial musical works. For more detailed information, please refer to the [LICENSE](LICENSE) file.
+TB Audio plug-ins are freeware: free to use, but not open source.
 
-#P.S
+* ✅ **Commercial use is allowed.** Use them in personal and commercial music, film, game, podcast and other audio work. No royalties or credit required.
+* ❌ **Redistribution is not allowed.** Do not re-upload, mirror, sell or bundle the installers or plug-in files. To share them, link to [tbhub.netlify.app](https://tbhub.netlify.app/) or this repository.
+* ❌ Do not modify, decompile or reverse engineer the plug-ins.
+
+See the [LICENSE](LICENSE) file for the full terms.
+
+## P.S.
 ---
 I am an independent developer who doesn't currently earn any income from my work. In Korea, you can buy a coffee for $1 (really!). Would you be willing to buy me a cup of coffee?
 
