@@ -6,6 +6,12 @@
 
 <!-- Keep only updates from the latest three calendar days (KST). Add the newest date at the top whenever this repository is updated. -->
 
+## 2026-12-19
+
+[35 Windows VST3 updates](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-windows-updates-2026-12-19) improve Geometry Reverb CPU use, fix Center lookahead and Convolusion unloading, and expand XYZ Panner to 47 factory presets. [TB Hub 1.3.22 for Windows](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/hub-windows-v1.3.22) verifies the signed catalog and adds consent-based download counts. Windows may still show an unknown publisher warning.
+
+The VST3 builds passed host-state and rendering checks, and all 37 packages passed Hub staging. Filter Table stays at its previous version after failing regression checks. See the [verification notes and hashes](reporting/releases/2026-12-19/README.md) for test scope and known issues. Prices and macOS downloads are unchanged.
+
 ## 2026-12-17
 
 TB Vocoder is now displayed without the Beta label, with an actual UI screenshot. Its existing Windows 3.1.0 release, prices and Windows/macOS downloads are unchanged.
@@ -19,14 +25,6 @@ The Windows x64 VST3 passed host checks at 44.1, 48 and 96 kHz, and developer li
 [macOS compatibility update](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugins-macos-arm64-compat-2026-12-14) for Apple Silicon includes 30 updated plug-ins and the first AU and VST3 releases of Ambient, AudioPlayer and Geometry Reverb. Tune 1.0.7 fixes a startup crash and clears the bypass delay on reset. MultiBand Compressor 1.0.2 preserves the original AU automation order when moving to six bands. [Individual installers](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-macos-installers-compat-2026-12-14) are also available.
 
 All 66 formats passed state restoration, rendering at three sample rates and TB Hub staging checks. Bundles are ad hoc signed. Installers are not yet signed or notarized. Developer listening tests found no issues; other DAWs and system setups rely on [your reports](#-testing-and-feedback). This build uses the r112 source snapshot with Mac fixes. Windows downloads and prices are unchanged.
-
-## 2026-12-12
-
-Published 29 additional Windows x64 VST3 updates with matching Hub ZIPs, installers and catalog hashes. New features use minor versions; fixes use patch versions. Tune and Multiband Compressor now use the current canonical logos. Filter Table is held because its regression harness still fails. Prices and macOS downloads are unchanged. See the [release manifest](reporting/releases/2026-12-12/README.md).
-
-TB EQ 2.1.0 for Windows adds reference-spectrum loading, capture and level-normalized difference display, and corrects short and oversized processing-block handling. The VST3 host contract is unchanged apart from the version. The macOS downloads and price are unchanged. Developer listening tests found no issues; please [report](#-testing-and-feedback) anything you hear in other DAWs. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-eq-windows-v2.1.0).
-
-TB Tube 1.0.1 for Windows fixes Grain texture timing when automation crosses zero. Host block sizes now produce consistent results. See the [release](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-tube-windows-v1.0.1).
 
 # Buy me a coffee?
 https://ko-fi.com/teamimpulseimpact

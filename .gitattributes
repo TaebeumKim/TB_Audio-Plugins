@@ -1,1 +1,4 @@
 *.pdf binary
+/catalog.json text eol=lf
+/catalog.json.sig binary
+/catalog-public.pem text eol=lf
