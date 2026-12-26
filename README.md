@@ -6,15 +6,9 @@
 
 <!-- Keep only updates from the latest three calendar days (KST). Add the newest date at the top whenever this repository is updated. -->
 
-## 2026-12-21
+## 2026-12-26
 
-[TB Exciter 1.5.0 for Windows](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-exciter-windows-v1.5.0) expands higher harmonics and uses 4x/2x/1x oversampling according to sample rate. Existing presets and automation IDs are preserved, but the same settings may sound different. Reported latency is 61/49/0 samples for 44.1–48/88.2–96/176.4–192 kHz. Lower-FOCUS sustained tones can use more CPU. Price and macOS downloads are unchanged. See the [release notes](reporting/releases/2026-12-21/exciter.md).
-
-## 2026-12-19
-
-[35 Windows VST3 updates](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-windows-updates-2026-12-19) improve Geometry Reverb CPU use, fix Center lookahead and Convolusion unloading, and expand XYZ Panner to 47 factory presets. [TB Hub 1.3.22 for Windows](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/hub-windows-v1.3.22) verifies the signed catalog and adds consent-based download counts. Windows may still show an unknown publisher warning.
-
-The VST3 builds passed host-state and rendering checks, and all 37 packages passed Hub staging. [Filter Table 3.0.1](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-filter-table-windows-v3.0.1) now passes all 96 DSP checks. Review the [Table automation and CPU notes](reporting/releases/2026-12-19/filter-table.md) before updating existing sessions. See the [verification notes and hashes](reporting/releases/2026-12-19/README.md) for test scope and known issues. Prices and macOS downloads are unchanged.
+[19 Windows VST3 updates](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-windows-updates-2026-12-26) include EQ 3.0.0, Pitch Shifter 4.0.0, new modulation/MIDI/IR controls, cleaner bypass and lighter Noise Remover processing. Blender 1.2.0 adds file collection, a revised release tail and a 40-preset Voice Foundry pack. Review the [versions, compatibility notes and verification scope](reporting/releases/2026-12-26/README.md) before updating saved sessions. Prices and macOS downloads are unchanged.
 
 # Buy me a coffee?
 https://ko-fi.com/teamimpulseimpact
@@ -141,7 +135,9 @@ Detailed manuals for the established catalog set are available in English, Korea
 <img width="1200" alt="TB Ambient updated UI example" src="Portfolio/Mockups/tb_ambient.png" />
 #### TB Blender
 
-[Windows x64 VST3](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/tb-blender-windows-v1.1.0) · [Four generator presets (ZIP)](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/tb-blender-windows-v1.1.0/TB-Blender-1.1.0-Presets.zip)
+[Windows x64 VST3](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-windows-updates-2026-12-26) · [Four generator presets (ZIP)](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Blender-1.2.0-Generator-Presets.zip)
+
+[Voice Foundry: 40 presets and referenced WAVs](https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Blender-1.2.0-Voice-Foundry.zip) — extract the complete folder, keep Samples beside the presets and use Load preset... in 1.2.0.
 
 To try the blend without external sample files, insert TB Blender on a track with audio, extract the ZIP and open **Hybrid Voice.tbblender** from **Load preset...**. It combines three generators and leaves Wave 4 available for a sidechain. The current plug-in download is Windows only.
 
