@@ -63,7 +63,7 @@ Professional English scripts and rendered 25–50 second MP3 voiceovers are avai
 
 The catalog currently contains 37 plug-ins. One additional project has a portfolio mockup: the intentionally unreleased TB Board.
 
-Detailed manuals for the established catalog set are available in English, Korean, Simplified Chinese, Japanese, Spanish, Russian, German, French, Brazilian Portuguese, Italian, Dutch, Swedish, Polish, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, and Czech. Browse the [multilingual manual index](Documents/README.md) to download PDFs by language.
+Detailed manuals for all 37 catalog plug-ins are available in English, Korean, Simplified Chinese, Japanese, Spanish, Russian, German, French, Brazilian Portuguese, Italian, Dutch, Swedish, Polish, Turkish, Arabic, Hindi, Indonesian, Thai, Vietnamese, and Czech. Browse the [multilingual manual index](Documents/README.md) to download PDFs by language.
 
 ### Catalog plug-ins
 
