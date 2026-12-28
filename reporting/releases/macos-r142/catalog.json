@@ -1,0 +1,3145 @@
+{
+  "catalogVersion": 1,
+  "updatedAt": "2026-12-28T22:50:12+09:00",
+  "hubVersion": "1.3.22",
+  "languages": [
+    {
+      "code": "ENG",
+      "name": "English",
+      "locale": "en"
+    },
+    {
+      "code": "KOR",
+      "name": "Korean",
+      "locale": "ko"
+    },
+    {
+      "code": "ZHO",
+      "name": "Simplified Chinese",
+      "locale": "zh-CN"
+    },
+    {
+      "code": "JPN",
+      "name": "Japanese",
+      "locale": "ja"
+    },
+    {
+      "code": "SPA",
+      "name": "Spanish",
+      "locale": "es"
+    },
+    {
+      "code": "RUS",
+      "name": "Russian",
+      "locale": "ru"
+    },
+    {
+      "code": "DEU",
+      "name": "German",
+      "locale": "de"
+    },
+    {
+      "code": "FRA",
+      "name": "French",
+      "locale": "fr"
+    },
+    {
+      "code": "POR",
+      "name": "Brazilian Portuguese",
+      "locale": "pt-BR"
+    },
+    {
+      "code": "ITA",
+      "name": "Italian",
+      "locale": "it"
+    },
+    {
+      "code": "NLD",
+      "name": "Dutch",
+      "locale": "nl"
+    },
+    {
+      "code": "SWE",
+      "name": "Swedish",
+      "locale": "sv"
+    },
+    {
+      "code": "POL",
+      "name": "Polish",
+      "locale": "pl"
+    },
+    {
+      "code": "TUR",
+      "name": "Turkish",
+      "locale": "tr"
+    },
+    {
+      "code": "ARA",
+      "name": "Arabic",
+      "locale": "ar"
+    },
+    {
+      "code": "HIN",
+      "name": "Hindi",
+      "locale": "hi"
+    },
+    {
+      "code": "IND",
+      "name": "Indonesian",
+      "locale": "id"
+    },
+    {
+      "code": "THA",
+      "name": "Thai",
+      "locale": "th"
+    },
+    {
+      "code": "VIE",
+      "name": "Vietnamese",
+      "locale": "vi"
+    },
+    {
+      "code": "CES",
+      "name": "Czech",
+      "locale": "cs"
+    }
+  ],
+  "hub": {
+    "version": "1.3.22",
+    "notes": "Verifies the catalog signature before installing plug-ins or updating TB Hub. Counts verified plug-in downloads only when usage sharing is enabled.",
+    "windows": {
+      "version": "1.3.22",
+      "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/hub-windows-v1.3.22/TBHub-Setup-1.3.22.exe",
+      "sha256": "e97ed4f58d976645218165b8a5a08d1f11f7bfe7e32ee3864d4cae373a5abe48",
+      "sizeBytes": 60299206,
+      "notes": "Verifies the catalog signature before installing plug-ins or updating TB Hub. Counts verified plug-in downloads only when usage sharing is enabled."
+    },
+    "macos": {
+      "version": "1.3.21",
+      "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/hub-macos-v1.3.21/TBHub-1.3.21-macOS-AppleSilicon.dmg",
+      "sha256": "5caec1eebcf7656ec0420f6497c4a4bb8490901c44a020ebaaf747f5aee0036a",
+      "sizeBytes": 54595370,
+      "notes": "Adds in-app audio A/B previews, shared plug-in reviews and the supporter footer on Apple Silicon."
+    }
+  },
+  "plugins": [
+    {
+      "id": "tb_center",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.5.2",
+        "date": "2026-12-19",
+        "notesKo": [
+          "재생 중 Lookahead나 프리셋을 바꾼 뒤 소리가 계속 꺼지는 문제를 수정했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_center.png",
+        "descriptionKo": "좌우로 퍼진 소리를 가운데로 모아 더 또렷하게 합니다.",
+        "tags": [
+          "Stereo",
+          "Phase",
+          "Multiband"
+        ],
+        "order": 1,
+        "visible": true
+      },
+      "name": "TB Center",
+      "version": "1.5.2",
+      "category": "Utility",
+      "price": 7,
+      "description": "Stereo centering.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_center.png?v=1.5.0",
+      "youtubeUrl": "https://www.youtube.com/shorts/r3sLUpHpYHM",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Center.zip?v=1.5.2",
+        "sha256": "8d80021b4e5023be22fcb8f7e93bd1cd35309cab7dade5ce2d2676a168e67b99",
+        "sizeBytes": 3489156
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "0.3.7",
+            "bundleName": "TB-Center.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Center-VST3-macOS-arm64.zip",
+            "sha256": "49bc1ab23e177ed598e26d6a7cf537163179fa171db762fc683d031f511bdb65",
+            "sizeBytes": 4136444
+          },
+          "au": {
+            "version": "0.3.7",
+            "bundleName": "TB-Center.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Center-AU-macOS-arm64.zip",
+            "sha256": "bc6f17aecdc4d13a4e3c88890deb36661028ffc3c06ebbad4243cb88d4414f93",
+            "sizeBytes": 4046727
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.5.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Center-1.5.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "c28c49ad9b313e62d4755a50b8879b0c9341ebfa5cc90e9d37cf02bee65c65e2",
+          "sizeBytes": 4783492
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "0.3.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Center-VST3-macOS-arm64.pkg",
+          "sha256": "8070935549a344818ceab601024e7c4a6072cfb379641a15321b3a9725479544",
+          "sizeBytes": 4135185
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "0.3.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Center-AU-macOS-arm64.pkg",
+          "sha256": "6fde6d1d179746f920fda98f3142bdfdbfc955bdb7a850f355c70cf074c4a317",
+          "sizeBytes": 4046315
+        }
+      }
+    },
+    {
+      "id": "tb_compressor",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "2.3.2",
+        "date": "2026-12-19",
+        "notesKo": [
+          "기존에 사용하지 않는 압축 엔진 두 개와 미사용 코드를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_compressor.png",
+        "descriptionKo": "큰 소리는 눌러 주고 작은 소리는 따라오게 해 음량을 고르게 합니다.",
+        "tags": [
+          "Dynamics",
+          "Peak",
+          "RMS"
+        ],
+        "order": 2,
+        "visible": true
+      },
+      "name": "TB Compressor",
+      "version": "2.3.2",
+      "category": "Dynamics",
+      "price": 5,
+      "description": "Peak and RMS compression.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_compressor.png?v=2.3.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Compressor.zip?v=2.3.2",
+        "sha256": "b8bbebba442f8a77e4a00cb82e1c2fc7fa668ea203d0cb464378475f1d2994ee",
+        "sizeBytes": 3935803
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.1.7",
+            "bundleName": "TB-Compressor.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Compressor-VST3-macOS-arm64.zip",
+            "sha256": "05e833b082da2122746c8c252d59fde13c7b91402df23fdb2838ad0c9649ab21",
+            "sizeBytes": 4709272
+          },
+          "au": {
+            "version": "1.1.7",
+            "bundleName": "TB-Compressor.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Compressor-AU-macOS-arm64.zip",
+            "sha256": "ab82a8be22896c8063f01eca40afdbb014151f6b9ff396f45bc61bec693d0e48",
+            "sizeBytes": 4615939
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "2.3.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Compressor-2.3.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "019f1cbe79a60303b97ce0ead969b9249e0d3fdf2e33076f64c70b6d60c4c314",
+          "sizeBytes": 5093862
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.1.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Compressor-VST3-macOS-arm64.pkg",
+          "sha256": "48f68cd7a6f46dfa7b4aef00b0835ae4a0d9ab9215abf485125e19969e02d8ca",
+          "sizeBytes": 4707946
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.1.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Compressor-AU-macOS-arm64.pkg",
+          "sha256": "68c2206ff699c70814ba6b2d7fa7699cdb387c52f391a3385fe50ac473992f94",
+          "sizeBytes": 4615053
+        }
+      }
+    },
+    {
+      "id": "tb_distortion",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "3.0.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "화면 BYPASS와 호스트 바이패스를 연결하고, 보고 지연 61샘플에 원음을 맞췄습니다. 프리셋을 바꿔도 바이패스 상태가 유지됩니다.",
+          "기존 래퍼 바이패스로 저장한 세션은 바이패스가 꺼진 채 열릴 수 있습니다. 업데이트 전 세션을 백업해 주세요."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_distortion.png",
+        "descriptionKo": "소리를 거칠게 만들어 기타, 드럼, 신스에 존재감과 캐릭터를 더합니다.",
+        "tags": [
+          "Saturation",
+          "Distortion",
+          "Color"
+        ],
+        "order": 3,
+        "visible": true
+      },
+      "name": "TB Distortion",
+      "version": "3.0.0",
+      "category": "Distortion",
+      "price": 3,
+      "description": "Multi-stage distortion.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_distortion.png?v=2.1.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Distortion.zip?v=3.0.0",
+        "sha256": "e63d36fbd105a2b9c408715a3bc2277c8d041346193fa69874a782dcaeed53de",
+        "sizeBytes": 3933124
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.8",
+            "bundleName": "TB-Distortion.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Distortion-VST3-macOS-arm64.zip",
+            "sha256": "8fea26add931000bc55209702c06f48295537b9c695c2c4bb9d6af2a920ca761",
+            "sizeBytes": 4704461
+          },
+          "au": {
+            "version": "1.0.8",
+            "bundleName": "TB-Distortion.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Distortion-AU-macOS-arm64.zip",
+            "sha256": "6676970637566abba9a0349d4a9c421ebc1ed05f116f50c908f80e4268f24991",
+            "sizeBytes": 4610266
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "3.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Distortion-3.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "655f565a447c19facf881ea74f1fcf8d249b2859a15ef00209e6ac3367d40a0a",
+          "sizeBytes": 5093918
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Distortion-VST3-macOS-arm64.pkg",
+          "sha256": "51dcc5c164a60cef32de1edf9ab7816739389a73ed87f6e1941703b48d7b45c1",
+          "sizeBytes": 4703517
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Distortion-AU-macOS-arm64.pkg",
+          "sha256": "24f14c8adf046779ba79f6d31e82d9e8058b704ffcb8023f71d8cc6b38aa152d",
+          "sizeBytes": 4609796
+        }
+      }
+    },
+    {
+      "id": "tb_disperser",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "2.1.2",
+        "date": "2026-12-19",
+        "notesKo": [
+          "각 단계의 극점 계산을 통합하고 사용하지 않는 화면 코드를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_disperser.png",
+        "descriptionKo": "소리의 시작을 살짝 퍼뜨려 킥과 스네어를 더 묵직하게 느끼게 합니다.",
+        "tags": [
+          "Phase",
+          "Dispersion",
+          "Modulation"
+        ],
+        "order": 4,
+        "visible": true
+      },
+      "name": "TB Disperser",
+      "version": "2.1.2",
+      "category": "Creative",
+      "price": 4,
+      "description": "Phase dispersion.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_disperser.png?v=2.1.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Disperser.zip?v=2.1.2",
+        "sha256": "633452fdcf69ac6e39e8b5a2f63674f9e44ca6a9c5930ff15e34deb6ca7a66a8",
+        "sizeBytes": 3512661
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "0.1.6",
+            "bundleName": "TB-Disperser.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Disperser-VST3-macOS-arm64.zip",
+            "sha256": "f2903787bf663d6514891189a5949644350fa4187d1b1c55dce1937ee6fe8c3c",
+            "sizeBytes": 4156645
+          },
+          "au": {
+            "version": "0.1.6",
+            "bundleName": "TB-Disperser.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Disperser-AU-macOS-arm64.zip",
+            "sha256": "0622e07aa20074a3f9fdec00e3b6315741be3c52d2cdd59f4a4a34b5204d0622",
+            "sizeBytes": 4066867
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "2.1.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Disperser-2.1.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "5a59c91fe933e1bc1527c544f4d119f84c90a2634aa5a92adf434a118b1c890c",
+          "sizeBytes": 4796909
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "0.1.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Disperser-VST3-macOS-arm64.pkg",
+          "sha256": "7459a9e3588c1e086231b6ef045078fadc78e726545b3bc3c2f7e09c85e9a506",
+          "sizeBytes": 4155930
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "0.1.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Disperser-AU-macOS-arm64.pkg",
+          "sha256": "76f5a0985f7bc31db772591b756eead5b519f0a4e7852744fd0396470b1bc78a",
+          "sizeBytes": 4066631
+        }
+      }
+    },
+    {
+      "id": "tb_eq",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "3.0.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "하단 고정 컨트롤 패널과 MASK·MATCH·A/B·RMS TRIM으로 조작 화면을 크게 개편했습니다. 밴드별 다이나믹 사이드체인과 검출 모드를 추가했습니다.",
+          "Spectral Soft·Hard·Unmask와 High Res, 상세 시간·대역·스테레오 제어를 추가했습니다. 기존 세션은 Classic과 기존 값을 유지하며 공개 버전의 파라미터 ID 438개를 보존합니다. 총 727개 파라미터입니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_eq.png",
+        "descriptionKo": "원하는 주파수만 올리거나 내려 음색을 다듬습니다.",
+        "tags": [
+          "EQ",
+          "Parametric",
+          "Tone"
+        ],
+        "order": 5,
+        "visible": true
+      },
+      "name": "TB EQ",
+      "version": "3.0.0",
+      "category": "EQ",
+      "price": 6,
+      "description": "Parametric equalizer.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_eq.png?v=2.0.4",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_EQ.zip?v=3.0.0",
+        "sha256": "3be16b57314adb264b6dec4062ae57f0ca4483e019327e06980b884a2ed64483",
+        "sizeBytes": 4718249
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.5",
+            "bundleName": "TB-EQ.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-EQ-VST3-macOS-arm64.zip",
+            "sha256": "e2fc7eccb0a3dacb54f406a45c8b1c635f161dc43d356a1df666eb9df705013a",
+            "sizeBytes": 5477360
+          },
+          "au": {
+            "version": "1.0.5",
+            "bundleName": "TB-EQ.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-EQ-AU-macOS-arm64.zip",
+            "sha256": "70258f9980013269e2fa24455062db0638c10b88ed2c9e7495322387c1b1bc4f",
+            "sizeBytes": 5383575
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "3.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-EQ-3.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "f221d21b39f00f6ae98d9510da231bdc1dab3f7fa1bfa67ee895bc30f36cacb5",
+          "sizeBytes": 5650997
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-EQ-VST3-macOS-arm64.pkg",
+          "sha256": "49971bf4f178dc491a71e94d270d13e63be17c4166413c5d036b2e637c2a780f",
+          "sizeBytes": 5475803
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-EQ-AU-macOS-arm64.pkg",
+          "sha256": "3da0abdfe37135768a16ce673abe3d6400ec01d1c48b17352c87eb0d6f117c9e",
+          "sizeBytes": 5383499
+        }
+      }
+    },
+    {
+      "id": "tb_colorizer",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "4.0.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "화면 BYPASS와 호스트 바이패스를 연결하고 원음을 2560샘플 지연에 맞췄습니다. 재진입할 때 이전 소리가 새는 문제를 수정했습니다.",
+          "기존 래퍼 바이패스로 저장한 세션은 바이패스가 꺼진 채 열릴 수 있습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_colorizer.png",
+        "descriptionKo": "소리의 색깔과 질감을 바꿔 보컬과 신스에 개성을 더합니다.",
+        "tags": [
+          "Voice",
+          "Spectral",
+          "Color"
+        ],
+        "order": 6,
+        "visible": true
+      },
+      "name": "TB Colorizer",
+      "version": "4.0.0",
+      "category": "Voice",
+      "price": 2,
+      "description": "Voice color shaping.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_colorizer.png?v=3.0.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Colorizer.zip?v=4.0.0",
+        "sha256": "c281d66ac4ae7a9c9bd4ad2cc3a5a15531cfd0b761ff6e8c03424f9ae2206770",
+        "sizeBytes": 3271662
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.6",
+            "bundleName": "TB-Colorizer.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Colorizer-VST3-macOS-arm64.zip",
+            "sha256": "bc28b83927afb7eef05e9f234d4b4ab1d7f330756a5fd972b4c2f25365f6367d",
+            "sizeBytes": 3320967
+          },
+          "au": {
+            "version": "1.0.6",
+            "bundleName": "TB-Colorizer.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Colorizer-AU-macOS-arm64.zip",
+            "sha256": "b4c7113a3cdea217ba1b5e031be8397b480c437f4e1bc877bbf5bc224bfbcb06",
+            "sizeBytes": 3228828
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "4.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Colorizer-4.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "5d9fb7c3c361651c75e622764233d1aa99e377b75787fae2f155f1ca12c2568e",
+          "sizeBytes": 4376534
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Colorizer-VST3-macOS-arm64.pkg",
+          "sha256": "30a2f9f005c26cf9839a3b840dc55a9c69bb704f17fcde9b203172009b183d60",
+          "sizeBytes": 3319718
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Colorizer-AU-macOS-arm64.pkg",
+          "sha256": "500045acc5ebb5128fbb53118b8321f021167a9fa9d40fa4c6c21b20347e99de",
+          "sizeBytes": 3228510
+        }
+      }
+    },
+    {
+      "id": "tb_inverted_flanger",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "4.0.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "공장 프리셋을 6개에서 24개로 늘리고 템포 SYNC·DIVISION과 STEREO 위상 조절을 추가했습니다. 바이패스 전환을 정리했습니다.",
+          "Program 자동화의 정규화 값이 다른 프리셋을 가리킬 수 있습니다. 기존 세션에 저장된 개별 설정은 유지됩니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_inverted_flanger.png",
+        "descriptionKo": "반복되는 스윕으로 기타, 패드, 효과음에 넓은 움직임을 더합니다.",
+        "tags": [
+          "Flanger",
+          "Phase",
+          "Modulation"
+        ],
+        "order": 7,
+        "visible": true
+      },
+      "name": "TB Inverted Flanger",
+      "version": "4.0.0",
+      "category": "Modulation",
+      "price": 1,
+      "description": "Inverted flanging.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_inverted_flanger.png?v=3.1.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_InvertedFlanger.zip?v=4.0.0",
+        "sha256": "8562c6d9d5e6fa1b249c0cddf5ce76a5f4b6eeaf01e6bcdf7230532da373caa3",
+        "sizeBytes": 3479548
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.6",
+            "bundleName": "TB-InvertedFlanger.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-InvertedFlanger-VST3-macOS-arm64.zip",
+            "sha256": "e1e976f68a186b610977a35bffc661e0ac048e664a7063674f43508e8e8daf61",
+            "sizeBytes": 4129565
+          },
+          "au": {
+            "version": "1.0.6",
+            "bundleName": "TB-InvertedFlanger.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-InvertedFlanger-AU-macOS-arm64.zip",
+            "sha256": "14b83bc36841b5642d5787f1cc9ad9b8366cae6d625f06e85bd9602fa0ebc9c4",
+            "sizeBytes": 4041399
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "4.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-InvertedFlanger-4.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "463754c3f42f3f5325959824f8643ddda2fc24512e34c63f1e631dceda0088fb",
+          "sizeBytes": 4776450
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-InvertedFlanger-VST3-macOS-arm64.pkg",
+          "sha256": "58b889dd3ad38768c4ff31f4d9b797f7632c31fab8dd9a3bb45a6e4bebf799a5",
+          "sizeBytes": 4128226
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-InvertedFlanger-AU-macOS-arm64.pkg",
+          "sha256": "22066bef098e1a67b026d7383ee621185cca430abe0f4552061b0c444796be89",
+          "sizeBytes": 4041050
+        }
+      }
+    },
+    {
+      "id": "tb_inverted_phaser",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "4.2.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "템포 SYNC·DIVISION과 입력 ENVELOPE 변조를 추가하고 화면 폭을 642픽셀로 넓혔습니다.",
+          "바이패스를 해제할 때 이전 소리가 남는 문제를 수정했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_inverted_phaser.png",
+        "descriptionKo": "움직이는 빈틈을 만들어 패드와 기타에 회전하는 듯한 위상감을 더합니다.",
+        "tags": [
+          "Phaser",
+          "Notch",
+          "Modulation"
+        ],
+        "order": 8,
+        "visible": true
+      },
+      "name": "TB Inverted Phaser",
+      "version": "4.2.0",
+      "category": "Modulation",
+      "price": 1,
+      "description": "Subtractive phasing.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_inverted_phaser.png?v=4.1.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_InvertedPhaser.zip?v=4.2.0",
+        "sha256": "227e19484691e18602af66f1bd0e3c42065d4c165b971cc2928fb41554573cb3",
+        "sizeBytes": 3501189
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.5",
+            "bundleName": "TB-InvertedPhaser.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-InvertedPhaser-VST3-macOS-arm64.zip",
+            "sha256": "ab4bda97970195c5311755c6890c01ed0289286ac9e07df75b577de26681de0e",
+            "sizeBytes": 4144765
+          },
+          "au": {
+            "version": "1.0.5",
+            "bundleName": "TB-InvertedPhaser.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-InvertedPhaser-AU-macOS-arm64.zip",
+            "sha256": "c55c7681a0f33d350c382c20d2aea3aa0ab3c3b60264233e0ce4a00556e7f5d0",
+            "sizeBytes": 4055077
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "4.2.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-InvertedPhaser-4.2.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "c7a59ec36c5fdc58c80f0c6a8f1a1961c19e683b15398516f5ff5a024d1510b9",
+          "sizeBytes": 4789137
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-InvertedPhaser-VST3-macOS-arm64.pkg",
+          "sha256": "e4049cd9459d83abde8350f7231b3993f33d4f3fb87cf0b7138559b37b9b4a10",
+          "sizeBytes": 4143385
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-InvertedPhaser-AU-macOS-arm64.pkg",
+          "sha256": "a086d114dbf744198f1d3ba47577119afb62444ce49824f16db276f678be4f79",
+          "sizeBytes": 4053887
+        }
+      }
+    },
+    {
+      "id": "tb_noise_remover",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "3.1.4",
+        "date": "2026-12-26",
+        "notesKo": [
+          "같은 음성 모델과 가중치를 플러그인 내장 코드로 계산하도록 바꿔 CPU 사용을 줄였습니다. AVX2 미지원 CPU는 SSE로 처리합니다.",
+          "별도 onnxruntime.dll이 더 이상 필요하지 않습니다. 지연 5120샘플과 기존 파라미터·상태 형식은 유지합니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_noise_remover.png",
+        "descriptionKo": "잡음만 있는 구간을 학습해 히스, 험, 팬 소리 같은 일정한 배경 소음을 줄입니다.",
+        "tags": [
+          "Restoration",
+          "Noise",
+          "Ambience"
+        ],
+        "order": 10,
+        "visible": true
+      },
+      "name": "TB Noise Remover",
+      "version": "3.1.4",
+      "category": "Restoration",
+      "price": 5,
+      "description": "Learnable neural and spectral noise removal.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_noise_remover.png?v=3.1.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_NoiseRemover.zip?v=3.1.4",
+        "sha256": "3fe401d22bdb1376a45d4d45849a36db4f2baf6f35817a23ebc741f6498c0261",
+        "sizeBytes": 4381563
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.1.7",
+            "bundleName": "TB-NoiseRemover.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-NoiseRemover-VST3-macOS-arm64.zip",
+            "sha256": "a9f5071d90573b55072d65b9a5f4100768a7ef5c650b878a470547b8bb31189c",
+            "sizeBytes": 5122109
+          },
+          "au": {
+            "version": "1.1.7",
+            "bundleName": "TB-NoiseRemover.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-NoiseRemover-AU-macOS-arm64.zip",
+            "sha256": "cb38f0dadc638ca265a390259a3515e9de0b8d9971bc2616b08e5840ac6d2456",
+            "sizeBytes": 5028152
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "3.1.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-NoiseRemover-3.1.4-Windows-x64-VST3-Setup.exe",
+          "sha256": "c8d61acdb95a03efe1822253ba2b3341dcbbdb32eeb14366983ca009dfcbb5f6",
+          "sizeBytes": 5525867
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.1.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-NoiseRemover-VST3-macOS-arm64.pkg",
+          "sha256": "44939440f14054686aa9ab564c0ff9220907a8c42610a41e1e15ae34416d4244",
+          "sizeBytes": 5120513
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.1.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-NoiseRemover-AU-macOS-arm64.pkg",
+          "sha256": "14c361d00b6de2741df16f5a7f9a86fc6674e3e7e84fd73b85709926e7bd7720",
+          "sizeBytes": 5027611
+        }
+      }
+    },
+    {
+      "id": "tb_parallel_reverb",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "3.3.3",
+        "date": "2026-12-19",
+        "notesKo": [
+          "세 리버브 엔진에서 반복되던 지연, 스무딩, 음색 필터 처리를 통합했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_parallel_reverb.png",
+        "descriptionKo": "짧은 잔향, 밝은 잔향, 넓은 잔향을 섞어 공간을 만듭니다.",
+        "tags": [
+          "Reverb",
+          "Parallel",
+          "Multi-engine"
+        ],
+        "order": 11,
+        "visible": true
+      },
+      "name": "TB Parallel Reverb",
+      "version": "3.3.3",
+      "category": "Reverb",
+      "price": 4,
+      "description": "Three-engine parallel reverb.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_parallel_reverb.png?v=3.3.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_ParallelReverb.zip?v=3.3.3",
+        "sha256": "65d7656d5742d9f965973b7ec4fde58b44df20d20c9d7c7375adf34838e40067",
+        "sizeBytes": 3956011
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.8",
+            "bundleName": "TB-ParallelReverb.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-ParallelReverb-VST3-macOS-arm64.zip",
+            "sha256": "cbe982dd2418ab6cf6d990e9cc54d33869c6f6123fc827a86fd5dce4c1be9e4a",
+            "sizeBytes": 4722217
+          },
+          "au": {
+            "version": "1.0.8",
+            "bundleName": "TB-ParallelReverb.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-ParallelReverb-AU-macOS-arm64.zip",
+            "sha256": "2baa1707c7bf09929667628e6cabdcaeecad43c1993273559a442414318f0d20",
+            "sizeBytes": 4627178
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "3.3.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-ParallelReverb-3.3.3-Windows-x64-VST3-Setup.exe",
+          "sha256": "eb74dbfb77a970bc4804cdd17bb7493bc32d0d3e89bfa296c370d95568135a35",
+          "sizeBytes": 5109251
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-ParallelReverb-VST3-macOS-arm64.pkg",
+          "sha256": "fe6177767fbd6358d9be1b0947d42adb9e0badef9fd9f18feabac2a0e3636e3f",
+          "sizeBytes": 4720347
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-ParallelReverb-AU-macOS-arm64.pkg",
+          "sha256": "09f73d3c6617ca58074f7c32518a4e909fc90b1168cd1afdc11aac0d7a0c5bf9",
+          "sizeBytes": 4627090
+        }
+      }
+    },
+    {
+      "id": "tb_scrambler",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "4.0.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "호스트 바이패스를 보고 지연 2048샘플에 맞추고 재진입할 때 이전 소리가 새는 문제를 수정했습니다.",
+          "기존 래퍼 바이패스로 저장한 세션은 바이패스가 꺼진 채 열릴 수 있습니다. 별도 화면 버튼은 추가하지 않았습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_scrambler.png",
+        "descriptionKo": "소리 조각의 순서를 섞어 글리치와 새로운 리듬을 만듭니다.",
+        "tags": [
+          "Glitch",
+          "Scramble",
+          "Creative"
+        ],
+        "order": 12,
+        "visible": true
+      },
+      "name": "TB Scrambler",
+      "version": "4.0.0",
+      "category": "Creative",
+      "price": 3,
+      "description": "Scramble and glitch effects.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_scrambler.png?v=3.1.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Scrambler.zip?v=4.0.0",
+        "sha256": "125848da36fb97ed8fe2c8da0b16e41d22da6afc70f7a694cb1d3911cc1e1166",
+        "sizeBytes": 3062377
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.1.8",
+            "bundleName": "TB-Scrambler.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Scrambler-VST3-macOS-arm64.zip",
+            "sha256": "0d06973a7baa64a1fa609ff07756be428bc20975cd0dee17f9ddf3d6ccb19e5e",
+            "sizeBytes": 3839321
+          },
+          "au": {
+            "version": "1.1.8",
+            "bundleName": "TB-Scrambler.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Scrambler-AU-macOS-arm64.zip",
+            "sha256": "b26c7beab33f6ee2ffa1e297530f442e009e39996b54d14d4e852ac77d43dd3f",
+            "sizeBytes": 3745602
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "4.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Scrambler-4.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "22a56a9b14364a3f1663867d37a30a70ca61fefd4fe5c8c28c2435b17c035434",
+          "sizeBytes": 4236326
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.1.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Scrambler-VST3-macOS-arm64.pkg",
+          "sha256": "84cba1b528004a8d4171b633892e1a8befad3ddadee82a7699518a2e0dea50fc",
+          "sizeBytes": 3837798
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.1.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Scrambler-AU-macOS-arm64.pkg",
+          "sha256": "34d7f5d778b11ecae9b8a9035f1c252a4750017a917c365a0b7c014bf307a54e",
+          "sizeBytes": 3745480
+        }
+      }
+    },
+    {
+      "id": "tb_transient_shaper",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "2.0.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "중복 호스트 Bypass를 제거하고 화면 BYPASS와 같은 파라미터로 통일했습니다. 원음을 보고 지연 1024샘플에 맞추고 재진입을 정리했습니다.",
+          "삭제된 래퍼 바이패스로 저장한 세션은 바이패스가 꺼진 채 열릴 수 있습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_transient_shaper.png",
+        "descriptionKo": "소리의 앞부분과 몸통을 나눠 타격감과 길이를 조절합니다.",
+        "tags": [
+          "Transient",
+          "Spectral",
+          "Dynamics"
+        ],
+        "order": 13,
+        "visible": true
+      },
+      "name": "TB Spectral Transient Shaper",
+      "version": "2.0.0",
+      "category": "Dynamics",
+      "price": 8,
+      "description": "Spectral transient shaping.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_transient_shaper.png?v=1.5.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_SpectralTransientShaper.zip?v=2.0.0",
+        "sha256": "704517c08d947cb8628c4bde30fc932f13a3c28a4f7a9201a0fd72889539d832",
+        "sizeBytes": 3156518
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.5",
+            "bundleName": "TB-SpectralTransientShaper.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-SpectralTransientShaper-VST3-macOS-arm64.zip",
+            "sha256": "a1cb17cd8a06a8b8abf2142e6eb5593230d04ad030af6254bfeec2980a8950db",
+            "sizeBytes": 3909355
+          },
+          "au": {
+            "version": "1.0.5",
+            "bundleName": "TB-SpectralTransientShaper.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-SpectralTransientShaper-AU-macOS-arm64.zip",
+            "sha256": "627905b804478823e65b13b097eabcbd61fdbe60b8eaafece72b06dab980c774",
+            "sizeBytes": 3816357
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "2.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-SpectralTransientShaper-2.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "1253f8b91cc98b82f932437406456aa86fce9fb09e1d3ae5cddf9833271c0208",
+          "sizeBytes": 4301208
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-SpectralTransientShaper-VST3-macOS-arm64.pkg",
+          "sha256": "1704c739affb27ebe0d67704e6f830df0b9ec19d58b1fddc97365d63906612eb",
+          "sizeBytes": 3907317
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-SpectralTransientShaper-AU-macOS-arm64.pkg",
+          "sha256": "7b36756d975eccdccebfbce9350162449bb75bef7814dd5cf6aa9883e908f0b7",
+          "sizeBytes": 3814638
+        }
+      }
+    },
+    {
+      "id": "tb_tune",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "2.3.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "누른 MIDI 음을 교정 대상으로 쓰는 MIDI 모드를 추가했습니다. 옥타브는 구분하지 않으며 누른 음이 없으면 교정하지 않습니다.",
+          "켜진 MIDI·LIVE TONE 버튼의 글자 가독성을 개선했습니다. 실제 DAW의 MIDI 라우팅은 별도 검증이 필요합니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_tune.png",
+        "descriptionKo": "모노 보컬의 음정을 선택한 키와 음계에 맞게 보정합니다.",
+        "tags": [
+          "Voice",
+          "Pitch",
+          "Correction"
+        ],
+        "order": 15,
+        "visible": true
+      },
+      "name": "TB Tune",
+      "version": "2.3.0",
+      "category": "Voice",
+      "price": 1,
+      "description": "Vocal pitch correction.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_tune.png?v=2.2.2&logo=20261212-bc784bf96271",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tune.zip?v=2.3.0",
+        "sha256": "69a06d93f9710cbf9a7783a6e6c84f50590d316d68c3471718c7435cacbdd500",
+        "sizeBytes": 3957522
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.8",
+            "bundleName": "TB-Tune.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Tune-VST3-macOS-arm64.zip",
+            "sha256": "4902c3206b95f59a59055cb2bcc0d20175d22e7b427652a65d57a41f9a2cb55d",
+            "sizeBytes": 4732280
+          },
+          "au": {
+            "version": "1.0.8",
+            "bundleName": "TB-Tune.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Tune-AU-macOS-arm64.zip",
+            "sha256": "9e5640a949b8dcd02b8706b63c9c3031ca263e1700e05112a5307cabd93ac3df",
+            "sizeBytes": 4636827
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "2.3.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Tune-2.3.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "9e6fd38e98d10ecfacb645c420e5df4f384aeb947624c6c4f3c5028d4940523e",
+          "sizeBytes": 5111947
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Tune-VST3-macOS-arm64.pkg",
+          "sha256": "1a81f37c38341f2d3e15d213534116232de3c133eec1ce13ed0a3619fe57cf3c",
+          "sizeBytes": 4731116
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.8",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Tune-AU-macOS-arm64.pkg",
+          "sha256": "ecdc1fe7cb07c4acf84314db3aecd8914ed53d8cb71ba803b47d21847e89b285",
+          "sizeBytes": 4636273
+        }
+      }
+    },
+    {
+      "id": "tb_volume",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.3.3",
+        "date": "2026-12-19",
+        "notesKo": [
+          "호스트 바이패스가 켜질 때 리미터에 남은 1 ms 구간의 소리가 튀는 문제를 수정했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_volume.png",
+        "descriptionKo": "음색을 바꾸지 않고 트랙의 음량만 빠르게 조절합니다.",
+        "tags": [
+          "Gain",
+          "Utility",
+          "Level"
+        ],
+        "order": 16,
+        "visible": true
+      },
+      "name": "TB Volume",
+      "version": "1.3.3",
+      "category": "Utility",
+      "price": 1,
+      "description": "Simple gain control.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_volume.png?v=1.3.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Volume.zip?v=1.3.3",
+        "sha256": "a6b55c7cc3ff805a57f588cba3c2720273fd17c9d3e588a5545faa3cf775f21b",
+        "sizeBytes": 3460474
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.12",
+            "bundleName": "TB-Volume.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Volume-VST3-macOS-arm64.zip",
+            "sha256": "740d53011c2542d68e18075dae197c5bb621eac633dec6244716d7bbdd9cbafc",
+            "sizeBytes": 4120041
+          },
+          "au": {
+            "version": "1.0.12",
+            "bundleName": "TB-Volume.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Volume-AU-macOS-arm64.zip",
+            "sha256": "aadc841dbb0942bbcfb6917da89b8be17a0c676650dfa0655586ac92ad50683b",
+            "sizeBytes": 4032154
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.3.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Volume-1.3.3-Windows-x64-VST3-Setup.exe",
+          "sha256": "7f2f98ba8121f3fd20cfa96a9f3fda98c94e828adc27b49cfe444e1511cde597",
+          "sizeBytes": 4764317
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.12",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Volume-VST3-macOS-arm64.pkg",
+          "sha256": "84734cd57d1ddda78bb6c01474ba222d259eb76c3db8f0817479f65a4b4adfa6",
+          "sizeBytes": 4115646
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.12",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Volume-AU-macOS-arm64.pkg",
+          "sha256": "436da2915bbd858645289f8aeff037c3b67fa0b5252f20babef9f4dae7ddeb60",
+          "sizeBytes": 4027577
+        }
+      }
+    },
+    {
+      "id": "tb_vocoder",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "3.1.1",
+        "date": "2026-12-19",
+        "notesKo": [
+          "밴드 초기화와 상태 복사 코드를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_vocoder.png",
+        "descriptionKo": "말소리의 리듬을 신스 음색에 입혀 로봇 같은 목소리를 만듭니다.",
+        "tags": [
+          "Vocoder",
+          "Voice"
+        ],
+        "order": 17,
+        "visible": true
+      },
+      "name": "TB Vocoder",
+      "version": "3.1.1",
+      "category": "Creative",
+      "price": 2,
+      "description": "Vocoder.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_vocoder.png?v=3.0.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Vocoder.zip?v=3.1.1",
+        "sha256": "b6d125fc8ad55a2f75029fd91dd9fdbf8ddee43e5b3b4cd63520a67ee5bf94b8",
+        "sizeBytes": 3535510
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.7",
+            "bundleName": "TB-Vocoder.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Vocoder-VST3-macOS-arm64.zip",
+            "sha256": "8689c49fddf2d45d21ec73aef6a3dca08c9d9901e23a8b3cc733bde2422d95be",
+            "sizeBytes": 4181781
+          },
+          "au": {
+            "version": "1.0.7",
+            "bundleName": "TB-Vocoder.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Vocoder-AU-macOS-arm64.zip",
+            "sha256": "7d00e5c49852457c8619454ae019773633ba31bcc7ad372202296b36e99c8c7c",
+            "sizeBytes": 4093296
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "3.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Vocoder-3.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "6e66db61173388ba9d05b6f567d553dc2b456fc7d593e883a0c90e9900a31cb8",
+          "sizeBytes": 4814803
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Vocoder-VST3-macOS-arm64.pkg",
+          "sha256": "c09136edc532981f8120cb7683e724af5283729ec02c477f49c4151da7971a1c",
+          "sizeBytes": 4180471
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Vocoder-AU-macOS-arm64.pkg",
+          "sha256": "fb00e0ffbdc793b43cc72f7ee691cea7eb0c5c22b54d21124012f52bcfa6ffd0",
+          "sizeBytes": 4093179
+        }
+      }
+    },
+    {
+      "id": "tb_xyz_panner",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.6.1",
+        "date": "2026-12-19",
+        "notesKo": [
+          "경로 편집과 트리거, 도플러, 거리 감쇠 제어를 추가했습니다. 편집 가능한 경로 20개를 포함해 프리셋 47개를 제공합니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_xyz_panner.png",
+        "descriptionKo": "소리를 좌우, 앞뒤, 위아래로 움직여 공간 위치를 만듭니다.",
+        "tags": [
+          "Panner",
+          "Spatial",
+          "XYZ"
+        ],
+        "order": 18,
+        "visible": true
+      },
+      "name": "TB XYZ Panner",
+      "version": "1.6.1",
+      "category": "Utility",
+      "price": 2,
+      "description": "Multi-axis panning.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_xyz_panner.png?v=1.5.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_XYZPanner.zip?v=1.6.1",
+        "sha256": "21bca3089140ee0916eba79a4c7f83eaaa2119bb82dd1fa1f5889f489537197a",
+        "sizeBytes": 4413055
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.6",
+            "bundleName": "TB-XYZPanner.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-XYZPanner-VST3-macOS-arm64.zip",
+            "sha256": "01bb091df33de41c45b24bfbcfb06d69788e1971d22debc6c03896e3957fea28",
+            "sizeBytes": 5167541
+          },
+          "au": {
+            "version": "1.0.6",
+            "bundleName": "TB-XYZPanner.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-XYZPanner-AU-macOS-arm64.zip",
+            "sha256": "bb357c3069141986c3e47e0db3b1f9b581983a438fa31ea9b1a81eda15516cac",
+            "sizeBytes": 5073728
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.6.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-XYZPanner-1.6.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "ef3b984196bcf28806c779350529c3a4691ebca30e15e990011dd6d5f0ce3b55",
+          "sizeBytes": 5343860
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-XYZPanner-VST3-macOS-arm64.pkg",
+          "sha256": "3ce15ed48ffbad84195ba4ec7db8f76b29b001b4337e8b3cfed6ffbb2d0f2783",
+          "sizeBytes": 5166761
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-XYZPanner-AU-macOS-arm64.pkg",
+          "sha256": "04ed775bf5f00f1af90df59781d0b2c71ac80d67e41f7477e9e49b8531b3d11e",
+          "sizeBytes": 5073352
+        }
+      }
+    },
+    {
+      "id": "tb_limiter",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.5.1",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 이전 앱 코드를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_limiter.png",
+        "descriptionKo": "최대 음량을 정해 갑작스러운 피크와 클리핑을 막습니다.",
+        "tags": [
+          "Limiter",
+          "True Peak",
+          "Mastering"
+        ],
+        "order": 19,
+        "visible": true
+      },
+      "name": "TB Limiter",
+      "version": "1.5.1",
+      "category": "Dynamics",
+      "price": 4,
+      "description": "True peak mastering limiter.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_limiter.png?v=1.4.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Limiter.zip?v=1.5.1",
+        "sha256": "103aa4355197c5ab5a923c7d1e04fe31d8ac6024487ce58226cdcb18159912d7",
+        "sizeBytes": 3109729
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "0.4.6",
+            "bundleName": "TB-Limiter.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Limiter-VST3-macOS-arm64.zip",
+            "sha256": "87e1fa805a3f0dd74b6da9a6983814307308a0ad4b23cfd4cd316489b9547f1b",
+            "sizeBytes": 3871941
+          },
+          "au": {
+            "version": "0.4.6",
+            "bundleName": "TB-Limiter.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Limiter-AU-macOS-arm64.zip",
+            "sha256": "cf2dd00a77ef660823ea63825d0e499986396b31c6089d5a6e3c50e9e5ebae5a",
+            "sizeBytes": 3777788
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.5.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Limiter-1.5.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "d26a926456e40c3f943a9495dd1970f866c2f33d85b7e97df55606aa32dfe6da",
+          "sizeBytes": 4270618
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "0.4.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Limiter-VST3-macOS-arm64.pkg",
+          "sha256": "8d9206490f0c190123596d9d51af34e162ad4356f3bc8d49c7002e18c4cae601",
+          "sizeBytes": 3871229
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "0.4.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Limiter-AU-macOS-arm64.pkg",
+          "sha256": "b6e9d76580c825877b5e1d820abb0cf0cbebd97f98d6ff96bbc7adc854a50116",
+          "sizeBytes": 3777298
+        }
+      }
+    },
+    {
+      "id": "tb_sublow",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.4.2",
+        "date": "2026-12-19",
+        "notesKo": [
+          "시험용 엔진을 제품 코드에서 분리하고 프리셋 관련 코드를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_sublow.png",
+        "descriptionKo": "깊은 저역과 단단한 타격감을 더해 킥과 베이스를 무겁게 만듭니다.",
+        "tags": [
+          "Sub Bass",
+          "Generator",
+          "Low End"
+        ],
+        "order": 20,
+        "visible": true
+      },
+      "name": "TB SubLow",
+      "version": "1.4.2",
+      "category": "Creative",
+      "price": 3,
+      "description": "Sub-bass generator.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_sublow.png?v=1.4.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_SubLow.zip?v=1.4.2",
+        "sha256": "cdb010f226353e828f1a631aecf987e6cd2d1dec9fedfe3465d579b0488b78f2",
+        "sizeBytes": 2683673
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "0.1.7",
+            "bundleName": "TB-SubLow.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-SubLow-VST3-macOS-arm64.zip",
+            "sha256": "26e9d2d89f5eb68e5c8d0617ed7e53a5dff113af988364ba9d706bb1d14639dc",
+            "sizeBytes": 3318404
+          },
+          "au": {
+            "version": "0.1.7",
+            "bundleName": "TB-SubLow.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-SubLow-AU-macOS-arm64.zip",
+            "sha256": "d9d70c53363698c1c7cb1311c737fa3a2fcb9313f301f017f773efff1f9c4a74",
+            "sizeBytes": 3231604
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.4.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-SubLow-1.4.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "5dc00c51adf12980ba1bb7e2be72ea0ac96cd1bf1663e56fc510577a7ac8a06d",
+          "sizeBytes": 3966325
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "0.1.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-SubLow-VST3-macOS-arm64.pkg",
+          "sha256": "15013a3ca7d104f87f9d675985565143bf9219ce659bf56a595e3fbbfd8fac6c",
+          "sizeBytes": 3317635
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "0.1.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-SubLow-AU-macOS-arm64.pkg",
+          "sha256": "e39863b7a91f9e4f83819996a1051ecfc9dddd974277bac6e97393d9e5bc0be1",
+          "sizeBytes": 3230845
+        }
+      }
+    },
+    {
+      "id": "tb_delay",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.2.5",
+        "date": "2026-12-26",
+        "notesKo": [
+          "SMEAR 확산 딜레이가 멈춘 상태에서 정수 길이를 사용하도록 개선했습니다. 값을 움직일 때의 부드러운 전환은 유지합니다.",
+          "높은 SMEAR 설정에서 고역 감쇠가 줄어 같은 설정도 이전보다 밝게 들릴 수 있습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_delay.png",
+        "descriptionKo": "반복, 테이프 흔들림, 피치 이동과 퍼짐을 한 번에 만드는 딜레이입니다.",
+        "tags": [
+          "Delay",
+          "Stereo",
+          "Granular"
+        ],
+        "order": 21,
+        "visible": true
+      },
+      "name": "TB Delay",
+      "version": "1.2.5",
+      "category": "Delay",
+      "price": 3,
+      "description": "Creative stereo delay.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_delay.png?v=1.2.3",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Delay.zip?v=1.2.5",
+        "sha256": "fc84a794df71f1f48418841e5f5059f70d2a03b683a083fa0f71f530f678a1c4",
+        "sizeBytes": 2726921
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.7",
+            "bundleName": "TB-Delay.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Delay-VST3-macOS-arm64.zip",
+            "sha256": "de31ffe8496bc07aa4a92ddbe7b36afbfb34eb161dde2e12912808df4ed2e3c7",
+            "sizeBytes": 3356335
+          },
+          "au": {
+            "version": "1.0.7",
+            "bundleName": "TB-Delay.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Delay-AU-macOS-arm64.zip",
+            "sha256": "8d839976072d87081c5e48440984edc148b534280a7e3d71af30024177ce5ee3",
+            "sizeBytes": 3269287
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.2.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Delay-1.2.5-Windows-x64-VST3-Setup.exe",
+          "sha256": "3cf257fdbbf256306b16c6889c5dee66556f38c0f80e8284e57d3b0608c54c4d",
+          "sizeBytes": 4002574
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Delay-VST3-macOS-arm64.pkg",
+          "sha256": "cbd5800c875aa5bf66e4d772d05eb88ef1e895b718f38fcccc7f102428a2d6dc",
+          "sizeBytes": 3355481
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.7",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Delay-AU-macOS-arm64.pkg",
+          "sha256": "b21df7bc4a3f1f26e0122a4e64cdc5df52c523f4dcfe3517ed87fba893cc651c",
+          "sizeBytes": 3268385
+        }
+      }
+    },
+    {
+      "id": "tb_pitch_shifter",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "4.0.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "Pitch·Formant XY 패드, FORMANT LOCK, 고정 간격 HARMONY와 LEVEL을 추가하고 화면을 640×400으로 확장했습니다.",
+          "이동된 신호의 어택 보존과 스테레오 공통 출력 피크 보호를 개선했습니다. 48kHz 보고 지연 6480샘플은 유지합니다. 기존 설정의 처리음이 달라질 수 있으며 모든 입력에 대한 절대 True Peak 보장은 아닙니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_pitch_shifter.png",
+        "descriptionKo": "음정 이동과 추가 포먼트 이동을 두 노브로 조절합니다. Pitch를 움직이면 포먼트도 함께 이동합니다.",
+        "tags": [
+          "Pitch",
+          "Formant",
+          "Voice"
+        ],
+        "order": 22,
+        "visible": true
+      },
+      "name": "TB Pitch Shifter",
+      "version": "4.0.0",
+      "category": "Pitch",
+      "price": 1,
+      "description": "Pitch shifting with an additional formant-envelope shift.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_pitch_shifter.png?v=3.1.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_PitchShifter.zip?v=4.0.0",
+        "sha256": "89fd47c5e0fa88697e6d2ee4cc5b8f46ecfec2d546047c28e26ab19f42ed72d3",
+        "sizeBytes": 3511805
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.6",
+            "bundleName": "TB-PitchShifter.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-PitchShifter-VST3-macOS-arm64.zip",
+            "sha256": "9a24325f0b6d607f3a63c8e9101986d533bb52775f69aadc22e61ce9a6f294a7",
+            "sizeBytes": 4170395
+          },
+          "au": {
+            "version": "1.0.6",
+            "bundleName": "TB-PitchShifter.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-PitchShifter-AU-macOS-arm64.zip",
+            "sha256": "2af84f4dbffac94576980bfeab2560713ece554259163c96b141f712e4c2f448",
+            "sizeBytes": 4078376
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "4.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-PitchShifter-4.0.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "d68c62fbd8e736db75f98d6904c92e8934b004bbd8c963b5372853e92fdec5ab",
+          "sizeBytes": 4805567
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-PitchShifter-VST3-macOS-arm64.pkg",
+          "sha256": "d38721da7ada3b952ca819d15d4a23322f059ad5402445210b27286216579724",
+          "sizeBytes": 4169029
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-PitchShifter-AU-macOS-arm64.pkg",
+          "sha256": "fc6bb28562cb4f74e7e738626918fc9e67d35dbc51586cc0c62c21011ad5d2e5",
+          "sizeBytes": 4078802
+        }
+      }
+    },
+    {
+      "id": "tb_resonator",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.2.3",
+        "date": "2026-12-26",
+        "notesKo": [
+          "고정 30초 대신 현재 설정에서 계산한 잔향 길이를 호스트에 보고하도록 수정했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_resonator.png",
+        "descriptionKo": "짧은 소리를 선택한 음정과 재질로 울리는 악기처럼 바꿉니다.",
+        "tags": [
+          "Resonator",
+          "Modal",
+          "Creative"
+        ],
+        "order": 23,
+        "visible": true
+      },
+      "name": "TB Resonator",
+      "version": "1.2.3",
+      "category": "Creative",
+      "price": 2,
+      "description": "Tunable modal resonator for pitched, playable textures.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_resonator.png?v=1.2.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Resonator.zip?v=1.2.3",
+        "sha256": "d43c7f2f12392dd492fcbbf02bb5f65e67cad1012b30264ac679e21c99cce28d",
+        "sizeBytes": 2642301
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.4",
+            "bundleName": "TB-Resonator.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Resonator-VST3-macOS-arm64.zip",
+            "sha256": "22c1c9f0aac1b6e6f3fc59dc82327aba1bfb2f1a4f25689947fde1a605a55499",
+            "sizeBytes": 3309079
+          },
+          "au": {
+            "version": "1.0.4",
+            "bundleName": "TB-Resonator.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Resonator-AU-macOS-arm64.zip",
+            "sha256": "ee79baad6ac3554fe6dd121c3638f18e40b2f280c13d4d0b0b870fd7d590be48",
+            "sizeBytes": 3221414
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.2.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Resonator-1.2.3-Windows-x64-VST3-Setup.exe",
+          "sha256": "5d8891f21a8d4c3ba0241ca06033add6bfc15c5fe3c6c5e47c5cd56b2c53c7aa",
+          "sizeBytes": 3947371
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Resonator-VST3-macOS-arm64.pkg",
+          "sha256": "c91f09cbcfc020f877553b4af72f8f62c69dc4c1a74c3d2675bc5bd5c5f165e7",
+          "sizeBytes": 3308230
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Resonator-AU-macOS-arm64.pkg",
+          "sha256": "5dd33b46e8db6de0befd00b56d270d312bf971248768f8981749e4a8780246aa",
+          "sizeBytes": 3220904
+        }
+      }
+    },
+    {
+      "id": "tb_ring_modulation",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.2.3",
+        "date": "2026-12-26",
+        "notesKo": [
+          "빠르거나 복잡한 캐리어의 웻 경로에 조건부 2배 오버샘플링을 적용해 앨리어싱을 줄였습니다. 낮은 사인파 설정은 불필요한 계산을 피합니다.",
+          "보고 지연은 0이지만 필터 위상은 달라질 수 있고 사각파 계열 설정에서는 CPU 사용이 늘 수 있습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_ring_modulation.png",
+        "descriptionKo": "트레몰로부터 금속성 로봇 음색까지 만드는 링 모듈레이터입니다.",
+        "tags": [
+          "Ring Mod",
+          "Modulation",
+          "Metallic"
+        ],
+        "order": 24,
+        "visible": true
+      },
+      "name": "TB Ring Modulation",
+      "version": "1.2.3",
+      "category": "Modulation",
+      "price": 2,
+      "description": "Ring modulation from tremolo to metallic sidebands.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_ring_modulation.png?v=1.2.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_RingModulation.zip?v=1.2.3",
+        "sha256": "d685863b1da03ec511338c0618d2da15087e564a8305217e312ff8aba354376d",
+        "sizeBytes": 2679638
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.4",
+            "bundleName": "TB-RingModulation.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-RingModulation-VST3-macOS-arm64.zip",
+            "sha256": "fa8b160e0619406c4e2fd202bb093da202035ee7cfe1b39106a6466abbc6f874",
+            "sizeBytes": 3320071
+          },
+          "au": {
+            "version": "1.0.4",
+            "bundleName": "TB-RingModulation.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-RingModulation-AU-macOS-arm64.zip",
+            "sha256": "1a248126d8a9866f2dccbacd99b9b30bc89cef38c106826d0b7a1a7bcca4527c",
+            "sizeBytes": 3225829
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.2.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-RingModulation-1.2.3-Windows-x64-VST3-Setup.exe",
+          "sha256": "37a001e6370db7e46cb5e826ee2ab42f8affad29647a729e7951a5ec7244e316",
+          "sizeBytes": 3971999
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-RingModulation-VST3-macOS-arm64.pkg",
+          "sha256": "fd5589ceb113ac759f89368e146fe3f45a5257242ed67ff1ce7ccf67eec41060",
+          "sizeBytes": 3317915
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-RingModulation-AU-macOS-arm64.pkg",
+          "sha256": "14cb31e37a0c5cb1ea15809ac1f2c922cc060674345950deb46975683408d8c7",
+          "sizeBytes": 3225911
+        }
+      }
+    },
+    {
+      "id": "tb_recorder",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.0.3",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 템플릿을 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_recorder.png",
+        "descriptionKo": "DAW 안의 소리를 파일로 기록하고 필요한 길이로 나눕니다.",
+        "tags": [
+          "Recorder",
+          "Utility",
+          "Capture"
+        ],
+        "order": 25,
+        "visible": true
+      },
+      "name": "TB Recorder",
+      "version": "1.0.3",
+      "category": "Utility",
+      "price": 1,
+      "description": "Insert-point recording with format conversion and splitting.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_recorder.png?v=1.0.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Recorder.zip?v=1.0.3",
+        "sha256": "290b0b1c95dcf56d8700b869738910b0bf33fbad8a0c5658628a522acc62014d",
+        "sizeBytes": 3056688
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.6",
+            "bundleName": "TB-Recorder.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Recorder-VST3-macOS-arm64.zip",
+            "sha256": "ab72995c13b87736294e6e0d9e08baa6032d93cd8d70ed82d2f340e170b9a97e",
+            "sizeBytes": 3542058
+          },
+          "au": {
+            "version": "1.0.6",
+            "bundleName": "TB-Recorder.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Recorder-AU-macOS-arm64.zip",
+            "sha256": "91e58dccaa9d5f28084bdc05ec369ab070dc1b4e414f4b995dd45ebd03ef232b",
+            "sizeBytes": 3449114
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.0.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Recorder-1.0.3-Windows-x64-VST3-Setup.exe",
+          "sha256": "fe186c7b9baedffa0ffe43faa17695b541e4e3ff5128d79be096cbdc317f50f7",
+          "sizeBytes": 4209498
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Recorder-VST3-macOS-arm64.pkg",
+          "sha256": "b0bbd0e8a93f926880882bf94759c5486f15e44c97a4c1f387158e2cfddd15f7",
+          "sizeBytes": 3540880
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.6",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Recorder-AU-macOS-arm64.pkg",
+          "sha256": "2e9f8c505ee138e61237912afb1ad87ae20f70f944fd63a529ee7ad68279a2aa",
+          "sizeBytes": 3448251
+        }
+      }
+    },
+    {
+      "id": "tb_shimmer",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "2.2.2",
+        "date": "2026-12-26",
+        "notesKo": [
+          "현재 설정에서 잔향 길이를 계산해 호스트에 보고합니다. 바이패스 상태의 보고 꼬리 길이는 0입니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_shimmer.png",
+        "descriptionKo": "높은 음의 입자와 넓은 잔향을 겹쳐 몽환적인 공간을 만듭니다.",
+        "tags": [
+          "Granular",
+          "Shimmer",
+          "Reverb"
+        ],
+        "order": 26,
+        "visible": true
+      },
+      "name": "TB Shimmer",
+      "version": "2.2.2",
+      "category": "Creative",
+      "price": 2,
+      "description": "Granular shimmer with pitch feedback and diffuse tails.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_shimmer.png?v=2.1.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Shimmer.zip?v=2.2.2",
+        "sha256": "e0d9dabb06ed22104e73ab4c0fda9bf04d7a40d251da581c3f5e09e31a4ab286",
+        "sizeBytes": 3606830
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.4",
+            "bundleName": "TB-Shimmer.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Shimmer-VST3-macOS-arm64.zip",
+            "sha256": "0f0168f1ae4bfd73ff390a1d18a6ade7d9fab38c03c3a4b3e15eb3359fc1606d",
+            "sizeBytes": 4269188
+          },
+          "au": {
+            "version": "1.0.4",
+            "bundleName": "TB-Shimmer.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Shimmer-AU-macOS-arm64.zip",
+            "sha256": "b6e7080fc2ea4141232735c6ded9a66531967683ec2be632280cdcccaacd6c85",
+            "sizeBytes": 4181047
+          }
+        }
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "2.2.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Shimmer-2.2.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "3aa6893a1f3f88001e5a9b7a4437902a20d93fc3af4f0fc4e971a92e58da869a",
+          "sizeBytes": 4894742
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Shimmer-VST3-macOS-arm64.pkg",
+          "sha256": "2af7704d5be6ce252b40e31896eb976fe877dc402a440f7279347c5d526d2df1",
+          "sizeBytes": 4268084
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Shimmer-AU-macOS-arm64.pkg",
+          "sha256": "40ff1c04afad957815ba442d570fabcbdad4493807fc5f7b5ea0dd459248982f",
+          "sizeBytes": 4180400
+        }
+      }
+    },
+    {
+      "id": "tb_exciter",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.6.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "처리된 소리에서 원음을 뺀 추가 성분만 듣는 DELTA 모드를 추가했습니다. 기본값은 꺼짐이며 기존 파라미터와 프리셋은 유지합니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_exciter.png",
+        "descriptionKo": "고역의 선명도와 배음을 더해 보컬과 믹스의 존재감을 높입니다.",
+        "tags": [
+          "Exciter",
+          "Harmonics",
+          "Enhancer"
+        ],
+        "order": 27,
+        "visible": true
+      },
+      "name": "TB Exciter",
+      "version": "1.6.0",
+      "category": "Creative",
+      "price": 5,
+      "description": "Harmonic exciter and enhancer with 30 Factory presets.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_exciter.png?v=1.4.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Exciter.zip?v=1.6.0",
+        "sha256": "2a2021f435cd51e69bedc41af6379345a9648d870c4db48301da696c09bb46c7",
+        "sizeBytes": 3082688
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.6.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Exciter-1.6.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "9cabd1d1a51019abbf82bb9d4a9093dbc5dcbd27e08ea7b8566c6a253a5e5b06",
+          "sizeBytes": 4251547
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Exciter-VST3-macOS-arm64.pkg",
+          "sha256": "c5860270ee55cae0d7401836d849eb8e2aeeec0b5eeba54b94c83ed6a734594f",
+          "sizeBytes": 3854029
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.5",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Exciter-AU-macOS-arm64.pkg",
+          "sha256": "425c0597957fbe740fc52599aefc6dadfcfa3ced8972999eb51ec1ed2a4468ca",
+          "sizeBytes": 3759886
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.5",
+            "bundleName": "TB-Exciter.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Exciter-VST3-macOS-arm64.zip",
+            "sha256": "a0464bb3dd70d36d0975ca018a8873846adcce0f3b50e2efff4c5a408563b199",
+            "sizeBytes": 3854853
+          },
+          "au": {
+            "version": "1.0.5",
+            "bundleName": "TB-Exciter.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Exciter-AU-macOS-arm64.zip",
+            "sha256": "5355a1e4344818c558e72f5316542e0e52d6212ddc91250ec2e509cf786adef9",
+            "sizeBytes": 3760180
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_tape",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.1.1",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 템플릿과 변경 카운터를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_tape.png",
+        "descriptionKo": "테이프 모터처럼 소리를 느리게 멈췄다가 다시 정상 속도로 올립니다.",
+        "tags": [
+          "Tape Stop",
+          "Varispeed",
+          "Motor Curve"
+        ],
+        "order": 28,
+        "visible": true
+      },
+      "name": "TB Tape",
+      "version": "1.1.1",
+      "category": "Creative",
+      "price": 2,
+      "description": "Custom-curve tape stop and start effects.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_tape.png?v=1.0.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tape.zip?v=1.1.1",
+        "sha256": "e9a39769fcb7e8bf7bd2f30e3854bec5186c3ae9ca41cb3c9d7e6fb3003abc7f",
+        "sizeBytes": 2465507
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.4",
+            "bundleName": "TB-Tape.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Tape-VST3-macOS-arm64.zip",
+            "sha256": "1bbcabc233f70eaaddcb6e5d99bc7908994436c40340d079e64806065588b937",
+            "sizeBytes": 3128205
+          },
+          "au": {
+            "version": "1.0.4",
+            "bundleName": "TB-Tape.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Tape-AU-macOS-arm64.zip",
+            "sha256": "539f820478a4ea9e592dd2629e17b01b445a1af2ea655f1577047b1a284bdc25",
+            "sizeBytes": 3038969
+          }
+        }
+      },
+      "webDownloads": {
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Tape-VST3-macOS-arm64.pkg",
+          "sha256": "c259a6654773ca5aa40e9f847d2d42445ca1db47adcdf0d34464030d06b26d8e",
+          "sizeBytes": 3126902
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Tape-AU-macOS-arm64.pkg",
+          "sha256": "30eb61e5a374dec54625853325ff018ec06e3a7c5c43a1a2249a8680ad47df28",
+          "sizeBytes": 3038950
+        },
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Tape-1.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "b952669c6cc176a0f0f574fa3400a46772597986ac910e584ff47ea8e5be30ce",
+          "sizeBytes": 3804829
+        }
+      }
+    },
+    {
+      "id": "tb_deesser",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.1.3",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 내부 함수를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_deesser.png",
+        "descriptionKo": "보컬의 거친 치찰음을 줄이면서 발음과 공기감은 남깁니다.",
+        "tags": [
+          "De-Esser",
+          "Sibilance",
+          "Spectral"
+        ],
+        "order": 29,
+        "visible": true
+      },
+      "name": "TB De-Esser",
+      "version": "1.1.3",
+      "category": "Dynamics",
+      "price": 2,
+      "description": "Level-independent de-essing that preserves vocal air and diction.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_deesser.png?v=1.1.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_DeEsser.zip?v=1.1.3",
+        "sha256": "8b14421964a5368d4b4579f7f0c66bcfff383d1d0336c0f3e108cc514fd44ae0",
+        "sizeBytes": 3918991
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.1.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-DeEsser-1.1.3-Windows-x64-VST3-Setup.exe",
+          "sha256": "c67aa219e10e0d8468214e6b3d897fb0aa6d0d53342d5a210fe0730fb370bdbf",
+          "sizeBytes": 5084099
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-DeEsser-VST3-macOS-arm64.pkg",
+          "sha256": "59b374da35a801c0467343b272980db5f8ec1c44ee5c6054bcf427947b4fac2e",
+          "sizeBytes": 4693356
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-DeEsser-AU-macOS-arm64.pkg",
+          "sha256": "78f6d4dd95ea64653701e76ffe7032ec247406dd1b9bf03a569959dd785374b6",
+          "sizeBytes": 4603123
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.3",
+            "bundleName": "TB-DeEsser.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-DeEsser-VST3-macOS-arm64.zip",
+            "sha256": "79e764d9fe9c7780cffd8d1e9818ec6f44fd1c9e6dbb4efb734e67e78277cd0e",
+            "sizeBytes": 4695141
+          },
+          "au": {
+            "version": "1.0.3",
+            "bundleName": "TB-DeEsser.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-DeEsser-AU-macOS-arm64.zip",
+            "sha256": "c335ec6637a05ce2e1ac1f8c4ab967e0cbc9ee59810ede1d85fbe9e87e3e1c41",
+            "sizeBytes": 4603351
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_filter_table",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "3.0.1",
+        "date": "2026-12-19",
+        "notesKo": [
+          "가파른 필터 곡선과 깊은 노치의 정확도를 개선하고 프레임 전환 시 튀는 피크를 줄였습니다.",
+          "기존 120개 테이블에 필터 곡선 5,508개가 추가됐습니다. Resonance 기본값은 0%입니다.",
+          "기존 세션에서 Table 자동화를 사용했다면 선택한 테이블을 확인해 주세요."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_filter_table.png",
+        "descriptionKo": "움직이는 필터 음색으로 패드와 신스의 배음 색을 시간에 따라 바꿉니다.",
+        "tags": [
+          "Spectral Filter",
+          "Wavetable",
+          "Morphing"
+        ],
+        "order": 30,
+        "visible": true
+      },
+      "name": "TB Filter Table",
+      "version": "3.0.1",
+      "category": "Filter",
+      "price": 4,
+      "description": "Wavetable spectral filtering with morphing frames and phase modes.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_filter_table.png?v=3.0.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_FilterTable.zip?v=3.0.1",
+        "sha256": "c63f6facf099d0ab797408f1f12cbe2300d4b02c9b9e9e473f3ced3b2c08ddd2",
+        "sizeBytes": 4038532
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "3.0.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/tb-filter-table-windows-v3.0.1/TB-Filter-Table-3.0.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "8d154a64d890a073a18f1612edbda9f01a8c0b3b972322834e683ecb8fbac3c9",
+          "sizeBytes": 5162545
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-FilterTable-VST3-macOS-arm64.pkg",
+          "sha256": "c1f0942cd94829fe72145c82c46b0336e92a2dc31ca5d0f03e5e33b875d7ed54",
+          "sizeBytes": 4790098
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-FilterTable-AU-macOS-arm64.pkg",
+          "sha256": "4fe16565db0cb6bcc7d86f565d2e1997453cd22d80b82ae7c38a836d8f54a3b1",
+          "sizeBytes": 4697653
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.4",
+            "bundleName": "TB-FilterTable.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-FilterTable-VST3-macOS-arm64.zip",
+            "sha256": "599f5b06e94f67ac3620462dc61d5b6cf727dae162450d6e1a48c7d574831760",
+            "sizeBytes": 4790392
+          },
+          "au": {
+            "version": "1.0.4",
+            "bundleName": "TB-FilterTable.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-FilterTable-AU-macOS-arm64.zip",
+            "sha256": "78669be1388dcd4e89faed7f4a612b5a6480089303d01b4e12a1c04e63e30dd6",
+            "sizeBytes": 4698165
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_grain_phaser",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "2.1.1",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 타이머 값과 템플릿을 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_grain_phaser.png",
+        "descriptionKo": "움직이는 틈과 입자 질감으로 패드, 기타, 드럼을 새롭게 만듭니다.",
+        "tags": [
+          "Spectral",
+          "Phaser",
+          "Modulation"
+        ],
+        "order": 31,
+        "visible": true
+      },
+      "name": "TB Grain Phaser",
+      "version": "2.1.1",
+      "category": "Modulation",
+      "price": 5,
+      "description": "Spectral phasing with dense notches and stereo motion.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_grain_phaser.png?v=2.0.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_GrainPhaser.zip?v=2.1.1",
+        "sha256": "6989e56089c2f26f9dfdda5fabe0f99900a64129ddec7f5ec5509f6b4f812c52",
+        "sizeBytes": 3918751
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "2.1.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-GrainPhaser-2.1.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "3a01eef301e1d5c084b75ad4018e815bdb379d758f8a4c4f840673ac98e8aaa1",
+          "sizeBytes": 5081044
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-GrainPhaser-VST3-macOS-arm64.pkg",
+          "sha256": "acf4c12679c5e28c914c584095b74096d88d257ebe46a320daadebe494d5c501",
+          "sizeBytes": 4693158
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.4",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-GrainPhaser-AU-macOS-arm64.pkg",
+          "sha256": "fd2674658160db0acb39abf372439fbb71e76cfd1f478eaf85e15c9b44115298",
+          "sizeBytes": 4600819
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.4",
+            "bundleName": "TB-GrainPhaser.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-GrainPhaser-VST3-macOS-arm64.zip",
+            "sha256": "9a0f915b1ec3d60040e4da0085ab35b67972005d973aeccbb0f67dcfab457c70",
+            "sizeBytes": 4694827
+          },
+          "au": {
+            "version": "1.0.4",
+            "bundleName": "TB-GrainPhaser.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-GrainPhaser-AU-macOS-arm64.zip",
+            "sha256": "33765720d2aefce1eedaff998b85f4f9a8a2d811d960f4af4f5ddf39c6fa9d68",
+            "sizeBytes": 4601429
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_multiband_compressor",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "2.2.1",
+        "date": "2026-12-19",
+        "notesKo": [
+          "파라미터 표시와 값 해석, 인접 밴드 탐색 코드를 통합했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_multiband_compressor.png",
+        "descriptionKo": "여섯 대역을 따로 눌러 특정 주파수만 안정적으로 정리하고 사이드체인까지 제어합니다.",
+        "tags": [
+          "Multiband",
+          "Dynamics",
+          "Sidechain"
+        ],
+        "order": 32,
+        "visible": true
+      },
+      "name": "TB Multiband Compressor",
+      "version": "2.2.1",
+      "category": "Dynamics",
+      "price": 7,
+      "description": "Six-band dynamics with free placement, sidechain 1-6, lookahead, and Linear Slope control.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_multiband_compressor.png?v=2.2.0&logo=20261212-0379809d98fe",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_MultiBandCompressor.zip?v=2.2.1",
+        "sha256": "aa1753716763a278b688aca84a46357d9a48c15dcabdb4bfe8dacea3e1d3fb25",
+        "sizeBytes": 4002108
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "2.2.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-MultiBandCompressor-2.2.1-Windows-x64-VST3-Setup.exe",
+          "sha256": "6ff23c93048c2c076fdc64f415a9bf68be47d661dbb1e235ddb65509facf71a5",
+          "sizeBytes": 5137935
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-MultiBandCompressor-VST3-macOS-arm64.pkg",
+          "sha256": "af2f67055bea4a24785add6106d99382da61a0364ed2e9e3a63160835ad07a42",
+          "sizeBytes": 4762884
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.3",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-MultiBandCompressor-AU-macOS-arm64.pkg",
+          "sha256": "761a0087c9247f1f4292d03a1a84f9146999c0b651c5a7eaf46b0c2e1ccbd2a6",
+          "sizeBytes": 4665276
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.3",
+            "bundleName": "TB-MultiBandCompressor.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-MultiBandCompressor-VST3-macOS-arm64.zip",
+            "sha256": "13bf474ed19768c7b8b0a8ef7b93153207d24b8e0794dae37d2d1140b0822076",
+            "sizeBytes": 4764422
+          },
+          "au": {
+            "version": "1.0.3",
+            "bundleName": "TB-MultiBandCompressor.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-MultiBandCompressor-AU-macOS-arm64.zip",
+            "sha256": "c2d80b19879445b6f37ad90f411768d28c859eb8f5278b4045f6040c9158d403",
+            "sizeBytes": 4666373
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_geometry_reverb",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.1.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "현재 공간의 웻 응답을 스테레오 WAV로 저장하는 EXPORT IR을 추가했습니다. Mix·Output·Stress는 내보낸 IR에 포함하지 않습니다.",
+          "실제 공간에서 잔향 길이를 계산하도록 수정하고 호스트 바이패스의 원음·재진입 처리를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_geometry_reverb.png",
+        "descriptionKo": "공간의 모양과 재질을 바탕으로 실제 방처럼 느껴지는 잔향을 만듭니다.",
+        "tags": [
+          "Reverb",
+          "Geometry",
+          "Spatial"
+        ],
+        "order": 34,
+        "visible": true
+      },
+      "name": "TB Geometry Reverb",
+      "version": "1.1.0",
+      "category": "Reverb",
+      "price": 5,
+      "description": "Mesh-based reverb with controllable scale, materials, and placement.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_geometry_reverb.png?v=1.0.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_GeometryReverb.zip?v=1.1.0",
+        "sha256": "b7c6b7407a4dfa7420b21345fe22391119649eb0f44a87d7bd8fb675fbaac906",
+        "sizeBytes": 4537026
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.1.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-GeometryReverb-1.1.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "48005ce55f7877d50b0d3c7a338d49d1c2b6ec387e4876981d452e26b39415f3",
+          "sizeBytes": 5570091
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-GeometryReverb-VST3-macOS-arm64.pkg",
+          "sha256": "c56dc74e20eeedf7b5bcf36fa6bfde197253ff7d7676aedb5a33014f406911de",
+          "sizeBytes": 5303108
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-GeometryReverb-AU-macOS-arm64.pkg",
+          "sha256": "2485bef52e320ba326f674ad01840ccb1298b3d1d396acac8ac94643c1fbdf39",
+          "sizeBytes": 5206719
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.1",
+            "bundleName": "TB-GeometryReverb.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-GeometryReverb-VST3-macOS-arm64.zip",
+            "sha256": "e95cadd21c22fcf9efb14e7685d82c344af3090d046023ed842de2a5bfd210b3",
+            "sizeBytes": 5306005
+          },
+          "au": {
+            "version": "1.0.1",
+            "bundleName": "TB-GeometryReverb.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-GeometryReverb-AU-macOS-arm64.zip",
+            "sha256": "6e2f0ff061b8d1c26c4e77fd36c551a1fe2e9f0108addeecea066608314d0eda",
+            "sizeBytes": 5210100
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_audio_player",
+      "updatedAt": "2026-12-19",
+      "latestUpdate": {
+        "version": "1.0.2",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 프리셋 구조와 템플릿을 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_audio_player.png",
+        "descriptionKo": "WAV, AIFF, FLAC, Ogg 샘플을 불러와 버튼이나 트리거로 재생합니다.",
+        "tags": [
+          "Sampler",
+          "One-shot",
+          "Trigger"
+        ],
+        "order": 33,
+        "visible": true
+      },
+      "name": "TB AudioPlayer",
+      "version": "1.0.2",
+      "category": "Instrument",
+      "price": 3,
+      "description": "One-shot sample playback with automatable triggering.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_audio_player.png?v=1.0.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_AudioPlayer.zip?v=1.0.2",
+        "sha256": "0847dc0d9dd97dd4848a5b3db2a041c2b3f3b465fc07ae39537e8e4df3e8b133",
+        "sizeBytes": 5932056
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-AudioPlayer-1.0.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "57c1296928390e3e2f04bfd4c0af865561df28dd76de419027a8f22f2d00f4fe",
+          "sizeBytes": 7136971
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-compat-2026-12-14/TB-AudioPlayer-VST3-macOS-arm64.pkg",
+          "sha256": "7da452e2b9c1a5567b4e416ace7c2e1548ee4abc5603dcec59626083911d133d",
+          "sizeBytes": 6635773
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-compat-2026-12-14/TB-AudioPlayer-AU-macOS-arm64.pkg",
+          "sha256": "38f93965ff8f26f7743cf6445fe49827dec450af721f895c0877483e1164ec77",
+          "sizeBytes": 6544048
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.0",
+            "bundleName": "TB-AudioPlayer.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-compat-2026-12-14/TB-AudioPlayer-VST3-macOS-arm64.zip",
+            "sha256": "0395a411c310081e8b02b3faee36e1dd00f835254ec5db3f4eaa3b02ec220a41",
+            "sizeBytes": 6636736
+          },
+          "au": {
+            "version": "1.0.0",
+            "bundleName": "TB-AudioPlayer.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-compat-2026-12-14/TB-AudioPlayer-AU-macOS-arm64.zip",
+            "sha256": "e233e3ca391ab74aab5f4f3aa25768dac6389ee20c33d2bee1d21b832330eb91",
+            "sizeBytes": 6544565
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_ambient",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.2.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "Temperature(-20~50°C, 기본 20°C)를 추가해 Humidity와 함께 공기 흡음을 조절합니다.",
+          "상태 스키마를 4로 올렸으며 기존 스키마 3 세션은 20°C로 열립니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_ambient.png",
+        "descriptionKo": "드라이한 녹음을 야외 장면의 거리, 공기, 지면 느낌에 맞춥니다.",
+        "tags": [
+          "Spatial",
+          "Outdoor",
+          "Distance"
+        ],
+        "order": 35,
+        "visible": true
+      },
+      "name": "TB Ambient",
+      "version": "1.2.0",
+      "category": "Utility",
+      "price": 4,
+      "description": "Outdoor distance and ground tone without a reverb tail.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_ambient.png?v=1.0.1",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Ambient.zip?v=1.2.0",
+        "sha256": "ae99f13ed4417fa351bbf37b7313ea688fbe4c74024c47c3d40c10afe1d1f8c9",
+        "sizeBytes": 3407782
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.2.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Ambient-1.2.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "9417ebcbb9faa76ece7d5d16bffb08acc1f60f4218852d248a2bb1c4f85fed6a",
+          "sizeBytes": 4718169
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Ambient-VST3-macOS-arm64.pkg",
+          "sha256": "599f59fb00a4bc8af35793f1ae790a81307a706c9acb87773579a6b55802d837",
+          "sizeBytes": 4044525
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.1",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Ambient-AU-macOS-arm64.pkg",
+          "sha256": "a92b48794ce0350b33c0f8e498d4fa7d28d7034140738639145272db945e802f",
+          "sizeBytes": 3955648
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.1",
+            "bundleName": "TB-Ambient.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Ambient-VST3-macOS-arm64.zip",
+            "sha256": "44f45c1a8a87278ffdb46f41d4ed223da07657c276f0269463ec6eae6f7a1f32",
+            "sizeBytes": 4050057
+          },
+          "au": {
+            "version": "1.0.1",
+            "bundleName": "TB-Ambient.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Ambient-AU-macOS-arm64.zip",
+            "sha256": "603dc6ffbc8919c64709284a5efcb15a8045804ac30c78f9e49cf3edebd386e3",
+            "sizeBytes": 3960201
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_loudness",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.1.2",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 내부 함수를 정리했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_loudness.png",
+        "descriptionKo": "대역별 밀도와 드라이브를 조절하고 저역을 LFE로 보냅니다.",
+        "tags": [
+          "Dynamics",
+          "Loudness",
+          "LFE"
+        ],
+        "order": 36,
+        "visible": true
+      },
+      "name": "TB Louder",
+      "version": "1.1.2",
+      "category": "Dynamics",
+      "price": 5,
+      "description": "Controllable body, density and LFE send.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_loudness.png?v=logo-20261202",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Louder.zip?v=1.1.2",
+        "sha256": "cadac9aae682ec3fcfda9b4e48729208aea89260c0de4a008cc300ad4fbfa35c",
+        "sizeBytes": 3939034
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.1.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Louder-1.1.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "1680127585e946ee24d417c97707397693df8edfc9e2b458cb59a2be4b05b6f9",
+          "sizeBytes": 5102694
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Louder-VST3-macOS-arm64.pkg",
+          "sha256": "b58caa27db786f6ea95f72e4e5ff79e09d3c49981ff627b10a9100fcdd1bf6ea",
+          "sizeBytes": 4720630
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Louder-AU-macOS-arm64.pkg",
+          "sha256": "a9c190ece64c7bfc4bddd9d197341bbae13116e1b6d4f65c756944d2338300dd",
+          "sizeBytes": 4629387
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.2",
+            "bundleName": "TB-Louder.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Louder-VST3-macOS-arm64.zip",
+            "sha256": "b979e8fe3084fa832bc8e6e81c548c9b334c4085beb747d2f432027baf25151a",
+            "sizeBytes": 4721541
+          },
+          "au": {
+            "version": "1.0.2",
+            "bundleName": "TB-Louder.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Louder-AU-macOS-arm64.zip",
+            "sha256": "aa90b788c4ae2ba564eac5faf423024bc6a2513764e81b41b4b8091fecd0fb23",
+            "sizeBytes": 4629841
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_convolusion",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.1.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "IR 슬롯마다 PRE-DELAY·DECAY·REVERSE를 추가하고 화면을 880×592로 확장했습니다. REVERSE는 자동화 대상이 아닙니다.",
+          "제품 표시 이름을 TB Convolution으로 바로잡았습니다. 제품 ID tb_convolusion, VST3 번들명과 Hub 경로는 그대로 유지합니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_convolusion.png",
+        "descriptionKo": "최대 8개 오브젝트를 거리별 IR과 Depth로 배치하는 컨벌루션 리버브입니다.",
+        "tags": [
+          "Convolution",
+          "Reverb",
+          "Surround"
+        ],
+        "order": 37,
+        "visible": true
+      },
+      "name": "TB Convolution",
+      "version": "1.1.0",
+      "category": "Reverb",
+      "price": 5,
+      "description": "Depth-aware convolution reverb for Bed and Object buses.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_convolusion.png?v=1.0.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Convolusion.zip?v=1.1.0",
+        "sha256": "49c6588972b7ab541a27483678796256348f4eb83ab9aec37a7bdd976cd91216",
+        "sizeBytes": 3995251
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.1.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Convolution-1.1.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "f2e5d8b8f49b4498e59241c8c7ee478d78cff717f117d07e1f24cdae24c3f34d",
+          "sizeBytes": 5133573
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Convolusion-VST3-macOS-arm64.pkg",
+          "sha256": "3af6446d947866d6a570fa5d55a2ac1f3a485a44c99b520d493f459f763f5f3b",
+          "sizeBytes": 4752088
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Convolusion-AU-macOS-arm64.pkg",
+          "sha256": "637bf11b8829fd9346290e94c40e6c1298b24665904d998b94c49a33dde5d85b",
+          "sizeBytes": 4659493
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.2",
+            "bundleName": "TB-Convolusion.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Convolusion-VST3-macOS-arm64.zip",
+            "sha256": "599f91a585b10fad48884b8b576f596d56b891fa2e161d244f5b65e4a1aeed79",
+            "sizeBytes": 4753405
+          },
+          "au": {
+            "version": "1.0.2",
+            "bundleName": "TB-Convolusion.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Convolusion-AU-macOS-arm64.zip",
+            "sha256": "75fbb99f445f0a76c0219a317011353dcba7af599287a6c6f2f4fe4f07f0ea88",
+            "sizeBytes": 4660145
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_tube",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.0.2",
+        "date": "2026-12-19",
+        "notesKo": [
+          "사용하지 않는 그리기 코드를 정리하고 컨트롤 처리 방식을 통합했습니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_tube.png",
+        "descriptionKo": "원음의 어택과 정위를 지키면서 배음과 밀도를 더하는 마스터링용 진공관 새추레이터입니다.",
+        "tags": [
+          "Saturation",
+          "Harmonics",
+          "Mastering"
+        ],
+        "order": 38,
+        "visible": true
+      },
+      "name": "TB Tube",
+      "version": "1.0.2",
+      "category": "Distortion",
+      "price": 7,
+      "description": "Tube saturation for the master bus.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_tube.png?v=1.0.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Tube.zip?v=1.0.2",
+        "sha256": "9ea0dda24dd74a20a79c322c0fad1cc8084cd52b93bbf4733524a183695ba6da",
+        "sizeBytes": 4345486
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.0.2",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-19/TB-Tube-1.0.2-Windows-x64-VST3-Setup.exe",
+          "sha256": "397ca52d8fb228eea859e6c40f771f18c1657e008b319c9efda51ade66a53a59",
+          "sizeBytes": 5413792
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Tube-VST3-macOS-arm64.pkg",
+          "sha256": "a3b90a9d167d9a9ac4eabf8069ab308118ae7f64c0bdd3ab023efa70136232fa",
+          "sizeBytes": 4853104
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Tube-AU-macOS-arm64.pkg",
+          "sha256": "e64543578ea49471b52849793f9cd407f2fbb2e28824e0b5589fded82dda82c4",
+          "sizeBytes": 4760181
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.0",
+            "bundleName": "TB-Tube.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Tube-VST3-macOS-arm64.zip",
+            "sha256": "38e22015de3bc1dc0db32485521502b93d54350ef02cf37362aea5b1823f40ac",
+            "sizeBytes": 4854049
+          },
+          "au": {
+            "version": "1.0.0",
+            "bundleName": "TB-Tube.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Tube-AU-macOS-arm64.zip",
+            "sha256": "4d3b1af8fd960a6aea671955c3ccfae42a04ac9d33aafa49854f9bd65e02511b",
+            "sizeBytes": 4760317
+          }
+        }
+      }
+    },
+    {
+      "id": "tb_blender",
+      "updatedAt": "2026-12-28",
+      "latestUpdate": {
+        "version": "1.2.0",
+        "date": "2026-12-26",
+        "notesKo": [
+          "Collect audio files와 프리셋 주변 파일 재연결을 추가했습니다. RMS 급감 후 합성음 감쇠를 개선하고 호스트에 55ms 꼬리 길이를 보고합니다.",
+          "Voice Foundry 40개 프리셋과 참조 WAV를 별도 휴대용 팩으로 제공합니다. 농장·야생 동물 프리셋 10개를 포함하며 Sound로 제작된 효과음은 종 식별 용도가 아닙니다."
+        ]
+      },
+      "portfolio": {
+        "image": "assets/plugins/tb_blender.png",
+        "descriptionKo": "목소리나 드럼의 리듬과 강약을 따라 최대 네 가지 소리의 질감을 합성합니다.",
+        "tags": [
+          "Cross-Synthesis",
+          "Voice",
+          "Sound Design"
+        ],
+        "order": 39,
+        "visible": true
+      },
+      "name": "TB Blender",
+      "version": "1.2.0",
+      "category": "Creative",
+      "price": 4,
+      "description": "Blend up to four samples, generators or a sidechain to reshape a voice or beat.",
+      "iconUrl": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/Logos/tb_blender.png?v=1.1.0",
+      "youtubeUrl": "https://www.youtube.com/@TeamImpulseImpact",
+      "windows": {
+        "url": "https://raw.githubusercontent.com/TaebeumKim/TB_Audio-Plugins/main/Hub/TB_Blender.zip?v=1.2.0",
+        "sha256": "e47a5a761f038988d5681a508f5b59ba1a68e7b82c4e7cf1f1c68bb05f3b43e3",
+        "sizeBytes": 3942193
+      },
+      "webDownloads": {
+        "windowsVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "x64",
+          "version": "1.2.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-windows-updates-2026-12-26/TB-Blender-1.2.0-Windows-x64-VST3-Setup.exe",
+          "sha256": "bc7b646f12df44b897142aaef7942e5d6d30486c681846ec9c2f0b61823da740",
+          "sizeBytes": 5102787
+        },
+        "macosVst3": {
+          "kind": "installer",
+          "format": "VST3",
+          "architecture": "arm64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Blender-VST3-macOS-arm64.pkg",
+          "sha256": "e18d984ed89aaa3f6716c6f5ddb2129286f43a30626eabbbab0d3250c7aac907",
+          "sizeBytes": 4723982
+        },
+        "macosAu": {
+          "kind": "installer",
+          "format": "AU",
+          "architecture": "arm64",
+          "version": "1.0.0",
+          "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugin-macos-installers-svn-r142-2026-12-28/TB-Blender-AU-macOS-arm64.pkg",
+          "sha256": "69dd21e479e2891943f24dcdc6d06967b068fe6ad4360b69596a04435479b20a",
+          "sizeBytes": 4631837
+        }
+      },
+      "macos": {
+        "formats": {
+          "vst3": {
+            "version": "1.0.0",
+            "bundleName": "TB-Blender.vst3",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Blender-VST3-macOS-arm64.zip",
+            "sha256": "4760d075d53a541aeba5e3956970ae87e006ed30039ed6aeb331690f53c4dfd7",
+            "sizeBytes": 4727898
+          },
+          "au": {
+            "version": "1.0.0",
+            "bundleName": "TB-Blender.component",
+            "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/download/plugins-macos-arm64-svn-r142-2026-12-28/TB-Blender-AU-macOS-arm64.zip",
+            "sha256": "9c2c250fceb74c5a5918d3b3e5a110a4f4aa431c8b3f31e3325e60d03be620b7",
+            "sizeBytes": 4635706
+          }
+        }
+      }
+    }
+  ],
+  "github": {
+    "repo": "TaebeumKim/TB_Audio-Plugins",
+    "branch": "main"
+  }
+}
